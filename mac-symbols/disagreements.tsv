@@ -1,0 +1,10 @@
+address	current_name(real Mac symbol)	matcher_says	mac_signature	confidence	method	score	evidence
+0041a1bf	EQPlayer::SetDefaultFacialFeaturesByFace??	CFacePick::Init	CFacePick::Init(void)	medium	prop-caller	0.68	via 520436
+0041f29c	CXWnd::SetKeyTooltip	CCastSpellWnd::KeyMapUpdated	CCastSpellWnd::KeyMapUpdated(void)	medium	prop-caller	0.84	via 5756f0
+00441978	EQ_CharCreateS::processbutton	EQ_CharCreateS::CycleThroughFHEB	EQ_CharCreateS::CycleThroughFHEB(int,int)	medium	prop-caller	0.79	via 49f915
+00498ae4	EQ_HSlider2::Activate	EQ_HSlider2::ProcessButton	EQ_HSlider2::ProcessButton(short,short)	medium	prop-caller	0.74	via 47df45
+0049e644	CRaid::RaidGroupLeaderChange	CRaid::SetRaidLeader	CRaid::SetRaidLeader(char *)	high	prop-caller	1.30	via 430982
+004bbd39	EQ_Character::Race	EQ_Character::KunarkClass	EQ_Character::KunarkClass(short,short,short,bool)	high	anchor	24.54	0x5cc; 0x5cd; 0x5ce; 0x5cf
+00577e50	CXStr::Assure	CXStr::SetEncoding	CXStr::SetEncoding(EStringEncoding)	high	prop-callee	0.91	via 4330f6
+00595790	CButtonWnd::SetCheck	CButtonWnd::SetAttributesFromSidl	CButtonWnd::SetAttributesFromSidl(CParamScreenPiece *)	medium	prop-caller	0.65	via 574f60
+005a7780	CInvSlotWnd::SetInvSlot	CInvSlotWnd::Draw	CInvSlotWnd::Draw(void)	medium	prop-caller	0.63	via 5741b0

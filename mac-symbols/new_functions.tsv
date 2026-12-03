@@ -1,0 +1,131 @@
+address	proposed_name	mac_signature	confidence	vtable_votes
+004022fa	CXWnd::IsValid	CXWnd::IsValid(void)	high	77
+00402301	CXWnd::OnMove	CXWnd::OnMove(CXRect)	high	72
+00402306	CXWnd::OnMinimizeBox	CXWnd::OnMinimizeBox(void)	high	77
+0040234b	CXWnd::GetUntileSize	CXWnd::GetUntileSize(void)	high	77
+00402365	CXWnd::IsPointTransparent	CXWnd::IsPointTransparent(CXPoint)	high	74
+0040236a	CXWnd::SetDrawTemplate	CXWnd::SetDrawTemplate(CXWndDrawTemplate *)	high	76
+00403d82	CAlarmWnd::Deactivate	CAlarmWnd::Deactivate(void)	medium	1
+00404954	CBankWnd::Deactivate	CBankWnd::Deactivate(void)	medium	1
+004086b2	CBookWnd::WndNotification	CBookWnd::WndNotification(CXWnd *,uint,void *)	medium	1
+00409cf3	CBugReportWnd::Deactivate	CBugReportWnd::Deactivate(void)	medium	1
+0040a10f	CXWnd::OnProcessFrame	CXWnd::OnProcessFrame(void)	medium	1
+0040a301	CCastSpellWnd::OnProcessFrame	CCastSpellWnd::OnProcessFrame(void)	medium	1
+0040f23b	CCharacterSelect::OnProcessFrame	CCharacterSelect::OnProcessFrame(void)	medium	1
+00413b17	CChatWindow::Deactivate	CChatWindow::Deactivate(void)	medium	1
+004147d3	CChatWindow::OnSetFocus	CChatWindow::OnSetFocus(CXWnd *)	medium	1
+004147f5	CChatWindow::OnProcessFrame	CChatWindow::OnProcessFrame(void)	medium	1
+00414f6a	CXWnd::Deactivate	CXWnd::Deactivate(void)	medium	1
+00415bad	CConfirmationDialog::Draw	CConfirmationDialog::Draw(void)	medium	1
+00415bcd	CConfirmationDialog::WndNotification	CConfirmationDialog::WndNotification(CXWnd *,uint,void *)	medium	1
+00417cdc	CXWnd::Deactivate	CXWnd::Deactivate(void)	medium	1
+00417e16	CContextMenuManager::Deactivate	CContextMenuManager::Deactivate(void)	medium	1
+0041882c	CListWnd::HandleLButtonUpAfterHeld	CListWnd::HandleLButtonUpAfterHeld(CXPoint,uint)	high	2
+00419147	CCursorAttachment::Deactivate	CCursorAttachment::Deactivate(void)	medium	1
+0041a484	CFacePick::OnProcessFrame	CFacePick::OnProcessFrame(void)	medium	1
+0041c664	CFriendsWnd::Deactivate	CFriendsWnd::Deactivate(void)	medium	1
+0041d7ff	CGemsGameWnd::WndNotification	CGemsGameWnd::WndNotification(CXWnd *,uint,void *)	medium	1
+0041ed71	CSidlScreenWnd::WndNotification	CSidlScreenWnd::WndNotification(CXWnd *,uint,void *)	medium	1
+0041f85a	CXWnd::OnProcessFrame	CXWnd::OnProcessFrame(void)	medium	1
+0042362b	CItemDisplayWnd::Deactivate	CItemDisplayWnd::Deactivate(void)	medium	1
+00425d69	CItemDisplayWnd::HandleKeyboardMsg	CItemDisplayWnd::HandleKeyboardMsg(uint,uint,bool)	medium	1
+00426788	CGiveWnd::WndNotification	CGiveWnd::WndNotification(CXWnd *,uint,void *)	medium	1
+00429660	CSidlScreenWnd::WndNotification	CSidlScreenWnd::WndNotification(CXWnd *,uint,void *)	medium	1
+0042d81d	CPetitionQWnd::Deactivate	CPetitionQWnd::Deactivate(void)	medium	1
+0042f95b	CRaidOptionsWnd::OnProcessFrame	CRaidOptionsWnd::OnProcessFrame(void)	medium	1
+00432129	CXWnd::Deactivate	CXWnd::Deactivate(void)	medium	1
+00432245	CSidlScreenWnd::WndNotification	CSidlScreenWnd::WndNotification(CXWnd *,uint,void *)	medium	1
+00432733	CSkillsSelectWnd::IsActive	CSkillsSelectWnd::IsActive(void)	medium	1
+00432943	CSidlScreenWnd::WndNotification	CSidlScreenWnd::WndNotification(CXWnd *,uint,void *)	medium	1
+00432e9d	CSidlScreenWnd::WndNotification	CSidlScreenWnd::WndNotification(CXWnd *,uint,void *)	medium	1
+00437d9c	CTimeLeftWnd::Deactivate	CTimeLeftWnd::Deactivate(void)	medium	1
+004395a5	CTradeWnd::WndNotification	CTradeWnd::WndNotification(CXWnd *,uint,void *)	medium	1
+0044d7b8	EQ_Guide::Activate	EQ_Guide::Activate(void)	medium	1
+0046a4ef	EQ_Overlay::Activate	EQ_Overlay::Activate(void)	high	4
+00492f0b	EQ_Main::Deactivate	EQ_Main::Deactivate(void)	medium	1
+0049717b	EQ_Requestor::Activate	EQ_Requestor::Activate(void)	medium	1
+0049724b	EQ_Requestor::Deactivate	EQ_Requestor::Deactivate(int)	medium	1
+0056e0b0	CXWnd::Deactivate	CXWnd::Deactivate(void)	high	16
+00571540	CXWnd::GetHitTestRect	CXWnd::GetHitTestRect(int)	high	77
+00572390	CXWnd::GetClientRect	CXWnd::GetClientRect(void)	high	77
+00572660	CXWnd::DrawCursor	CXWnd::DrawCursor(CXPoint,CXRect,bool &)	high	77
+00573730	CXWnd::GetMinimizedRect	CXWnd::GetMinimizedRect(void)	high	77
+005749a0	CXWnd::OnDragDrop	CXWnd::OnDragDrop(SDragDropInfo *)	high	77
+005749d0	CXWnd::QueryDropOK	CXWnd::QueryDropOK(SDragDropInfo *)	high	77
+005749f0	CXWnd::OnClickStick	CXWnd::OnClickStick(CClickStickInfo *,uint,bool)	high	77
+00574a20	CXWnd::QueryClickStickDropOK	CXWnd::QueryClickStickDropOK(CClickStickInfo *)	high	77
+00574e80	CXWnd::TranslateKeyboardMsg	CXWnd::TranslateKeyboardMsg(uint,uint,bool,bool &)	high	77
+005752f0	CXWnd::HandleLButtonDown	CXWnd::HandleLButtonDown(CXPoint,uint)	high	64
+00575320	CXWnd::HandleLButtonUp	CXWnd::HandleLButtonUp(CXPoint,uint)	high	64
+00575350	CXWnd::HandleLButtonHeld	CXWnd::HandleLButtonHeld(CXPoint,uint)	high	73
+00575380	CXWnd::HandleLButtonUpAfterHeld	CXWnd::HandleLButtonUpAfterHeld(CXPoint,uint)	high	70
+005753e0	CXWnd::HandleRButtonUp	CXWnd::HandleRButtonUp(CXPoint,uint)	high	73
+00575410	CXWnd::HandleRButtonHeld	CXWnd::HandleRButtonHeld(CXPoint,uint)	high	73
+00575440	CXWnd::HandleRButtonUpAfterHeld	CXWnd::HandleRButtonUpAfterHeld(CXPoint,uint)	high	73
+005754a0	CXWnd::HandleWheelButtonDown	CXWnd::HandleWheelButtonDown(CXPoint,uint)	high	76
+005754d0	CXWnd::HandleWheelButtonUp	CXWnd::HandleWheelButtonUp(CXPoint,uint)	high	77
+00575500	CXWnd::HandleMouseMove	CXWnd::HandleMouseMove(CXPoint,uint)	high	70
+0057be40	CListWnd::OnHeaderClick	CListWnd::OnHeaderClick(CXPoint)	high	2
+0057bef0	CListWnd::HandleMouseMove	CListWnd::HandleMouseMove(CXPoint,uint)	high	2
+0057c440	CListWnd::HandleLButtonUp	CListWnd::HandleLButtonUp(CXPoint,uint)	high	2
+0057c650	CListWnd::HandleRButtonDown	CListWnd::HandleRButtonDown(CXPoint,uint)	high	2
+0057c780	CListWnd::OnVScroll	CListWnd::OnVScroll(EScrollCode,int)	high	2
+0057c8a0	CListWnd::OnMove	CListWnd::OnMove(CXRect)	high	2
+0057c9d0	CListWnd::OnResize	CListWnd::OnResize(int,int)	high	2
+0057d070	CListWnd::GetCursorToDisplay	CListWnd::GetCursorToDisplay(void)	high	2
+0057d0d0	CListWnd::SetVScrollPos	CListWnd::SetVScrollPos(int)	high	2
+005873c0	CXWnd::OnMove	CXWnd::OnMove(CXRect)	medium	1
+00587470	CXWnd::OnVScroll	CXWnd::OnVScroll(EScrollCode,int)	medium	1
+00587490	CXWnd::OnHScroll	CXWnd::OnHScroll(EScrollCode,int)	medium	1
+005879d0	CXWnd::HandleLButtonUp	CXWnd::HandleLButtonUp(CXPoint,uint)	medium	1
+00587f20	CXWnd::HandleMouseMove	CXWnd::HandleMouseMove(CXPoint,uint)	medium	1
+00589110	CXWnd::OnResize	CXWnd::OnResize(int,int)	medium	1
+00593dc0	CTabWnd::HandleLButtonDown	CTabWnd::HandleLButtonDown(CXPoint,uint)	medium	1
+00593e00	CTabWnd::OnResize	CTabWnd::OnResize(int,int)	medium	1
+00593e10	CTabWnd::OnShow	CTabWnd::OnShow(void)	medium	1
+00594900	CButtonWnd::SetRadioGroup	CButtonWnd::SetRadioGroup(CRadioGroup *)	medium	1
+00595170	CButtonWnd::HandleMouseMove	CButtonWnd::HandleMouseMove(CXPoint,uint)	medium	1
+005951e0	CButtonWnd::HandleLButtonUp	CButtonWnd::HandleLButtonUp(CXPoint,uint)	medium	1
+00595330	CButtonWnd::HandleLButtonDown	CButtonWnd::HandleLButtonDown(CXPoint,uint)	medium	1
+00595450	CButtonWnd::HandleLButtonUpAfterHeld	CButtonWnd::HandleLButtonUpAfterHeld(CXPoint,uint)	high	2
+00595500	CButtonWnd::HandleRButtonDown	CButtonWnd::HandleRButtonDown(CXPoint,uint)	high	2
+005955c0	CButtonWnd::HandleRButtonUp	CButtonWnd::HandleRButtonUp(CXPoint,uint)	high	2
+00595670	CButtonWnd::HandleRButtonHeld	CButtonWnd::HandleRButtonHeld(CXPoint,uint)	high	2
+005956e0	CButtonWnd::HandleRButtonUpAfterHeld	CButtonWnd::HandleRButtonUpAfterHeld(CXPoint,uint)	high	2
+005957b0	CButtonWnd::SetAttributesFromSidl	CButtonWnd::SetAttributesFromSidl(CParamScreenPiece *)	high	2
+005a19e0	CComboWnd::GetMinSize	CComboWnd::GetMinSize(void)	medium	1
+005a1cb0	CComboWnd::WndNotification	CComboWnd::WndNotification(CXWnd *,uint,void *)	medium	1
+005a1d20	CComboWnd::OnMove	CComboWnd::OnMove(CXRect)	medium	1
+005a1d60	CComboWnd::OnResize	CComboWnd::OnResize(int,int)	medium	1
+005a1da0	CComboWnd::SetDrawTemplate	CComboWnd::SetDrawTemplate(CXWndDrawTemplate *)	medium	1
+005a21e0	CEditWnd::OnMove	CEditWnd::OnMove(CXRect)	medium	1
+005a21f0	CEditWnd::ResetWnd	CEditWnd::ResetWnd(void)	medium	1
+005a2f30	CEditWnd::Draw	CEditWnd::Draw(void)	medium	1
+005a3770	CEditWnd::HandleMouseMove	CEditWnd::HandleMouseMove(CXPoint,uint)	medium	1
+005a3830	CEditWnd::OnSetFocus	CEditWnd::OnSetFocus(CXWnd *)	medium	1
+005a3860	CEditWnd::OnKillFocus	CEditWnd::OnKillFocus(CXWnd *)	medium	1
+005a3c90	CEditWnd::GetCaretPt	CEditWnd::GetCaretPt(void)	medium	1
+005a63f0	CSpellGemWnd::SetAttributesFromSidl	CSpellGemWnd::SetAttributesFromSidl(CParamScreenPiece *)	medium	1
+005a6480	CSpellGemWnd::HandleLButtonUp	CSpellGemWnd::HandleLButtonUp(CXPoint,uint)	medium	1
+005a6530	CSpellGemWnd::HandleLButtonDown	CSpellGemWnd::HandleLButtonDown(CXPoint,uint)	medium	1
+005a65e0	CSpellGemWnd::HandleLButtonHeld	CSpellGemWnd::HandleLButtonHeld(CXPoint,uint)	medium	1
+005a6660	CSpellGemWnd::HandleLButtonUpAfterHeld	CSpellGemWnd::HandleLButtonUpAfterHeld(CXPoint,uint)	medium	1
+005a6700	CSpellGemWnd::HandleRButtonDown	CSpellGemWnd::HandleRButtonDown(CXPoint,uint)	medium	1
+005a6850	CSpellGemWnd::HandleRButtonHeld	CSpellGemWnd::HandleRButtonHeld(CXPoint,uint)	medium	1
+005a68c0	CSpellGemWnd::HandleRButtonUpAfterHeld	CSpellGemWnd::HandleRButtonUpAfterHeld(CXPoint,uint)	medium	1
+005a6bc0	CXWnd::HandleLButtonUpAfterHeld	CXWnd::HandleLButtonUpAfterHeld(CXPoint,uint)	medium	1
+005a7210	CXWnd::RequestDockInfo	CXWnd::RequestDockInfo(EDockAction,CXWnd*,CXRect *)	high	77
+005a7310	CXWnd::HandleLButtonUp	CXWnd::HandleLButtonUp(CXPoint,uint)	medium	1
+005a7380	CXWnd::HandleMouseMove	CXWnd::HandleMouseMove(CXPoint,uint)	medium	1
+005a7790	CInvSlotWnd::Draw	CInvSlotWnd::Draw(void)	medium	1
+005a7aa0	CInvSlotWnd::WndNotification	CInvSlotWnd::WndNotification(CXWnd *,uint,void *)	medium	1
+005a7ad0	CInvSlotWnd::SetAttributesFromSidl	CInvSlotWnd::SetAttributesFromSidl(CParamScreenPiece *)	medium	1
+005a7d10	CInvSlotWnd::HandleLButtonUpAfterHeld	CInvSlotWnd::HandleLButtonUpAfterHeld(CXPoint,uint)	medium	1
+005a7dc0	CInvSlotWnd::HandleRButtonDown	CInvSlotWnd::HandleRButtonDown(CXPoint,uint)	medium	1
+005a7e80	CInvSlotWnd::HandleRButtonUp	CInvSlotWnd::HandleRButtonUp(CXPoint,uint)	medium	1
+005a7f30	CInvSlotWnd::HandleRButtonHeld	CInvSlotWnd::HandleRButtonHeld(CXPoint,uint)	medium	1
+005a7fc0	CInvSlotWnd::HandleRButtonUpAfterHeld	CInvSlotWnd::HandleRButtonUpAfterHeld(CXPoint,uint)	medium	1
+005c2c10	CGaugeWnd::SetAttributesFromSidl	CGaugeWnd::SetAttributesFromSidl(CParamScreenPiece *)	medium	1
+005c2cd0	CGaugeWnd::HandleLButtonUp	CGaugeWnd::HandleLButtonUp(CXPoint,uint)	medium	1
+005c3000	CButtonWnd::SetRadioGroup	CButtonWnd::SetRadioGroup(CRadioGroup *)	medium	1
+005c32b0	CButtonWnd::HandleMouseMove	CButtonWnd::HandleMouseMove(CXPoint,uint)	medium	1

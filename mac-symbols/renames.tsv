@@ -1,0 +1,561 @@
+address	current_name	proposed_name	mac_signature	confidence	method	score	evidence	notes
+00402d20	CActionsWnd::GetCurrentTabIndex	CActionsWnd::GetCurrentPageEnum	CActionsWnd::GetCurrentPageEnum(void)	high	prop-caller	0.99	via 593760	
+00403044	CActionsWnd::GetActionButton	CActionsWnd::GetMenuBtn	CActionsWnd::GetMenuBtn(int)	high	prop-callee	0.98	via 418abb	
+00405686	CBazaarSearchWnd::InitializeBazaarSearchWindow	CBazaarSearchWnd::Activate	CBazaarSearchWnd::Activate(void)	high	prop-caller	1.43	via 4054e9	
+00405e27	CBazaarSearchWnd::UpdateBazaarSearchUIState	CBazaarSearchWnd::UpdateComboButtons	CBazaarSearchWnd::UpdateComboButtons(void)	high	prop-callee	0.95	via 4060b5	
+0040614c	CBazaarSearchWnd::PerformBazaarSearch	CBazaarSearchWnd::doQuery	CBazaarSearchWnd::doQuery(void)	high	prop-caller	0.88	via 5a18a0	
+004068b8	CBazaarSearchWnd::InitializeBazaarWindow	CBazaarWnd::CBazaarWnd	CBazaarWnd::CBazaarWnd(CXWnd *)	high	anchor	22.64	'BZR_BazaarSlot%d'; 'BZW_Add_Button'; 'BZW_BazaarSlotsWnd'; 'BZW_BazaarText'	class differs
+0040a480	CCastSpellWnd::DisplaySpellInfoForGemSlot	CCastSpellWnd::HandleSpellInfoDisplay	CCastSpellWnd::HandleSpellInfoDisplay(CXWnd *)	high	prop-callee	0.97	via 40a32a	
+0040a8b7	CSpellBookWnd::UpdateSpellGems	CCastSpellWnd::UpdateSpellGems	CCastSpellWnd::UpdateSpellGems(int)	high	prop-callee	1.09	via 40a267	class differs
+0040aa1d	CSpellBookWnd::UpdateSpellGemTooltips	CCastSpellWnd::UpdateSpellGemTooltips	CCastSpellWnd::UpdateSpellGemTooltips(int)	high	prop-callee	1.21	via 40a8b7	class differs
+0040bb75	CCharacterCreation::InitializeCharacterStats	CCharacterCreation::InitStats	CCharacterCreation::InitStats(bool)	high	prop-caller	0.89	via 4bc677	
+0040bd23	CCharacterCreation::UpdateCitySelectionButtons	CCharacterCreation::InitStartingCities	CCharacterCreation::InitStartingCities(void)	high	prop-caller	0.85	via 40c4e3	
+0040c4e3	CCharacterCreation::StartingCity	CCharacterCreation::SelectStartingCity	CCharacterCreation::SelectStartingCity(int)	high	anchor	3.89	0x751; 0x752; 0x753; 0x754	
+0040f858	CCharacterSelect::SetCharacterPositionInSelectScreen	CCharacterSelect::SetLoadZonePlayerLocation	CCharacterSelect::SetLoadZonePlayerLocation(void)	high	prop-caller	0.86	via 40fa3a	name already on 40c19f
+004111c6	processHtmlEntities	CChatManager::MakeSTMLSafe	CChatManager::MakeSTMLSafe(CXStr)	high	prop-caller	1.17	via 5776d0	
+00417f32	CContextMenuManager::HandleContextMenuEvent	CContextMenuManager::WndNotification	CContextMenuManager::WndNotification(CXWnd *,uint,void *)	high	prop-caller	0.88	via 417bf1	
+004186da	HandleContextMenuAction	CContextMenuManager::HandleWindowMenuCommands	CContextMenuManager::HandleWindowMenuCommands(CXWnd *,int)	high	prop-caller	0.96	via 42f28a	
+00419941	getTextureRenderContext	CEQSuiteTextureLoader::GetTexture	CEQSuiteTextureLoader::GetTexture(CUITextureInfo const&)	high	prop-caller	1.29	via 435eae	
+0041f57b	CContainerWnd::CContainerWnd	CHelpWnd::CHelpWnd	CHelpWnd::CHelpWnd(CXWnd *)	high	anchor	3.52	'BackButton'; 'Contents'; 'Display'; 'HelpWindow'	class differs
+00420efe	msg_inspect	CInspectWnd::Activate	CInspectWnd::Activate(_inspect *)	high	prop-caller	1.02	via 4b1f80	name already on 4e781c
+00421570	CInventoryWnd::ProcessInventoryWindowFrame	CInventoryWnd::OnProcessFrame	CInventoryWnd::OnProcessFrame(void)	high	prop-caller	0.89	via 4219dc	
+0042fba2	CRaidOptionsWnd::InitializeClassColor	CRaidOptionsWnd::InitializeClassColors	CRaidOptionsWnd::InitializeClassColors(void)	high	prop-callee	1.22	via 42f6db	
+004313e2	CRaidWnd::UpdateRaidTargetHighlight	CRaidWnd::SetRaidTarget	CRaidWnd::SetRaidTarget(char *,int,char *,int)	high	prop-caller	1.11	via 579eb0	
+0043182f	CRaidWnd::LoadClassColors	CRaidWnd::InitializeClassColors	CRaidWnd::InitializeClassColors(void)	high	prop-callee	1.15	via 42fc89	
+00433afb	CSoulmarkWnd::UpdateSoulmarkDetails	CSoulmarkWnd::FillFields	CSoulmarkWnd::FillFields(void)	high	anchor	2.64	' </C> '; '<C '; '> ('; 0x1c8	
+004355c0	CSpellBookWnd_ConfirmSpellMemorization	CSpellBookWnd::GetSpellDeletionConfirmation	CSpellBookWnd::GetSpellDeletionConfirmation(int)	high	prop-callee	1.04	via 4346af	
+00435804	CXWnd_DrawColoredRect1	t3dDeferQuadC	_t3dDeferQuadC	high	prop-callee	0.92	via 574380	
+00436680	fn_GetLabelFromEQ	GetLabelFromEQ	GetLabelFromEQ(int,CXStr *,bool *,ulong *)	high	anchor	2.20	'%d%%'; '%d/%d'; 'Unknown\tLabel%d'; 0x3e8	
+00437e49	CTimeLeftWnd::updateTimerDisplay	CTimeLeftWnd::OnProcessFrame	CTimeLeftWnd::OnProcessFrame(void)	high	anchor	2.06	'%d:%02d:%02d'; 0xff00ff00	
+0043fdd4	InitializeCharacterCreationOverlay	EQ_CharCreateS::EQ_CharCreateS	EQ_CharCreateS::EQ_CharCreateS(void)	high	anchor	12.22	0x109; 0x10d; 0x10e; 0x111	name already on 440ae5,440b01
+00440b3d	EQ_Overlay::InitializeCharacterCreationButtons	EQ_CharCreateS::Activate	EQ_CharCreateS::Activate(void)	high	prop-callee	0.92	via 43fdd4	class differs
+00440de0	InitializeCharacterCreationRectangles	EQ_CharCreateS::DefineImages	EQ_CharCreateS::DefineImages(void)	high	prop-callee	0.99	via 43fdd4	
+0045c176	EQ_Main_DrawMainPages	EQ_Main::draw	EQ_Main::draw(void)	high	anchor	166.44	'1024 x 768'; '1280 x 1024'; '1600 x 1200'; '3D SKY OFF'	name already on 454aa1,45989d
+0047f6ee	EQ_Main::RenderClassAnimationVial	EQ_Main::doCharIconAnim	EQ_Main::doCharIconAnim(void)	high	anchor	2.30	0x101; 0x103; 0x1f3; 0x257	
+004800f5	EQ_Main::RenderSpellbookPage	EQ_Main::drawSkillsGm	EQ_Main::drawSkillsGm(void)	high	anchor	4.99	'Never Learn'; 'No Charge'; 0x10c; 0x122	name already on 480e35
+00485653	EQ_Main_DoDrinkEatPoison_or_Consume	EQ_Main::DoDrinkEatPoison	EQ_Main::DoDrinkEatPoison(EQ_Equipment *,EQ_Item *,short)	high	prop-caller	0.87	via 4b9f08	
+00485ba1	EQ_Main::InitializeOverlayElements	EQ_Main::DefineImages	EQ_Main::DefineImages(void)	high	anchor	31.03	0x100; 0x101; 0x102; 0x103	
+0048a91a	EQ_Main::EQ_Main_draw	EQ_Main::Activate	EQ_Main::Activate(void)	high	prop-caller	1.40	via 49313f	
+00496acd	CConfirmationDialog::ProcessConfirmation	EQ_Requestor::ProcessButton	EQ_Requestor::ProcessButton(short,short)	high	anchor	25.96	'Buffing up target to level %d.'; 'Killing %s.'; 'Setting target level to %4.2f'; 'Submitting surname to server for approv	class differs
+0049a2c6	EQ_TextIO::HandleTextIOCommand	EQ_TextIO::ProcessButton	EQ_TextIO::ProcessButton(short,short)	high	prop-caller	1.14	via 4acc0f	
+0049d814	CRaid::DeleteRaidMembe	CRaid::DeleteRaidMember	CRaid::DeleteRaidMember(SCRaidMessage *)	high	prop-caller	1.08	via 4305fc	
+0049e7ec	CRaid::ProcessRaidMembershipChanges	CRaid::DetermineRaidChanges	CRaid::DetermineRaidChanges(char *)	high	prop-callee	0.91	via 49d377	
+004a1512	CDisplay_SwapHead2	CDisplay::SwapHead	CDisplay::SwapHead(EQPlayer *,int,int,int,int)	high	anchor	12.44	'%sHE%02d_DMSPRITEDEF'; 'BAMHE0003'; 'BAMHE0004'; 'CHAIN'	name already on 4a1735
+004a3089	EQSwitch_UpdateDoorPosition	CDisplay::SlideSwitchLeftRight	CDisplay::SlideSwitchLeftRight(EQSwitch *,float,int,float)	high	prop-caller	1.21	via 521815	
+004a3237	EQSwitch_UpdateDoorStates	CDisplay::ProcessSwitches	CDisplay::ProcessSwitches(void)	high	anchor	3.71	0x2932e00; 0x3e8; 0x3ee66666; 0x3f400000	
+004a3b4b	CDisplay_default_camera	CDisplay::default_cameras	CDisplay::default_cameras(void)	high	anchor	3.32	0x4043d6e0; 0x41070a28; 0x41700000; 0x41900000	
+004a4418	CDisplay_GetIniRaceName	CDisplay::InitWorld	CDisplay::InitWorld(void)	high	anchor	39.31	'.\\WORLDCACHE.BIN'; 'AllLuclinPcModelsOff'; 'Armor and Equipment'; 'Character Equipment Files'	name already on 4a44f4
+004a60b5	InitializeGameUserInterface	CDisplay::InitGameUI	CDisplay::InitGameUI(void)	high	anchor	14.64	'A_DragItem'; 'A_InvEar'; 'A_SpellBook01'; 'A_SpellBook02'	
+004aa43d	loadUserDefinedColors	CDisplay::InitUserDefinedColors	CDisplay::InitUserDefinedColors(void)	high	prop-caller	1.16	via 4aa2ee	
+004b459c	CDisplay_MoveLocalPlayerToSafeCoords	msg_vehicle_reset	msg_vehicle_reset(connection_t *,uint,char *,uint)	high	prop-caller	0.87	via 4b3a84	name already on 4de593
+004b4c36	AltAdvEntry_initializeAltAdvancement	EQ_AltAbility::EQ_AltAbility	EQ_AltAbility::EQ_AltAbility(short)	high	anchor	27.96	0x12c; 0x1a4; 0x1e0; 0x200	
+004b79ab	AltAdvManager_CalculateInstrumentMasteryMod	AltAdvManager::CalculateSingingMasteryMod	AltAdvManager::CalculateSingingMasteryMod(EQ_PC *,int)	high	prop-callee	0.98	via 4c589a	name already on 4b7a1a
+004b7a1a	AltAdvManager_CalculateSingingMasteryMod	AltAdvManager::CalculateInstrumentMasteryMod	AltAdvManager::CalculateInstrumentMasteryMod(EQ_PC *)	high	prop-callee	1.01	via 4c589a	name already on 4b79ab
+004b8231	AltAdvManager_Add_MGB_for_Beastlords_fix	AltAdvManager::GetAbilityReqs	AltAdvManager::GetAbilityReqs(char *,int)	high	anchor	2.47	0x889; 0x88a; 0x88b; 0x88c	name already on 4b8b78
+004c0102	CDisplay::SetGenericEnvironment_StunRelated	EQ_Character::UnStunMe	EQ_Character::UnStunMe(void)	high	prop-caller	0.88	via 4aa8ea	class differs
+004c358d	EQ_Character::HasEnoughItemsForSpell	EQ_Character::FindItemQty	EQ_Character::FindItemQty(short,short)	high	prop-caller	1.00	via 4f0bd4	
+004c3fe3	EQ_Character::GetSpellFocusChanceBonus	EQ_Character::GetFocusConserveRegChance	EQ_Character::GetFocusConserveRegChance(EQ_Spell const*,EQ_Equipment **)	high	prop-caller	1.12	via 4c41b5	
+004c4753	EQ_Character_IsRoguePoison	IsRoguePoison	IsRoguePoison(short)	high	anchor	3.14	0x1dc; 0x337; 0x5bf; 0xa97	
+004d0e88	InitializeSkillData	EqSoundManager::EqSoundManager	EqSoundManager::EqSoundManager(bool)	high	prop-caller	1.21	via 4d4ebf	name already on 4d482a,4d4ba8
+004d5b50	SoundManager::CreateSoundEmitter	EqSoundManager::CreateOldEmitter	EqSoundManager::CreateOldEmitter(int,float,float,float,int,int,int,float,int,int,int)	high	prop-caller	1.15	via 550af8	class differs
+004d6991	_PackFSData_PackFSData	SharedArray<char>::SharedArray	SharedArray<char>::SharedArray(uint)	high	prop-caller	1.20	via 564c00	
+004d725d	EQ_Spell_IsSPAIgnoredByStacking	LoadAllEffects	LoadAllEffects(void)	high	prop-caller	1.05	via 4d77a6	
+004d77a6	loadSpellEffectsFromFile	GetEffFiles	GetEffFiles(void)	high	anchor	7.98	'Error allocating new spell effect table; 'Error reading new spell effect table\n'; 'Error reading spell effect table\n'; 'spells.eff'	
+004d796b	saveSpellEffectsToFile	WriteSpellEffects	WriteSpellEffects(void)	high	anchor	5.56	'Error opening spells.eff to write\n'; 'Error writing spell effect table\n'; 'spells.eff'; 0x100	
+004d7a21	initializeHotkeyLabels	CDisplay::GetAlternateAnimTag	CDisplay::GetAlternateAnimTag(char *,char *,uchar)	high	anchor	55.03	'ABH'; 'ARM'; 'AVM'; 'BET'	
+004d8cab	initializeHierarchicalSprite	CDisplay::InitAnimationTracks	CDisplay::InitAnimationTracks(EQHSprite *,T3D_tagACTORINSTANCE *,EQPlayer *)	high	anchor	5.85	'%s%c%sTRACK'; '%s%s'; '%s%sTRACK'; '%sTUNIC_POINT_DAG'	
+004d938f	CDisplay::PlayAnimationTrack2	CDisplay::PlayAnimationTrack	CDisplay::PlayAnimationTrack(EQPlayer *,int,int,int,float,int,uchar)	high	prop-callee	0.86	via 4d933a	name already on 4d933a
+004d9e71	CDisplay::UpdateAttachmentAnimations	CDisplay::PlayAttachmentAnimationTracks	CDisplay::PlayAttachmentAnimationTracks(EQPlayer *,int,int,int,int,float,int,uchar)	high	prop-callee	1.10	via 4d938f	
+004db384	CDisplay::DoCamAi_handle_mouselook	CDisplay::DoCamAi	CDisplay::DoCamAi(EQPlayer *)	high	anchor	8.85	'(1st) Error: Bad region number in camer; '* 1st Bad Camera Location %f, %f, %f, e; '* 3rd Bad Camera Location %f, %f, %f, e; 'Error: Bad region number in camera (%d)	
+004e10bf	msg_snd_ieq	CEverQuest::msgStartIeq	CEverQuest::msgStartIeq(void *)	high	prop-callee	1.05	via 4e14cc	
+004e34b4	CBazaarWnd_HandleBazaarMsg	msg_handle_bazaar	msg_handle_bazaar(connection_t *,uint,char *,uint)	high	anchor	7.25	'There are currently %d traders and %d i; 'Type /bazaar to begin viewing items for; 'Welcome to The Bazaar!'	
+004e3c33	msg_delete_item	msg_delete_iitem	msg_delete_iitem(changeItem const*)	high	prop-caller	0.91	via 53dabf	
+004e42cf	handlePetitionRequest	msg_pq_checkout	msg_pq_checkout(petitionQtype const*,int)	high	prop-caller	1.20	via 42e20c	
+004ef4be	EQ_PC_MakeNPCCorpseName	MakeNPCCorpseName	MakeNPCCorpseName(char *,ushort)	high	anchor	2.88	"'s_corpse%u"	
+004f0db4	CanItemEquipInSlot	CheckLoc	CheckLoc(EQ_PC *,long,short,EQ_Item *)	high	prop-caller	0.97	via 4b9f08	
+004f3ddb	/surname	do_surname	do_surname(EQPlayer *,char *)	high	prop-caller	1.23	via 53d8de	
+004f43e2	/zone	do_switchzone	do_switchzone(EQPlayer *,char *)	high	anchor	3.93	'in do_switchzone, getting safe coords\n; 'zone %s converted to id %d\n'	
+004f4972	/guildmotd	do_guildmotd	do_guildmotd(EQPlayer *,char *)	high	anchor	2.67	'%s - %s'; 0x1ff; 0x244	
+004f6439	/chat	do_chat	do_chat(EQPlayer *,char *)	high	prop-caller	1.14	via 524de9	
+004f7ddd	/hail	do_hail	do_hail(EQPlayer *,char *)	high	prop-caller	0.98	via 53859a	
+004f8172	/say	do_say	do_say(EQPlayer *,char *)	high	prop-caller	0.85	via 4c6b6d	
+004f839a	/ttell	do_ttell	do_ttell(EQPlayer *,char *)	high	prop-caller	0.90	via 5367fb	
+004f85c1	/reply	do_reply	do_reply(EQPlayer *,char *)	high	anchor	2.56	';tell %s %s'	
+004f8655	/loadskin	do_loadskin	do_loadskin(EQPlayer *,char *)	high	anchor	2.16	'Main'; 'UISkin'; 0xc34; 0xc35	
+004f8754	/pet	do_pet	do_pet(EQPlayer *,char *)	high	anchor	5.47	'#%s'; '#a_%s'; 'a_%s'; 0xcc8	
+004f92f5	/help	do_help	do_help(EQPlayer *,char *)	high	anchor	4.19	'  %s'; '---------------------------------------; 0x111	
+004f98b1	/tracksort	do_tracksort	do_tracksort(EQPlayer *,char *)	high	anchor	5.91	'CONSIDER'; 'DISTANCE'; 'Defaults'; 'NORMAL'	
+004f9b3b	/trackfilter	do_trackfilter	do_trackfilter(EQPlayer *,char *)	high	prop-caller	1.15	via 438d53	
+004fa100	/mixahead	do_mixahead	do_mixahead(EQPlayer *,char *)	high	anchor	2.42	'Defaults'; 'SoundMixAhead'	
+004fa8c5	/quit_or_/exit	do_quit	do_quit(EQPlayer *,char *)	high	anchor	2.14	'*** DISCONNECTING: Quit command receive; 0x3e8	
+004faa05	/showgrass	do_showgrass	do_showgrass(EQPlayer *,char *)	high	prop-caller	1.03	via 4b2043	
+004fb489	/afk	do_afk	do_afk(EQPlayer *,char *)	high	anchor	4.49	';afk off silent'; ';afk on silent'; 0x111	
+004fbb72	/note	do_note	do_note(EQPlayer *,char *)	high	prop-caller	1.33	via 42e915	
+004fbc3a	/filter	do_filter	do_filter(EQPlayer *,char *)	high	anchor	7.96	0x111; 0x523; 0x524; 0x525	
+004fc7d6	/ignore	do_ignore	do_ignore(EQPlayer *,char *)	high	prop-caller	0.88	via 41c5d6	
+004fcc2e	/becomenpc	do_becomenpc	do_becomenpc(EQPlayer *,char *)	high	anchor	15.67	'%s is now able to kill anyone (or be ki; 'Changing %s to race: %s.'; 'FORMAT: /becomenpc <race#> [sex (M, F, ; 'You can only change PCs.'	
+004fd688	/shield	do_shield	do_shield(EQPlayer *,char *)	high	anchor	2.37	0x111; 0xcce; 0xfbe; 0xfbf	
+004fdb25	/chatfontsize	do_invwinlabels	do_invwinlabels(EQPlayer *,char *)	high	anchor	3.27	'Defaults'; 'FALSE'; 'InvWinLabels'; 'Inventory Window Labels *OFF*'	
+004fdcfb	WriteWindowColor	WriteWindowColors	WriteWindowColors(char *,int,int,int,int)	high	prop-callee	1.18	via 4fddcd	
+004fddcd	/wincolor	do_wincolor	do_wincolor(EQPlayer *,char *)	high	anchor	22.16	'<red> <green> <blue> -> 0 to 255'; '<trans> -> 0 = off, 1 = 25, 2 = 50, 3 =; '<window name> -> CHAT, SPELL, PLAYER, P; 'Format: /wincolor <window name> <red> <	
+004fe3a2	/usercolor	do_usercolor	do_usercolor(EQPlayer *,char *)	high	anchor	183.32	"To display a list of usercolor #'s use ; ' 1 - Say'; ' 10 - You hit other'; ' 11 - Other hits you'	
+004fecba	/serverfilter	do_serverfilter	do_serverfilter(EQPlayer *,char *)	high	anchor	4.75	'Defaults'; 'Format: /serverfilter <on/off>'; 'Server side MSG filtering is *OFF*'; 'Server side MSG filtering is *ON*'	
+004ff0b3	/particledensity	do_pclouddensity	do_pclouddensity(EQPlayer *,char *)	high	anchor	5.04	'HIG'; 'LOW'; 'MED'; 'OFF'	
+004ff36a	/hotbutton	do_hotbutton	do_hotbutton(EQPlayer *,char *)	high	prop-caller	0.93	via 4ff251	
+004ff84f	/shownames	do_shownames	do_shownames(EQPlayer *,char *)	high	prop-caller	1.11	via 4b143b	
+004ff9d9	/shownpcnames	do_shownpcnames	do_shownpcnames(EQPlayer *,char *)	high	anchor	3.89	'SHOWNPCNAMES *OFF*'; 'SHOWNPCNAMES *ON*'; 0x111	
+004ffb00	/viewport	do_viewport	do_viewport(EQPlayer *,char *)	high	anchor	3.56	'ViewPort%dx%d'; 'reset'; 'x=%d y=%d w=%d h=%d'; 0x111	
+00500106	/join	do_join	do_join(EQPlayer *,char *)	high	anchor	11.00	'   or  /join <channel name>:<password>'; ';join %s'; 'Usage: /join <channel name>'; 'You can also specify multiple channels 	
+00500186	/leave	do_leave	do_leave(EQPlayer *,char *)	high	anchor	4.94	';leave %s'; ';leave'	
+005001dc	/list	do_list	do_list(EQPlayer *,char *)	high	anchor	3.71	';list %s'; ';list'	
+00500221	/announce	do_announce	do_announce(EQPlayer *,char *)	high	anchor	4.94	';announce %s'; ';announce'	
+00500373	/hitsmode	do_hitsmode	do_hitsmode(EQPlayer *,char *)	high	anchor	62.98	"   note: m5 is only valid for My Attack; '   <BG> is 1 or 0 to turn on or off the; '   <COUNT> is how many lines from 1 to ; '   <FONTSIZE> is a font size of 0, 1, o	
+00509e09	EQPlayer::CanIHitTarget	EQPlayer::CanIHit	EQPlayer::CanIHit(EQPlayer*,float)	high	prop-caller	1.37	via 50996a	
+00517eaa	initializeActorSocialState	EQPlayer::SetSounds	EQPlayer::SetSounds(void)	high	anchor	24.88	0x100; 0x101; 0x102; 0x103	name already on 50c2c9
+00520a85	IsPlayerInvulnerable	EQPlayer::Levitating	EQPlayer::Levitating(void)	high	prop-caller	0.94	via 4c6b6d	
+005215cd	ToggleDoorState	EQSwitch::RepopSwitch	EQSwitch::RepopSwitch(void)	high	prop-caller	0.93	via 521d91	
+0052160f	DoorTable_CalculateDoorMovementParameters	EQSwitch::TopSpeed	EQSwitch::TopSpeed(float *)	high	anchor	2.52	0x3ccccccd; 0x3d99999a; 0x3e000000; 0x3ec00000	
+0052c64a	DoSprite_or_ParticleEffectNew	DoParticleEffectNew	DoParticleEffectNew(int,int,SpellEffectNew *,EQPlayer *,EQPlayer *,_EQLOC *,EQMissile *,ulong,bool)	high	anchor	7.82	'%sBOFOOTL_DAG'; '%sBOFOOTR_DAG'; '%sBO_L_DAG'; '%sBO_R_DAG'	name already on 4e8208
+0052d997	CEverQuest_GetLangDesc	CEverQuest::GetRaceDesc	CEverQuest::GetRaceDesc(short)	high	anchor	127.85	'UNKNOWN RACE'; 0x5be; 0x5bf; 0x5c0	name already on 52ea51
+0053069c	CEverQuest::AcceptGroupInvite	CEverQuest::Follow	CEverQuest::Follow(void)	high	prop-callee	0.85	via 4033a0	
+00530c7b	CEverQuest_Camp	CEverQuest::Sit	CEverQuest::Sit(void)	high	prop-caller	0.85	via 4c6b6d	name already on 530bd1
+005380fd	print_chat_dsp_chat_2	CEverQuest::dsp_chat	CEverQuest::dsp_chat(char const*)	high	prop-callee	0.91	via 416e5b	
+0053cad1	CEverQuest::initializeNetworkGame	CEverQuest::StartNetworkGame	CEverQuest::StartNetworkGame(HWND__ *,HINSTANCE__ *,char *)	high	anchor	22.16	'Character is %s.\n'; 'Clearing display buffers.\n'; 'Discon.bmp'; 'Display buffers cleared.\n'	
+0054050c	CEverquest_ExecuteCmd	ExecuteCmd	ExecuteCmd(int,int,int)	high	anchor	19.41	'%s %s '; '%s '; '/rtarget %s '; '/rtarget'	
+00543cb9	CEverQuest::ProcessGameLoop	CEverQuest::ProcessGame	CEverQuest::ProcessGame(HWND__ *,HINSTANCE__ *)	high	anchor	66.88	"Couldn't connect to network, creating s; "\nCouldn't connect to network, creating; '*** ERROR: ProcessGame could not authen; '*** WARNING: ProcessGame.  Dropped out 	
+005460b5	CEverQuest::MoveToZone_2	CEverQuest::MoveToZone	CEverQuest::MoveToZone(char *,char *,int,ZONE_REQ_REASON)	high	anchor	7.35	'ERROR: zone (%s) is unavailable (reason; 'Your Home Zone is unavailable, going ba; 'qrg'; 'switching to zone: %s\n'	name already on 546081
+005473c3	ProcessLimboBuffer_fn_main_loop	ProcessLimboBuffer	ProcessLimboBuffer(void)	high	prop-caller	0.93	via 4d518b	
+00550dcf	parseStringTableEntry	StringItem::load	StringItem::load(__sFILE *,int)	high	prop-callee	0.89	via 550f9a	
+00559075	LoadConfigurationData	UpdateKeyTables	UpdateKeyTables(void)	high	prop-callee	0.90	via 559113	
+00559c98	WinMain_EQMainWindowProcedure	WinMain	_WinMain	high	anchor	4.24	'SETD'; 'Starting EverQuest.\n'; 'login'; 'password'	
+0055be40	process_network_packet	rdp_handle_data_recv	rdp_handle_data_recv(rdp_t *,char *,int,sockaddr *)	high	anchor	2.90	'%s illegal message\n'; '%s invalid size (%u)\n'	
+0055d560	initialize_network_connection	rdp_create	_rdp_create	high	anchor	2.85	'icmp'; 'udp'; 0x101; 0x3e8	
+0055db20	formatAddressToString	format_sockaddr	_format_sockaddr	high	prop-callee	1.55	via 55f280	
+0055e330	NetworkConnection_ValidateNetworkPacket	connection_parse_and_validate_arrival	connection_parse_and_validate_arrival(connection_t *,ushort *,ushort,_rdp_header_t *)	high	anchor	2.19	'%s received short packet %u < %u\n'	
+0055e5d0	NetworkConnection::process_network_packet_data	connection_record_arrival	connection_record_arrival(connection_t *,_rdp_header_t *,uint *)	high	prop-caller	0.89	via 55f5c0	
+0055f280	NetworkConnection_ValidatePacketAcknowledgementData	tx_validate_ack_arrival	tx_validate_ack_arrival(connection_t *,_rdp_header_t *,uint *)	high	anchor	14.95	'%s ack for ancient/unsent: %i=%u-%u\n'; '%s both ack bits set: %04x ( %s%s%s%s%s; '%s last byte in ack mask is empty: %x\n; 'FIN '	
+0055f5c0	NetworkConnection_process_acks_and_resends	tx_record_ack_arrival	tx_record_ack_arrival(connection_t *,_rdp_header_t *)	high	anchor	5.49	'ackthru [%u'; 'maskoffset [%u'; 0x200	
+00562580	NetworkConnection_ValidateMessageId	rx_validate_msgid_arrival	rx_validate_msgid_arrival(connection_t *,_rdp_header_t *)	high	anchor	2.71	'%s bad msgid %i=%u-%u-%u, %s%u\n'; 'SYN '	
+00562680	NetworkConnection_ValidatePacketFragment	rx_validate_fragment_arrival	rx_validate_fragment_arrival(connection_t *,_rdp_header_t *)	high	anchor	4.22	'%s bad fragment size fragid:%u part:%u/; '%s bad fragment: %u %u %u %u %u\n'; 0x200	
+00562800	NetworkConnection_ValidateStreamId	rx_validate_stream_arrival	rx_validate_stream_arrival(connection_t *,_rdp_header_t *)	high	anchor	2.13	'%s bad stream id: %u >= %u\n'	
+00562880	NetworkConnection_process_sequence_number	rx_record_msgid_arrival	rx_record_msgid_arrival(connection_t *,ushort)	high	prop-caller	0.96	via 5646c0	
+00562f40	encryptPacketData	rdp_encode	rdp_encode(void *,int)	high	anchor	2.29	' daddy?'	
+00563cc0	getWinsockErrorString	net_strerror	_net_strerror	high	anchor	122.37	'WSAEACCES'; 'WSAEADDRINUSE'; 'WSAEADDRNOTAVAIL'; 'WSAEAFNOSUPPORT'	
+005657c0	PackFileSystem_ReadPackFileData	PackFile::read	PackFile::read(void *,int)	high	prop-caller	1.44	via 564c00	
+00567370	SharedPointer::SharedPointer	_PackFSData::_PackFSData	_PackFSData::_PackFSData(void)	high	prop-callee	0.86	via 564f60	name already on 4d6991,4d6a5d,4d6a79; class differs
+005687a0	processInflateBlocks	inflate_blocks	inflate_blocks(inflate_blocks_state *,z_stream_s *,int)	high	anchor	6.69	'invalid bit length repeat'; 'invalid block type'; 'invalid stored block lengths'; 'too many length or distance symbols'	
+0056aab0	buildHuffmanTree	inflate_trees_bits	inflate_trees_bits(uint *,uint *,inflate_huft_s **,z_stream_s *)	high	anchor	4.43	'incomplete dynamic bit lengths tree'; 'oversubscribed dynamic bit lengths tree	
+0056b030	buildHuffmanTrees	inflate_trees_dynamic	inflate_trees_dynamic(uint,uint,uint *,uint *,uint *,inflate_huft_s **,inflate_huft_s **,z_stream_s *)	high	anchor	4.62	'incomplete literal/length tree'; 'oversubscribed literal/length tree'; 0x101	
+00573600	CXWnd::MoveAndInvalidate	CXWnd::Move	CXWnd::Move(CXRect)	high	prop-callee	0.98	via 417bf1	name already on 573560
+00573e80	CXWnd::HandleStmlWindowKeyPress	CXWnd::DoAllDrawing	CXWnd::DoAllDrawing(void)	high	anchor	8.65	'CXWnd::Draw failed\n'; 'DrawBackground failed\n'; 'DrawCaret failed\n'; 'DrawChildren failed\n'	name already on 573fb0
+00574420	CXWnd::DrawClientBackground	CXWnd::DrawBackground	CXWnd::DrawBackground(void)	high	anchor	2.24	'CUiTexturePiece::Tile failed\n'; 0xff000000	
+00574a40	CXWnd::7	CXWnd::Bottom	CXWnd::Bottom(void)	high	prop-callee	0.87	via 419d5d	
+00574f60	CXWnd::UpdateWindowPositionAndStyle	CXWnd::SetAttributesFromSidl	CXWnd::SetAttributesFromSidl(CParamScreenPiece *)	high	prop-caller	0.86	via 573600	
+00575f30	CXStr::CXStr3	CXStr::CXStr	CXStr::CXStr(char const*)	high	prop-callee	0.95	via 40557d	name already on 40221d,402247,408195,5760a0
+00576190	CXStr::operator=_InitKeyBindStr	CXStr::operator=	CXStr::operator=(char const*)	high	prop-callee	0.93	via 408635	name already on 404079,408208,4136f2,576a70,5770d0,577430
+005770b0	CXStr::reserveStringCapacity	CXStr::BlankPreAllocate	CXStr::BlankPreAllocate(int)	high	prop-callee	0.92	via 4083a2	
+005774c0	CXStr::appendCharToString	CXStr::operator+=	CXStr::operator+=(wchar_t)	high	prop-callee	0.94	via 584540	name already on 404079,408208,4136f2,576a70,5770d0,577430
+00577d90	CXStr::removeCharacterFromString	CXStr::StripAll	CXStr::StripAll(char)	high	prop-caller	0.91	via 577510	
+00581650	CStmlWnd_ParseColorValue	CStmlWnd::ParseTagColor	CStmlWnd::ParseTagColor(CXStr,ulong *)	high	anchor	14.73	'AQUA'; 'BLACK'; 'BLUE'; 'FUCHSIA'	
+00581b20	CStmlWnd_InitializeHtmlEntityMappings	__static_initialization_and_destruction_0	__static_initialization_and_destruction_0(int,int)	high	anchor	2.01	'AMP'; 'NBSP'; 'QUOT'	compiler-generated
+00581ea0	CStmlWnd_ParseTargetAttribute	CStmlWnd::ParseLinkTarget	CStmlWnd::ParseLinkTarget(CXStr,ESTMLTargetValue *)	high	anchor	2.18	'_BLANK'; '_SELF'	
+00584540	CStmlWnd::ParseHtmlTable	CStmlWnd::ParseSTMLTable	CStmlWnd::ParseSTMLTable(CXStr,int *,CXStr,SParseVariables *)	high	anchor	19.11	'/CAPTION'; '/COLGROUP'; '/TABLE'; '/TBODY'	
+00585cf0	CStmlWnd::ParseHtmlTableAttributes	CStmlWnd::ParseSTMLTableAttributes	CStmlWnd::ParseSTMLTableAttributes(CXStr,STable *)	high	anchor	7.02	'ALIGN'; 'BGCOLOR'; 'BORDER'; 'CELLPADDING'	
+0058b070	XMLDocument::resetXmlDocument	CXMLSOMDocumentBase::Init	CXMLSOMDocumentBase::Init(void)	high	anchor	2.19	'CParam'; 'Param'	class differs
+0058d640	XMLDocument::loadXmlDocument	CXMLSOMDocumentBase::XMLReadNoValidate	CXMLSOMDocumentBase::XMLReadNoValidate(CXStr,CXStr,CXStr)	high	anchor	2.42	' not found in directory '; '.  Attempting to use file from Default ; '.  Ignoring error in AVATAR client.'; 'Warning: file '	class differs
+0058dc90	XMLDocument::processXmlIncludes	CXMLSOMDocumentBase::XMLProcessComposite	CXMLSOMDocumentBase::XMLProcessComposite(CXStr,CXStr)	high	anchor	4.12	'Composite'; 'Include'; 'Unknown Composite Type found in documen	class differs
+0058e4c0	mergeXmlSchemas	CXMLSOMDocumentBase::XMLMerge	CXMLSOMDocumentBase::XMLMerge(CXMLSOMDocumentBase&)	high	anchor	3.05	'Schema'; 'XMLMerge() Expected a Schema section in; 'XMLMerge() Expected a Schema section in	
+0058e770	printStringAndFreeResources	CXMLSOMDocumentBase::SetErrorMsgAtLine	CXMLSOMDocumentBase::SetErrorMsgAtLine(CXStr,int,CXStr)	high	prop-callee	1.00	via 590700	
+0058e8d0	XMLDocument::parseXmlEnumerationType	CXMLSOMDocumentBase::ValidateSchemaSimpleTypeNode	CXMLSOMDocumentBase::ValidateSchemaSimpleTypeNode(CXMLSOMSimpleType &)	high	anchor	20.04	'End'; 'None'; 'Schema error - <xsd:enumeration value="; 'Schema error - <xsd:restriction base="x	class differs
+0058edc0	XMLDocument::parseXmlComplexType	CXMLSOMDocumentBase::ValidateSchemaElementType	CXMLSOMDocumentBase::ValidateSchemaElementType(void)	high	anchor	20.30	"Schema error - illegal scope value, exp; 'Schema error - Duplicate name %s'; 'Schema error - Expecting element|attrib; 'Schema error - Expecting name = "value"	class differs
+00590030	XMLDocument::parseXmlSchema	CXMLSOMDocumentBase::ValidateSchemaDefinition	CXMLSOMDocumentBase::ValidateSchemaDefinition(void)	high	anchor	12.58	'ElementType'; 'EverQuestData'; 'EverQuestDataTypes'; 'Expected a Schema section'	class differs
+00590370	XMLDocument::parseSchemaSection	CXMLSOMDocumentBase::ValidateSchemaCategories	CXMLSOMDocumentBase::ValidateSchemaCategories(void)	high	anchor	6.05	"Schema error - Couldn't add item %s"; 'Expected a Schema section'; 'Schema error - Duplicate item %s'; 'Schema error - Expecting a item'	class differs
+00590700	XMLDocument::validateXmlSchemaTypes	CXMLSOMDocumentBase::ValidateSchemaTypeRefs	CXMLSOMDocumentBase::ValidateSchemaTypeRefs(void)	high	anchor	9.12	"Schema error - Couldn't find superType ; "Schema error - Couldn't find type %s"; 'BLOB'; 'boolean'	class differs
+00590ce0	XMLDocument::validateXmlSchemaItems	CXMLSOMDocumentBase::ValidateData	CXMLSOMDocumentBase::ValidateData(void)	high	anchor	5.27	'Data error - Expecting a item %s'; 'Data error - Expecting an element type ; 'Expected a Schema section'; 'Schema'	class differs
+00594930	InitializeCustomWindow	CButtonWnd::CButtonWnd	CButtonWnd::CButtonWnd(CXWnd *,uint,CXRect,CXPoint,CXSize,CTextureAnimation *,CTextureAnimation *,CTextureAnimation *,CTextureAnimation *,CTextureAnimation *,CTextureAnimation *,CTextureAnimation *,CTextureAnimation *,CTextureAnimation *,CTextureAnimation *)	high	prop-caller	0.86	via 570e20	
+0059f270	CXWndManager::HandleLeftMouseDown	CXWndManager::HandleLButtonDown	CXWndManager::HandleLButtonDown(CXPoint)	high	anchor	2.07	'HandleLButtonDown failed\n'	
+005a11d0	CXWndManager::SetGlobalAlphaForAllWindows	CXWndManager::SetGlobalAlpha	CXWndManager::SetGlobalAlpha(uchar)	high	prop-caller	1.31	via 4374fa	
+005a1290	CXWndManager::SetGlobalFadeAlpha	CXWndManager::SetGlobalFadeToAlpha	CXWndManager::SetGlobalFadeToAlpha(uchar)	high	prop-caller	1.35	via 573550	
+005a1a10	CComboWnd::HandleComboWindowClick	CComboWnd::HandleLButtonDown	CComboWnd::HandleLButtonDown(CXPoint,uint)	high	prop-caller	0.86	via 5a0b40	
+005a4590	CEditWnd::GetEscapedText	CEditWnd::GetSTMLSafeText	CEditWnd::GetSTMLSafeText(void)	high	prop-callee	1.29	via 433719	
+005abe50	parseXmlToken	CParseTokXML::NextToken	CParseTokXML::NextToken(void)	high	prop-callee	0.97	via 5ac610	
+005ac590	CParseTokenXML::expectXmlToken	CParseTokensXML::Accept	CParseTokensXML::Accept(ETokTypeXML)	high	prop-callee	1.36	via 5aca40	class differs
+005acd40	XMLParser_parseXmlElement	CXMLSOMParser::ParseNode	CXMLSOMParser::ParseNode(void)	high	prop-caller	0.86	via 5aca40	
+005adec0	clearHashTableResources	CHashCXStrInt32::Reset	CHashCXStrInt32::Reset(void)	high	prop-callee	0.89	via 5aa1b0	
+005ae160	CParamGauge_CParamGauge	XMLParamAlloc	XMLParamAlloc(int,CParam const*)	high	anchor	19.31	'Button'; 'ButtonDrawTemplate'; 'Class'; 'Combobox'	
+005b3640	TextureElement_processTextureXmlData	CParamFrame::ReadFromXMLSOM	CParamFrame::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.22	via 5b2620	
+005b45b0	UILayout_processUILayoutFromXML	CParamUi2DAnimation::ReadFromXMLSOM	CParamUi2DAnimation::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.46	via 58c990	
+005b4c10	ButtonDrawTemplate::ButtonDrawTemplate	CParamButtonDrawTemplate::CParamButtonDrawTemplate	CParamButtonDrawTemplate::CParamButtonDrawTemplate(void)	high	prop-callee	0.96	via 5b65d0	class differs
+005b4e00	processUIAnimationStatesFromXML	CParamButtonDrawTemplate::ReadFromXMLSOM	CParamButtonDrawTemplate::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.37	via 5c4ff0	
+005b5300	CreateUIElementByType::CreateUIElementByType	CParamGaugeDrawTemplate::CParamGaugeDrawTemplate	CParamGaugeDrawTemplate::CParamGaugeDrawTemplate(void)	high	prop-callee	0.96	via 5bca90	class differs
+005b5510	UIElement::processUIAnimationXml	CParamGaugeDrawTemplate::ReadFromXMLSOM	CParamGaugeDrawTemplate::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.39	via 5c4ff0	class differs
+005b59f0	UIElement::processAnimationXmlProperties	CParamSpellGemDrawTemplate::ReadFromXMLSOM	CParamSpellGemDrawTemplate::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.35	via 5c4ff0	class differs
+005b5e90	UIElement::processUIAnimationXmlProperties	CParamFrameTemplate::ReadFromXMLSOM	CParamFrameTemplate::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.33	via 5c4ff0	class differs
+005b65d0	initScrollbarDrawTemplate	CParamScrollbarDrawTemplate::CParamScrollbarDrawTemplate	CParamScrollbarDrawTemplate::CParamScrollbarDrawTemplate(void)	high	prop-callee	0.85	via 5ae160	
+005b67e0	Scrollbarelement_processScrollbarXmlElements	CParamScrollbarDrawTemplate::ReadFromXMLSOM	CParamScrollbarDrawTemplate::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.16	via 5b2620	
+005b7280	WindowClass_initializeWindowComponents	CParamWindowDrawTemplate::ReadFromXMLSOM	CParamWindowDrawTemplate::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.25	via 5c4ff0	
+005b8160	UISlider::processUISliderXmlData	CParamSliderDrawTemplate::ReadFromXMLSOM	CParamSliderDrawTemplate::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	0.93	via 5c4ff0	class differs
+005b8ae0	UIElement::ProcessBaseProperties	CParamScreenPiece::ReadFromXMLSOM	CParamScreenPiece::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-callee	1.51	via 5bad10	class differs
+005b9970	FrameObject_processFrameAutoDrawProperty	CParamStaticScreenPiece::ReadFromXMLSOM	CParamStaticScreenPiece::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.12	via 5b8ae0	
+005b99f0	initializeStaticAnimationElement	CParamStaticAnimation::CParamStaticAnimation	CParamStaticAnimation::CParamStaticAnimation(void)	high	prop-callee	1.03	via 5ae160	
+005b9a90	FrameObject_processFrameAnimationProperty	CParamStaticAnimation::ReadFromXMLSOM	CParamStaticAnimation::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	0.99	via 5b9970	
+005b9b90	StaticTextElement::StaticTextElement	CParamStaticText::CParamStaticText	CParamStaticText::CParamStaticText(void)	high	prop-callee	0.99	via 5ae160	class differs
+005b9e10	ObjectData_serializeObjectWithFlags	CParamStaticText::ReadFromXMLSOM	CParamStaticText::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.06	via 5b9970	
+005b9f70	StaticFrame::StaticFrame	CParamStaticFrame::CParamStaticFrame	CParamStaticFrame::CParamStaticFrame(void)	high	prop-callee	1.03	via 5ae160	class differs
+005ba280	StaticHeaderElement::StaticHeaderElement	CParamStaticHeader::CParamStaticHeader	CParamStaticHeader::CParamStaticHeader(void)	high	prop-callee	1.00	via 5ae160	class differs
+005ba610	FrameObject_processFrameTemplate	CParamStaticHeader::ReadFromXMLSOM	CParamStaticHeader::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.07	via 5b9970	
+005bad10	UIElement::ProcessUIElementStyles	CParamControl::ReadFromXMLSOM	CParamControl::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-callee	1.41	via 5bb7c0	class differs
+005baf70	ListboxColumnElement::ListboxColumnElement	CParamListboxColumn::CParamListboxColumn	CParamListboxColumn::CParamListboxColumn(void)	high	prop-callee	0.92	via 5ae160	class differs
+005bb0f0	processColumnHeaderXml	CParamListboxColumn::ReadFromXMLSOM	CParamListboxColumn::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.30	via 5c4ff0	
+005bb320	ListboxControl_ListBoxControl	CParamListbox::CParamListbox	CParamListbox::CParamListbox(void)	high	prop-callee	1.02	via 5ae160	
+005bb7c0	ListBox_processListBoxStyles	CParamListbox::ReadFromXMLSOM	CParamListbox::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.29	via 5c1720	
+005bc040	UIElement::processButtonStyles	CParamButton::ReadFromXMLSOM	CParamButton::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.20	via 5bad10	class differs
+005bcf50	GaugeUIElement::processGaugeUIElementStyles	CParamGauge::ReadFromXMLSOM	CParamGauge::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.20	via 5bad10	class differs
+005bd8c0	SpellGemControl::SpellGemControl	CParamSpellGem::CParamSpellGem	CParamSpellGem::CParamSpellGem(void)	high	prop-callee	1.01	via 5ae160	class differs
+005bdc30	UIElement::ProcessSpellGemUIStyles	CParamSpellGem::ReadFromXMLSOM	CParamSpellGem::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.28	via 5bad10	class differs
+005be100	InventorySlotControl::InventorySlotControl	CParamInvSlot::CParamInvSlot	CParamInvSlot::CParamInvSlot(void)	high	prop-callee	1.05	via 5ae160	class differs
+005be3e0	UIItem_ProcessUIItemStyles	CParamInvSlot::ReadFromXMLSOM	CParamInvSlot::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.29	via 5bad10	
+005be5a0	EditboxControl::EditboxControl	CParamEditbox::CParamEditbox	CParamEditbox::CParamEditbox(void)	high	prop-callee	1.06	via 5ae160	class differs
+005be780	getObjectDataSizeWithPadding	CParamEditbox::ReadFromXMLSOM	CParamEditbox::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	0.92	via 5bad10	
+005be8a0	SliderControl::SliderControl	CParamSlider::CParamSlider	CParamSlider::CParamSlider(void)	high	prop-callee	1.03	via 5ae160	class differs
+005beaf0	SliderElement::SliderElement	CParamSlider::ReadFromXMLSOM	CParamSlider::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.12	via 5bad10	class differs
+005bee80	GameObject_serializeGameObject	CParamLabel::ReadFromXMLSOM	CParamLabel::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.09	via 5bad10	
+005bf030	STMLboxControl::STMLboxControl	CParamSTMLbox::CParamSTMLbox	CParamSTMLbox::CParamSTMLbox(void)	high	prop-callee	1.01	via 5ae160	class differs
+005bf280	ComboboxControl::ComboboxControl	CParamCombobox::CParamCombobox	CParamCombobox::CParamCombobox(void)	high	prop-callee	1.00	via 5ae160	class differs
+005bf5c0	ProcessDropdownStyles	CParamCombobox::ReadFromXMLSOM	CParamCombobox::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.28	via 5bad10	
+005bfc30	TabUIElement::ProcessTabUIElement	CParamPage::ReadFromXMLSOM	CParamPage::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.23	via 5bad10	class differs
+005c0450	TabBoxControl::TabBoxControl	CParamTabBox::CParamTabBox	CParamTabBox::CParamTabBox(void)	high	prop-callee	1.00	via 5ae160	class differs
+005c07c0	Tabbox_ProcessTabboxStyles	CParamTabBox::ReadFromXMLSOM	CParamTabBox::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.31	via 5bad10	
+005c09c0	initializeScreenUIElement	CParamScreen::CParamScreen	CParamScreen::CParamScreen(void)	high	prop-callee	0.99	via 5ae160	
+005c0c10	UIElement::ProcessWindowStyles	CParamScreen::ReadFromXMLSOM	CParamScreen::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.30	via 5bad10	class differs
+005c0e10	SuiteDefaultsElement::SuiteDefaultsElement	CParamSuiteDefaults::CParamSuiteDefaults	CParamSuiteDefaults::CParamSuiteDefaults(void)	high	prop-callee	1.03	via 5ae160	class differs
+005c1040	UIElement::processWindowXmlProperties	CParamSuiteDefaults::ReadFromXMLSOM	CParamSuiteDefaults::ReadFromXMLSOM(CXMLSOMDocument &)	high	prop-caller	1.37	via 5c4ff0	class differs
+0040231c	incrementAndGetReference	CXWnd::GetTooltip	CXWnd::GetTooltip(void)	medium	vtable	77.00	slot votes	
+00402377	ProcessFrameAndUpdateText	CXWnd::SetWindowTextA	CXWnd::SetWindowTextA(CXStr)	medium	vtable	75.00	slot votes	
+00402d61	CActionsWnd::HideActionsWindow	CActionsWnd::Deactivate	CActionsWnd::Deactivate(void)	medium	vtable	1.00	slot votes	
+00402e45	CActionsWnd::KeyMapUpdated_UpdateActionWindowKeyTooltips	CGroupWnd::KeyMapUpdated	CGroupWnd::KeyMapUpdated(void)	medium	prop-caller	0.82	via 5756f0	class differs
+00403775	CActionsWnd::UpdateAbilitiesPageButtonStates	CActionsWnd::AbilitiesPageOnProcessFrame	CActionsWnd::AbilitiesPageOnProcessFrame(void)	medium	prop-callee	0.80	via 403160	
+00403f34	CAlarmWnd::ProcessAlarmTrigger	CAlarmWnd::OnProcessFrame	CAlarmWnd::OnProcessFrame(void)	medium	prop-caller	0.66	via 415a80	
+00404de7	memcmp2	UTF8_strcmp	UTF8_strcmp(char *,char *)	medium	prop-callee	0.65	via 403213	
+00407615	CBazaarSearchWnd::DrawBazaarTooltips	CBazaarWnd::PostDraw	CBazaarWnd::PostDraw(void)	medium	vtable	1.00	slot votes	class differs
+004079c5	CBazaarSearchWnd::ProcessBazaarItemSelection	CBazaarWnd::SelectBazaarSlotItem	CBazaarWnd::SelectBazaarSlotItem(int,CTextureAnimation *)	medium	prop-caller	0.74	via 4078ac	class differs
+0040887f	CBookWnd::ParseAndFormatBookContent	CBookWnd::ProcessText	CBookWnd::ProcessText(void)	medium	prop-callee	0.74	via 408635	
+00408c7d	CBreathWnd::UpdateBreathIndicator	CBreathWnd::OnProcessFrame	CBreathWnd::OnProcessFrame(void)	medium	prop-caller	0.83	via 4c0dab	
+0040a2a4	CCastSpellWnd::DrawSpellButtonTooltips	CCastSpellWnd::PostDraw	CCastSpellWnd::PostDraw(void)	medium	vtable	1.00	slot votes	
+0040a5f5	CCastSpellWnd_HandleSpellRightClick_MemorizeSpellFromGem	CCastSpellWnd::HandleSpellRightClick	CCastSpellWnd::HandleSpellRightClick(int)	medium	prop-caller	0.82	via 4d79ea	
+0040bc96	CCharacterCreation::UpdateDeitySelectionButtons	CCharacterCreation::InitNewPC	CCharacterCreation::InitNewPC(void)	medium	prop-caller	0.78	via 40bf14	
+0040c21a	CCharacterCreation::UpdateCharacterCreationUI_screenzerobuttons	CCharacterCreation::UpdateScreenZeroButtons	CCharacterCreation::UpdateScreenZeroButtons(bool)	medium	prop-caller	0.83	via 4bc730	
+0040f1f1	CCharacterSelect::SetButtonsEnabledState	CSpellGemWnd::OnProcessFrame	CSpellGemWnd::OnProcessFrame(void)	medium	prop-caller	0.67	via 573490	class differs
+004107d0	CChatWindow::CleanupChatWindows	CChatManager::~CChatManager	CChatManager::~CChatManager()	medium	prop-caller	0.78	via 417e1b	name already on 4100e2; class differs
+00410c5a	CreateChatWindow	CChatManager::CreateChatWindow	CChatManager::CreateChatWindow(void)	medium	prop-caller	0.74	via 41179c	
+00410e84	CreateChatWindow	CChatManager::CreateChatWindow	CChatManager::CreateChatWindow(char *,int,int,int,char *,int)	medium	prop-caller	0.78	via 41179c	
+00413598	collectUIElementsText	CChatManager::GetAllVisibleText	CChatManager::GetAllVisibleText(CXStr)	medium	anchor	1.53	'\n===================================\n	
+00414f2a	ColorPickerWnd_Activate	CColorPickerWnd::Activate	CColorPickerWnd::Activate(CXWnd *,ulong)	medium	prop-callee	0.72	via 42c85b	
+00414f87	ColorPickerWnd_SetCurrentcolor	CColorPickerWnd::SetCurrentColor	CColorPickerWnd::SetCurrentColor(ulong)	medium	prop-callee	0.81	via 414f2a	
+00419163	CCursorAttachment::DrawCursorAttachment	CCursorAttachment::Draw	CCursorAttachment::Draw(void)	medium	vtable	1.00	slot votes	
+00419176	CCursorAttachment::DrawCursorAttachmentBackground	CCursorAttachment::DrawButtonText	CCursorAttachment::DrawButtonText(void)	medium	prop-caller	0.73	via 5a4a30	
+00419261	CCursorAttachment::DrawCursorAttachmentText	CCursorAttachment::DrawQuantity	CCursorAttachment::DrawQuantity(void)	medium	prop-caller	0.78	via 5a4930	
+0041b342	hideWindowAndClearFileList	CXWnd::Deactivate	CXWnd::Deactivate(void)	medium	vtable	1.00	slot votes	
+0041d1bf	CGemsGameWnd::InitializeGemsGameWindow	CGemsGameWnd::WndNotification	CGemsGameWnd::WndNotification(CXWnd *,uint,void *)	medium	prop-caller	0.74	via 41d2ac	
+0041d272	CGemsGameWnd::InitializeAndShowGemsGameWindow	CGemsGameWnd::Activate	CGemsGameWnd::Activate(void)	medium	prop-caller	0.72	via 41e6f2	
+0041d469	CGemsGameWnd::DrawGemSprite	CGemsGameWnd::DrawSpellGem	CGemsGameWnd::DrawSpellGem(int,CXRect,int,bool)	medium	prop-caller	0.68	via 596430	
+0041d57c	CGemsGameWnd::RenderGameGems	CGemsGameWnd::PostDraw	CGemsGameWnd::PostDraw(void)	medium	prop-caller	0.70	via 41d469	
+0041d753	CGemsGameWnd::ProcessGameState	CGemsGameWnd::OnProcessFrame	CGemsGameWnd::OnProcessFrame(void)	medium	prop-caller	0.75	via 41e4dd	
+0041d83b	CGemsGameWnd::HandleMouseClickInGameArea	CGemsGameWnd::HandleLButtonUp	CGemsGameWnd::HandleLButtonUp(CXPoint,uint)	medium	vtable	1.00	slot votes	
+0041d88a	CGemsGameWnd::SetGamePauseState	CGemsGameWnd::Deactivate	CGemsGameWnd::Deactivate(void)	medium	prop-caller	0.71	via 41e6f2	
+0041e6f2	CGemsGameWnd::UpdateGemsGameWindowUI	CGemsGameWnd::UpdateDisplay	CGemsGameWnd::UpdateDisplay(void)	medium	prop-caller	0.71	via 5750c0	
+0041edde	CGiveWnd::UpdateGiveWindowDisplay	CGiveWnd::UpdateGiveDisplay	CGiveWnd::UpdateGiveDisplay(void)	medium	prop-callee	0.76	via 41ec8e	
+0041f435	LoadUISettingsFromIniFile	CGroupWnd::LoadIniInfo	CGroupWnd::LoadIniInfo(void)	medium	vtable	1.00	slot votes	
+0041f4d4	CPlayerWnd::OR_CGroupWnd_StoreIniInfo	CGroupWnd::StoreIniInfo	CGroupWnd::StoreIniInfo(void)	medium	vtable	1.00	slot votes	class differs
+00421112	CInspectWnd::CheckInspectionDistance	CInspectWnd::OnProcessFrame	CInspectWnd::OnProcessFrame(void)	medium	vtable	1.00	slot votes	
+00421539	CInventoryWnd::HideInventoryWindow	CInventoryWnd::Deactivate	CInventoryWnd::Deactivate(void)	medium	vtable	1.00	slot votes	
+004219dc	CInventoryWnd::UpdateCurrencyDisplays	CInventoryWnd::UpdateMoneyDisplay	CInventoryWnd::UpdateMoneyDisplay(void)	medium	prop-callee	0.62	via 4214aa	
+00422987	DisplayItemIfValid	CInvSlot::HandleRButtonHeld	CInvSlot::HandleRButtonHeld(CXPoint)	medium	prop-caller	0.72	via 423640	
+004232fb	CXStr_initializeStringResources	CContainerMgr::GetWorldContainerItem	CContainerMgr::GetWorldContainerItem(int)	medium	prop-callee	0.65	via 423089	
+00426032	CLoadskinWnd::HandleWindowNotification	CLoadskinWnd::WndNotification	CLoadskinWnd::WndNotification(CXWnd *,uint,void *)	medium	anchor	1.11	'%s %c'	
+00426308	EQ_Main::DoLoot_handleLootCorpse	CLootWnd::Activate	CLootWnd::Activate(uchar,long,long,long,long)	medium	prop-caller	0.80	via 4214aa	class differs
+0042651f	CLootWnd::Deactivate	CGiveWnd::Deactivate	CGiveWnd::Deactivate(void)	medium	vtable	1.00	slot votes	class differs
+00426576	CLootWnd::fn_releaseloot	CLootWnd::FinalizeLoot	CLootWnd::FinalizeLoot(void)	medium	prop-caller	0.84	via 4d54c1	
+00426625	CLootWnd::DrawLootTooltips	CGiveWnd::PostDraw	CGiveWnd::PostDraw(void)	medium	prop-caller	0.78	via 574800	class differs
+00426a15	CLootWnd::ProcessLootContainer	CLootWnd::AddContainerToLootArray	CLootWnd::AddContainerToLootArray(EQ_Container *)	medium	prop-caller	0.73	via 4cd789	
+0042b07b	COptionsWnd::UpdateKeyboardCategoryList	COptionsWnd::UpdateKeyboardAssignmentList	COptionsWnd::UpdateKeyboardAssignmentList(void)	medium	prop-caller	0.76	via 501eaa	name already on 42a9b5
+0042b274	COptionsWnd::COptionsWnd_KeyboardPageCancelKeypressAssignment	COptionsWnd::Deactivate	COptionsWnd::Deactivate(void)	medium	vtable	1.00	slot votes	
+0042b2a2	COptionsWnd::ProcessOptionsWindowFrame	COptionsWnd::OnProcessFrame	COptionsWnd::OnProcessFrame(void)	medium	vtable	1.00	slot votes	
+0042b36d	COptionsWnd::HandleKeyboardInput	COptionsWnd::HandleKeyboardMsg	COptionsWnd::HandleKeyboardMsg(uint,uint,bool)	medium	vtable	1.00	slot votes	
+0042b3e3	COptionsWnd::ProcessTabPageSelection	COptionsWnd::RedirectOnProcessFrameTo	COptionsWnd::RedirectOnProcessFrameTo(CPageWnd *)	medium	prop-caller	0.75	via 42babf	
+0042e8b8	CPlayerNotesWnd::~CPlayerNotesWnd2	CPlayerNotesWnd::~CPlayerNotesWnd	CPlayerNotesWnd::~CPlayerNotesWnd()	medium	vtable	1.00	slot votes	name already on 42e779,42e8d4
+0042ede3	CPlayerWnd::DrawSelectionLasso	CPlayerWnd::Draw	CPlayerWnd::Draw(void)	medium	vtable	1.00	slot votes	
+0042ee3a	CPlayerWnd::UpdatePlayerWindowState	CPlayerWnd::OnProcessFrame	CPlayerWnd::OnProcessFrame(void)	medium	vtable	1.00	slot votes	
+0042f05a	CSidlScreenWnd::LoadUISettingsFromIniFile	CPlayerWnd::LoadIniInfo	CPlayerWnd::LoadIniInfo(void)	medium	prop-caller	0.84	via 56f5a0	class differs
+0042f0f9	CSidlScreenWnd::SaveUISettings	CPlayerWnd::StoreIniInfo	CPlayerWnd::StoreIniInfo(void)	medium	prop-caller	0.80	via 56fe10	class differs
+0043130a	CRaidWnd::UpdateRaidWindowDisplay	CRaidWnd::UpdateMemberName	CRaidWnd::UpdateMemberName(char *,char *,int)	medium	prop-caller	0.63	via 431d89	
+00431502	CRaidWnd::ProcessRaidWindowFrame	CRaidWnd::OnProcessFrame	CRaidWnd::OnProcessFrame(void)	medium	vtable	1.00	slot votes	
+00431544	CRaidWnd::UpdateRaidWindowUI	CRaidWnd::UpdateButtons	CRaidWnd::UpdateButtons(void)	medium	prop-caller	0.72	via 49d260	
+00431d0a	CRaidWnd::FindEmptyRaidListItem	CRaidWnd::FindOpenIndexInGroup	CRaidWnd::FindOpenIndexInGroup(int)	medium	prop-caller	0.67	via 578ed0	
+00432444	CSkillsSelectWnd::HandleWindowNotification	CSkillsSelectWnd::WndNotification	CSkillsSelectWnd::WndNotification(CXWnd *,uint,void *)	medium	vtable	1.00	slot votes	
+00432efc	CSocialEditWnd::SaveSocialCommandData	CSocialEditWnd::ClickedAccept	CSocialEditWnd::ClickedAccept(void)	medium	prop-caller	0.67	via 548348	
+00433536	CSoulmarkWnd::UpdateSoulmarkList	CSoulmarkWnd::UpdateList	CSoulmarkWnd::UpdateList(void)	medium	anchor	1.97	'%s %d, %d'; 0x1c8; 0x76c; 0xff00ff00	
+004336dc	CSoulmarkWnd::CloseSoulmarkWindow	CSoulmarkWnd::Deactivate	CSoulmarkWnd::Deactivate(void)	medium	vtable	1.00	slot votes	
+00434a05	CSpellBookWnd::BeginMemorize	CSpellBookWnd::StartSpellMemorization	CSpellBookWnd::StartSpellMemorization(int,int,bool)	medium	prop-callee	0.84	via 40a4f5	
+004357e0	getColorFromIndex	t3dAddDeferred2DItem	_t3dAddDeferred2DItem	medium	prop-callee	0.65	via 435804	
+0043600d	fn_GetGaugeLabelFromEQ	GetGaugeValueFromEQ	GetGaugeValueFromEQ(int,CXStr *)	medium	anchor	1.13	'%s\n%s'; 0x3e8; f0.0; f3.03031	
+00437471	CInvSlotMgr_CreateInventorySlot	CreateEQInvSlot	CreateEQInvSlot(CInvSlotWnd *)	medium	prop-caller	0.79	via 422f42	
+0043756d	GetUIProfileInt	LoadIntFromUIIniFile	LoadIntFromUIIniFile(char *,char *,int)	medium	prop-callee	0.64	via 570440	
+004375bd	GetScreenDimensions	GetEQScreenRes	GetEQScreenRes(int *,int *)	medium	prop-callee	0.66	via 56f5a0	
+004378f2	CTextEntryWnd::DestroyTextEntryWindow	CTextEntryWnd::~CTextEntryWnd	CTextEntryWnd::~CTextEntryWnd()	medium	vtable	1.00	slot votes	name already on 4377db
+00437a4a	CTextEntryWnd::HideTextEntryWindow	CTextEntryWnd::Deactivate	CTextEntryWnd::Deactivate(void)	medium	vtable	1.00	slot votes	
+004393a7	CTradeWnd::Deactivate_or_WndNotification	CTradeWnd::Deactivate	CTradeWnd::Deactivate(void)	medium	vtable	1.00	slot votes	
+0043a2d4	CTrainWnd::ProcessGuildMasterProximityCheck	CTrainWnd::OnProcessFrame	CTrainWnd::OnProcessFrame(void)	medium	vtable	1.00	slot votes	
+0043d728	EQ_Bag::InitializeBagInterface	EQ_Bag::Activate	EQ_Bag::Activate(int)	medium	vtable	1.00	slot votes	
+0043f7cd	EQ_Book::FormatBookText	EQ_Book::loadText	EQ_Book::loadText(void)	medium	prop-callee	0.81	via 43f1ed	
+0043fc5d	ScrollView_updateScrollPosition	EQ_Book::ProcessButton	EQ_Book::ProcessButton(short,short)	medium	vtable	1.00	slot votes	
+0043fd44	drawButtonImage	EQ_Button::draw	EQ_Button::draw(void)	medium	prop-callee	0.80	via 46a0cc	
+004486dd	RegisterCharacterSelectionOverlayElements	EQ_CharSelS::DefineImages	EQ_CharSelS::DefineImages(void)	medium	vtable	1.00	slot votes	
+0044d7ad	EQ_Guide::~EQ_Guide	EQ_Guide::Activate	EQ_Guide::Activate(void)	medium	prop-caller	0.68	via 46a401	
+0046a5df	renderKeyBindingText	EQ_Main::drawTracking	EQ_Main::drawTracking(void)	medium	prop-callee	0.66	via 45c176	
+0047e450	EQ_Main::HandleMousePositionForUIElements	EQ_Main::MouseMoveW	EQ_Main::MouseMoveW(short,short)	medium	prop-callee	0.62	via 47e745	
+00481dbd	EQ_Main::RenderSpellGemIcons	EQ_Main::drawPolys	EQ_Main::drawPolys(void)	medium	prop-caller	0.69	via 4a2f89	name already on 4829db
+0048a21d	EQ_Main::DoHotButton_configureSpellbookHotButtonRects	EQ_Main::SetSpellPageButtons	EQ_Main::SetSpellPageButtons(int)	medium	prop-callee	0.83	via 4fcfa6	
+004932bf	EQ_Main::drawHotButton_AA	EQ_Main::drawHotButton	EQ_Main::drawHotButton(int)	medium	prop-caller	0.76	via 4b755b	
+0049992a	EQ_TextIO::InitializeTextOverlay	EQ_TextIO::Activate	EQ_TextIO::Activate(void)	medium	prop-caller	0.77	via 46a401	
+0049ba35	EQ_TextIO::ProcessTextWithWordWrapping	EQ_TextIO::add_text	EQ_TextIO::add_text(char *,short,int)	medium	prop-callee	0.63	via 49bca4	
+0049bba5	EQ_TextIO::AddTextToChatBuffer	EQ_TextIO::new_line	EQ_TextIO::new_line(char *,int,int,short,int)	medium	prop-callee	0.67	via 49ba35	
+0049bc70	EQ_TextIO_B	EQ_TextIO::ClearRawTextBuffer	EQ_TextIO::ClearRawTextBuffer(void)	medium	prop-callee	0.65	via 53b28f	
+0049bd27	EQ_TextIO::ProcessTextForChatBuffer	EQ_TextIO::AddNewRawTextLine	EQ_TextIO::AddNewRawTextLine(char *,int)	medium	prop-callee	0.71	via 49ba35	
+0049e395	CRaid::UpdateRaidPlayerList	CRaid::ResetWindow	CRaid::ResetWindow(void)	medium	prop-caller	0.72	via 42fffa	
+0049e620	CRaid::GetRaidMemberInfo	CRaid::GetRaidMemberAt	CRaid::GetRaidMemberAt(int)	medium	prop-callee	0.72	via 413439	
+0049f7c7	CDisplay_GetRaceOffsetForAttachmentITs	CDisplay::SetHairOrBeard	CDisplay::SetHairOrBeard(EQPlayer *,int)	medium	prop-caller	0.81	via 4b088f	name already on 49f884
+004a00d9	CDisplay_GetDagPointerByITS	CDisplay::UpdateAppearance	CDisplay::UpdateAppearance(EQPlayer *)	medium	prop-caller	0.79	via 4a0792	name already on 4a0233
+004a9c8a	CDisplay::UpdateEquipmentDisplay	CDisplay::DoItemSlot	CDisplay::DoItemSlot(EQPlayer *,short)	medium	prop-callee	0.68	via 495861	
+004a9eb3	CDisplay_UpdateItemSlot2	CDisplay::UpdateItemSlot	CDisplay::UpdateItemSlot(EQPlayer *,uchar,char *,int)	medium	anchor	1.36	'IT159'; 'IT36'	name already on 4a9e55
+004b1fd2	CDisplay_InitializeGrassRendering	CDisplay::hideGrassObjects	CDisplay::hideGrassObjects(void)	medium	prop-callee	0.65	via 4faa05	
+004b1ffa	CDisplay::UpdateGrassRenderingPosition	CDisplay::updateGrassObjects	CDisplay::updateGrassObjects(void)	medium	prop-callee	0.71	via 4faa05	
+004b4bee	initializeAndCallFunction	public_key::encrypt	public_key::encrypt(vlong &)	medium	prop-callee	0.71	via 4eefd6	
+004b917d	EQ_Character::CalculateBaseHP	EQ_Character::ResetCur_HP	EQ_Character::ResetCur_HP(int)	medium	prop-caller	0.63	via 4bdbab	
+004bb8e8	can_use_item	EQ_Character::CanUseItem	EQ_Character::CanUseItem(EQ_Item *)	medium	prop-callee	0.75	via 426b02	
+004c4637	EQ_Character::GetMaxEffect_Buffs	EQ_Character::GetMaxEffects	EQ_Character::GetMaxEffects(void)	medium	prop-callee	0.63	via 4c42cb	
+004c465a	EQ_Character::GetEffect_BuffSlot	EQ_Character::GetEffect	EQ_Character::GetEffect(short)	medium	prop-callee	0.62	via 409072	
+004ca746	EQ_Character::CalculateSpellDuration	EQ_Character::eqspa_change_form	EQ_Character::eqspa_change_form(EQ_Spell *,short,short,EQ_Affect *)	medium	prop-caller	0.70	via 4aa727	name already on 4ca8b2
+004cb4e8	EQ_Character::StopSpellCast2	EQ_Character::StopSpellCast	EQ_Character::StopSpellCast(uchar)	medium	prop-callee	0.79	via 40a4f5	name already on 4cb510
+004cc77e	EQ_Columns_DrawColumnBorders	EQ_Columns::drawFrame	EQ_Columns::drawFrame(tagRECT *)	medium	prop-callee	0.72	via 4cc923	
+004cd3ff	EQ_Columns::UpdateColumnCellPosition	EQ_Columns::MakeBlockDrop	EQ_Columns::MakeBlockDrop(int,int,int)	medium	prop-caller	0.70	via 50c23e	
+004ce927	EQ_PC::~EQ_PC	CContainerMgr::~CContainerMgr	CContainerMgr::~CContainerMgr()	medium	prop-caller	0.64	via 4cd789	name already on 41640b,416427; class differs
+004d6884	parseEmitterDataFromCSV	EqEmitterData::SetLoadString	EqEmitterData::SetLoadString(char *)	medium	prop-callee	0.81	via 4d646a	
+004d90aa	DoParticleEffect	CDisplay::CalcAnimLength	CDisplay::CalcAnimLength(EQPlayer *,int)	medium	prop-callee	0.71	via 52cbe7	
+004ddc39	msg_eq_netplayer	msg_eq_netplayerbuff	msg_eq_netplayerbuff(connection_t *,uint,char *,uint)	medium	prop-caller	0.72	via 49f248	
+004df03d	msg_send_corpse_eq_equip	msg_send_corpse_eq	msg_send_corpse_eq(EQ_Equipment *)	medium	prop-caller	0.66	via 4267b8	
+004e781c	CInspectWnd_Activate	msg_inspect	msg_inspect(_inspect *)	medium	anchor	1.64	0x111; 0x280; 0x579; 0x57a	name already on 420efe
+004eeba9	initializeActorInfoNode	EQHSprite::EQHSprite	EQHSprite::EQHSprite(char *,T3D_tagACTORINSTANCE *,EQPlayer *)	medium	prop-caller	0.68	via 4ef43b	name already on 4eec13
+004eecad	loadSpriteTrack	EQHSprite::GetAnimationTrackPtr	EQHSprite::GetAnimationTrackPtr(char *,char *,short,short,uchar,int)	medium	prop-callee	0.66	via 4d8cab	
+004eefd6	GenerateSessionKeys	HandleEncryptClient	HandleEncryptClient(char *,connection_t *)	medium	prop-callee	0.71	via 54c9ac	
+004ef555	EQ_PC_checkLang	checkLang	checkLang(EQ_PC *,int)	medium	prop-callee	0.66	via 43ad3d	
+004f0bd4	CanDropItem	Combine	Combine(EQ_Item *)	medium	prop-callee	0.66	via 422353	
+004f3b0a	/raidwindow	do_raidwindow	do_raidwindow(EQPlayer *,char *)	medium	prop-caller	0.68	via 42ffbc	
+004f3b4f	/makeraidleader	do_makeraidleader	do_makeraidleader(EQPlayer *,char *)	medium	prop-caller	0.77	via 49dffc	
+004f3e8e	/report	do_report	do_report(EQPlayer *,char *)	medium	prop-caller	0.69	via 413598	
+004f45af	/kill	do_kill	do_kill(EQPlayer *,char *)	medium	prop-caller	0.77	via 53d9bb	
+004f47b8	/height	do_height	do_height(EQPlayer *,char *)	medium	prop-callee	0.82	via 4fcc2e	
+004f5a37	/friends	do_friends	do_friends(EQPlayer *,char *)	medium	anchor	1.87	'-----------------'	
+004f5c8b	/lootnodrop	do_lootnodrop	do_lootnodrop(EQPlayer *,char *)	medium	prop-caller	0.79	via 536b25	
+004f6364	/consider	do_consider	do_consider(EQPlayer *,char *)	medium	prop-callee	0.82	via 532949	
+004f64ce	/emote	do_emote	do_emote(EQPlayer *,char *)	medium	prop-caller	0.80	via 538428	
+004f799f	/channel	do_channel	do_channel(EQPlayer *,char *)	medium	anchor	1.51	'DefaultChannel'; 'DefaultChannelTell'; 'Defaults'; 'auc'	
+004f8367	/tell	do_tell	do_tell(EQPlayer *,char *)	medium	prop-caller	0.83	via 5367fb	
+004f9518	/lfg	do_lfg	do_lfg(EQPlayer *,char *)	medium	prop-caller	0.76	via 4b0b8c	
+004f9764	/trackplayers	do_trackplayers	do_trackplayers(EQPlayer *,char *)	medium	anchor	1.30	'Defaults'; 'FALSE'; 'GROUP'; 'TRUE'	
+004fa723	/goto	do_goto	do_goto(EQPlayer *,char *)	medium	anchor	1.42	'%6.2f'	
+004fa97a	/location	do_location	do_location(EQPlayer *,char *)	medium	anchor	1.39	'%1.2f'	
+004fb5ae	/loot	do_loot	do_loot(EQPlayer *,char *)	medium	prop-caller	0.78	via 547808	
+004fb5eb	/hidecorpses	do_hidecorpses	do_hidecorpses(EQPlayer *,char *)	medium	prop-caller	0.76	via 4ce9d6	
+004fc259	/follow	do_follow	do_follow(EQPlayer *,char *)	medium	prop-caller	0.71	via 4ce9d6	
+004fc433	/roleplay	do_roleplay	do_roleplay(EQPlayer *,char *)	medium	prop-caller	0.64	via 535eca	
+004fcfa6	/book	do_book	do_book(EQPlayer *,char *)	medium	prop-caller	0.69	via 43441f	
+004fd260	/doability	do_doability	do_doability(EQPlayer *,char *)	medium	prop-caller	0.74	via 4bdf2f	
+004fd311	/camp	do_sit	do_sit(EQPlayer *,char *)	medium	prop-caller	0.74	via 4f3cbb	
+004fd38d	/invite	do_invite	do_invite(EQPlayer *,char *)	medium	prop-caller	0.68	via 50c209	
+004fd44a	/language	do_language	do_language(EQPlayer *,char *)	medium	anchor	1.95	'%d - %s'; 'DefaultLanguage'; 'Defaults'; 0x111	
+004fd7dc	/assist	do_assist	do_assist(EQPlayer *,char *)	medium	anchor	1.12	'AttackOnAssist'; 'Defaults'; 'FALSE'; 'TRUE'	
+004ff251	registerHotButton	AutoCreateSocialAndHotbutton	_AutoCreateSocialAndHotbutton(char *,char *,uint,int)	medium	prop-caller	0.77	via 418abb	
+004ff4d4	/trader	do_music	do_music(EQPlayer *,char *)	medium	anchor	1.52	'Defaults'; 'FALSE'; 'PlayMusic'; 'TRUE'	
+004fffcb	/facepick	do_facepick	do_facepick(EQPlayer *,char *)	medium	prop-caller	0.72	via 54050c	
+005001cb	/leaveall	do_leaveall	do_leaveall(EQPlayer *,char *)	medium	anchor	1.73	';leaveall'	
+00500dbf	do_clearhits	InitHitsModeArrays	InitHitsModeArrays(void)	medium	prop-callee	0.66	via 4a849e	
+0050584c	bad_word_class_bad_word_class3	__static_initialization_and_destruction_0	__static_initialization_and_destruction_0(int,int)	medium	prop-caller	0.72	via 5054e4	compiler-generated
+005082a1	EQPlayer::findEntityByPartialName	EQPlayer::get_closestplayer_pm	EQPlayer::get_closestplayer_pm(char *,EQPlayer*)	medium	prop-callee	0.63	via 4f8754	
+0050be3c	EQPlayer::ChangeStance	EQPlayer::ChangePosition	EQPlayer::ChangePosition(uchar)	medium	prop-callee	0.75	via 43450a	
+00520f91	EQSwitch::EQSwitch_DoorLoadingCode	EQSwitch::EQSwitch	EQSwitch::EQSwitch(EQSwitch*,EQPlayer *,_EQClientSwitch *,char *,int)	medium	prop-caller	0.76	via 4b0120	name already on 521434
+00530bd1	CEverQuest_Sit	CEverQuest::Camp	CEverQuest::Camp(void)	medium	prop-callee	0.66	via 4033a0	name already on 530c7b
+00536bae	CEverQuest_ui_something	CEverQuest::UpdateChatIndex	CEverQuest::UpdateChatIndex(int)	medium	prop-callee	0.62	via 4e781c	
+00537f6c	CEverQuest::InterpretCmd2	do_guildsay	do_guildsay(EQPlayer *,char *)	medium	prop-callee	0.64	via 54572f	
+00537f99	print_chat_dsp_chat	CEverQuest::dsp_chat	CEverQuest::dsp_chat(char const*,short,bool)	medium	prop-callee	0.70	via 404758	
+0053c7cd	CEverQuest_SetupCharacterSelectCamera	CEverQuest::SetupCharSelectCamera	CEverQuest::SetupCharSelectCamera(void)	medium	prop-callee	0.67	via 40f445	
+0053dabf	CEverQuest_UpdatePlayerAppearance	CEverQuest::UpdateMyAppearance	CEverQuest::UpdateMyAppearance(void)	medium	prop-caller	0.78	via 4a28b0	
+00545c08	CEverQues_ApplyPoison	CEverQuest::ApplyPoison	CEverQuest::ApplyPoison(ulong)	medium	prop-caller	0.82	via 4b9f08	
+00545dec	setClassicUIMode	CEverQuest::reportBug	CEverQuest::reportBug(int)	medium	prop-caller	0.76	via 4acc0f	
+0054e51a	send_message/OpCode	send_message	send_message(connection_t **,uint,void *,uint,uint)	medium	prop-callee	0.71	via 401df6	
+0054e6ee	SoundManager::InitializeSoundSystem	SoundManager::Init	SoundManager::Init(void)	medium	prop-caller	0.71	via 54e98c	
+0054e98c	SharedString::SharedString	SoundManager::AddPool	SoundManager::AddPool(InstanceType,int,int)	medium	prop-callee	0.67	via 4d0e88	class differs
+005500ba	MusicManager::Cleanup	SoundManager::~SoundManager	SoundManager::~SoundManager()	medium	prop-callee	0.62	via 4d4ba8	name already on 54e89a; class differs
+00550bb5	swapEndianness32_Swizzle_EQ_Spell	Swizzle_EQ_Spell	Swizzle_EQ_Spell(EQ_Spell *)	medium	prop-callee	0.66	via 550bde	
+00558317	toggleAudioDeviceState	CIMEManager::clearIme	CIMEManager::clearIme(void)	medium	prop-callee	0.69	via 55a4f4	
+005586ed	EQ_Character_NoMezMe	CCursorAttachment::WndNotification	CCursorAttachment::WndNotification(CXWnd *,uint,void *)	medium	vtable	1.00	slot votes	
+0055afe2	ProcessKeyboardInput	GetKey	GetKey(void)	medium	prop-caller	0.67	via 59e780	
+0055b3b9	GetMouseInputData	GetMouseDataRel	GetMouseDataRel(void)	medium	prop-caller	0.81	via 55b2e0	
+0055b722	centerMouseInViewport	EQPlayer::is_player_actor	EQPlayer::is_player_actor(T3D_tagACTORINSTANCE *)	medium	prop-callee	0.66	via 546b71	name already on 50837b
+0055ea50	NetworkConnection::process_connection_state	connection_event_process	connection_event_process(connection_t *,uint,_timeout_data *)	medium	prop-caller	0.80	via 55fcd0	
+0055f0e0	NetworkConnection_phandle_packet_acknowledgment	tx_handle_ack	tx_handle_ack(connection_t *,ushort)	medium	prop-callee	0.78	via 55f5c0	
+0055fc20	NetworkConnection_SendConnectionAcknowledgement	tx_send_alive	tx_send_alive(connection_t *)	medium	prop-callee	0.74	via 55ea50	
+0055fcd0	NetworkConnection_SendHeartbeat	trace_send	trace_send(connection_t *)	medium	prop-caller	0.64	via 563cc0	
+005603b0	NetworkConnection_Disconnect	tx_abort_connection	tx_abort_connection(connection_t *,uint)	medium	prop-callee	0.65	via 560b70	
+00560730	NetworkConnection_ProcessNetworkPackets	tx_tx	tx_tx(connection_t *)	medium	prop-caller	0.75	via 560b70	
+00560b70	NetworkConnection_SendPacket	tx_send_packet	tx_send_packet(connection_t *,char *,uint,ushort)	medium	prop-caller	0.75	via 564060	
+00560dd0	NetworkConnection_initializeRDPConnection	trace_start	trace_start(connection_t *)	medium	prop-callee	0.72	via 560730	
+00560fb0	calculate_connection_latency	tx_get_stall_time	tx_get_stall_time(connection_t *)	medium	prop-callee	0.75	via 55ecd0	
+005624b0	NetworkConnection_ValidatePacketSequenceNumber	rx_validate_seqnum_arrival	rx_validate_seqnum_arrival(connection_t *,ushort)	medium	prop-callee	0.76	via 55e330	
+005629b0	NetworkConnection_pPrepareAcknowledgementHeader	rx_append_ack	rx_append_ack(connection_t *,ushort *,ushort *)	medium	prop-callee	0.82	via 560b70	
+00562b80	create_or_retrieve_network_message	rx_assemble	rx_assemble(connection_t *,_rdp_header_t *,char *)	medium	prop-caller	0.83	via 5611b0	
+00562dd0	encryptBlock	rdp_cypher	rdp_cypher(uint *,uint *)	medium	prop-callee	0.76	via 562f40	
+00562f90	decryptPacketData	rdp_decode	rdp_decode(void *,int)	medium	anchor	1.69	"who's yo daddy?"	
+00563000	log_message_with_timestamp	discard_log_append	_discard_log_append	medium	anchor	1.96	'[%02u/%02u/%02u %02u:%02u:%02u] '	
+00563640	writeFileWithOverlapped	serial_tx_write	serial_tx_write(serial_t *,serial_tx_buf_t *)	medium	prop-callee	0.66	via 563730	
+00563730	SendPacketWithCRC	serial_send	_serial_send	medium	prop-caller	0.63	via 5611b0	
+00564060	SendPacketWithCRC	usend	_usend	medium	prop-caller	0.73	via 562f40	
+00564440	UpdateBandwidthQuota	bandwidth_enqueue_bytes	bandwidth_enqueue_bytes(_bandwidth_t *,uint)	medium	prop-callee	0.65	via 560b70	
+00564580	copyBitfieldToBuffer	bitarray_copy	bitarray_copy(_bitarray_t *,uchar *,uint,uint)	medium	prop-callee	0.72	via 562880	
+00564680	clear_bit_and_return_previous_value	bitarray_clearbit	bitarray_clearbit(_bitarray_t *,uint)	medium	prop-callee	0.62	via 55f5c0	
+005646c0	bitarray_test_bit	getbit	getbit(uchar *,uint)	medium	prop-callee	0.73	via 55f280	
+005646e0	find_and_remove_packet_by_sequence	txq_remove_msgid	_txq_remove_msgid	medium	prop-callee	0.75	via 55f0e0	
+00564740	get_min_packet_time	txq_get_oldest_time_sent	_txq_get_oldest_time_sent	medium	prop-callee	0.73	via 560fb0	
+0056ab60	buildHuffmanTree	huft_build	huft_build(uint *,uint,uint,uint *,uint *,inflate_huft_s **,uint *,z_stream_s *)	medium	prop-callee	0.69	via 56b030	
+0056e1e0	CSidlScreenWnd::CSidlScreenWnd1	CSidlScreenWnd::CSidlScreenWnd	CSidlScreenWnd::CSidlScreenWnd(CXWnd *,CXStr,int,char *)	medium	prop-callee	0.64	via 4297b5	name already on 420ec7,56e2b0,56e680
+0056e510	CSidlScreenWnd::Init1	CSidlScreenWnd::Init	CSidlScreenWnd::Init(CXWnd *,CXStr,int,char *)	medium	prop-callee	0.75	via 56e2b0	
+0056f4f0	CSidlScreenWnd::CreateChildren	CSidlScreenWnd::CreateChildrenFromSidl	CSidlScreenWnd::CreateChildrenFromSidl(void)	medium	prop-callee	0.79	via 4297b5	
+005706f0	ArrayClass2_Assure	ArrayClass2<int>::Assure	ArrayClass2<int>::Assure(int)	medium	prop-callee	0.76	via 5934f0	
+00571360	CXWnd::HitTestUIElement	CXWnd::HitTest	CXWnd::HitTest(CXPoint,int *)	medium	vtable	76.00	slot votes	
+005720fc	CXWnd_GetClippedScreenRect	CXWnd::Minimize	CXWnd::Minimize(bool)	medium	prop-caller	0.65	via 5a0770	
+00573aa0	CXWnd::ShowAndCenterWindow	CXWnd::OnTileBox	CXWnd::OnTileBox(void)	medium	prop-caller	0.79	via 574a80	
+00573ae0	CXWnd_4	CTabWnd::DrawTooltip	CTabWnd::DrawTooltip(CXWnd const*)	medium	vtable	1.00	slot votes	
+00574370	noop_return_with_stack_cleanup	CXWnd::BringChildWndToTop	CXWnd::BringChildWndToTop(CXWnd*)	medium	prop-callee	0.62	via 59f270	
+005744d0	adjustScrollPosition	CXWnd::OnVScroll	CXWnd::OnVScroll(EScrollCode,int)	medium	vtable	74.00	slot votes	
+005745c0	adjustScrollPosition	CXWnd::OnHScroll	CXWnd::OnHScroll(EScrollCode,int)	medium	vtable	76.00	slot votes	
+005746b0	setCurrentPositionWithinLimit	CXWnd::SetVScrollPos	CXWnd::SetVScrollPos(int)	medium	vtable	75.00	slot votes	
+005747b0	CXWnd::HandleTooltipDisplay	CXWnd::DrawTooltip	CXWnd::DrawTooltip(CXWnd const*)	medium	prop-caller	0.84	via 574800	
+00574ec0	Widget_handleKeyEvent	CXWnd::HandleWheelMove	CXWnd::HandleWheelMove(CXPoint,int,uint)	medium	vtable	77.00	slot votes	
+00575470	CSidlScreenWnd::ForwardWndNotificationToParent	CXWnd::WndNotification	CXWnd::WndNotification(CXWnd*,uint,void *)	medium	vtable	12.00	slot votes	class differs
+00577310	CXStr::operator_plus_equal_char_const_or_Append	CXStr::operator+=	CXStr::operator+=(char const*)	medium	prop-callee	0.75	via 40bf14	name already on 404079,408208,4136f2,576a70,5770d0,577430
+00577a60	CXStr::Copy2	CXStr::Copy	CXStr::Copy(long,long)	medium	prop-callee	0.75	via 586d70	name already on 4136d5
+00577ba0	CXStr::Substring	CXStr::CopySelf	CXStr::CopySelf(long,long)	medium	prop-callee	0.74	via 576950	
+00577d00	CXStr::TrimLeadingCharacters	CXStr::Strip	CXStr::Strip(char)	medium	prop-caller	0.69	via 577ba0	
+00577e40	CXStr::GetStringEncodingType	CXStr::GetEncoding	CXStr::GetEncoding(void)	medium	prop-callee	0.63	via 587090	
+00578250	findCharacterPosition	CXStr::Find	CXStr::Find(char,int &)	medium	prop-callee	0.70	via 58ca90	
+00578370	CXStr::findSubstringInText	CXStr::Find	CXStr::Find(CXStr const&,int &)	medium	prop-callee	0.71	via 586d70	
+00578880	resizeStringArray	ArrayClass2<CXStr>::Assure	ArrayClass2<CXStr>::Assure(int)	medium	prop-callee	0.64	via 5924b0	
+00579360	CListWnd::GetColumnHeaderText	CListWnd::GetColumnLabel	CListWnd::GetColumnLabel(int)	medium	anchor	1.80	'******'	
+0057bff0	CListWnd::HandleListItemClick	CListWnd::HandleLButtonDown	CListWnd::HandleLButtonDown(CXPoint,uint)	medium	vtable	2.00	slot votes	
+0057cf50	CListWnd::DrawListWindowBackground	CListWnd::DrawBackground	CListWnd::DrawBackground(void)	medium	vtable	2.00	slot votes	
+0057ded0	isTypeInCollection	CScreenPieceTemplate::IsType	CScreenPieceTemplate::IsType(uint)	medium	prop-callee	0.77	via 56f4f0	
+00581160	CStmWnd::updateTextLayoutStyle	CStmlWnd::InitializeTextPiece	CStmlWnd::InitializeTextPiece(SParseVariables *,StackClass<SFontTag> *,uint,StackClass*<int>)	medium	prop-callee	0.78	via 5826a0	class differs
+00581440	CXStr::initializeEmptyString	CStmlWnd::MakeStmlColorTag	CStmlWnd::MakeStmlColorTag(ulong)	medium	anchor	1.30	'"#%06X"'	class differs
+00581a70	CStmlWnd_ParseAlignmentValue	CStmlWnd::ParseTagAlign	CStmlWnd::ParseTagAlign(CXStr,ESTMLAlign *)	medium	anchor	1.61	'CENTER'; 'LEFT'; 'RIGHT'	
+00582250	CStmlWnd_ParseTagUntilTerminator	CStmlWnd::FastForwardToEndOfTag	CStmlWnd::FastForwardToEndOfTag(CXStr,CXStr*,int *,char)	medium	prop-callee	0.68	via 5826a0	
+00584220	CStmlWnd::ParseHtmlTitle	CStmlWnd::ParseSTMLHead	CStmlWnd::ParseSTMLHead(CXStr)	medium	anchor	1.95	'/TITLE'; 'TITLE'	
+00586090	CStmlWnd::ExtractTextFromStyledElements	CStmlWnd::GetVisiableText	CStmlWnd::GetVisiableText(CXStr,CXRect)	medium	prop-callee	0.64	via 413598	
+00588390	CStmlWnd::ProcessSelectedItem	CXWnd::GetCursorToDisplay	CXWnd::GetCursorToDisplay(void)	medium	vtable	1.00	slot votes	class differs
+0058aee0	resizeAndInitializeElementArray	ArrayClass2<SLinkInfo>::Assure	ArrayClass2<SLinkInfo>::Assure(int)	medium	prop-callee	0.83	via 5826a0	
+0058b9f0	setXmlNodeInCollection	CXMLSOMDocumentBase::CursorSetPtr	CXMLSOMDocumentBase::CursorSetPtr(CXMLSOMNodePtr)	medium	prop-callee	0.68	via 58e4c0	
+0058bda0	popXmlElement	CXMLSOMDocumentBase::CursorPop	CXMLSOMDocumentBase::CursorPop(void)	medium	prop-callee	0.64	via 5acb30	
+0058c030	XMLDocument_getXmlAttributeValue	CXMLSOMDocumentBase::GetAttrValueStr	CXMLSOMDocumentBase::GetAttrValueStr(CXStr)	medium	prop-callee	0.74	via 5aa2c0	
+0058c320	XMLDocument_parseAttributeIntValue	CXMLSOMDocumentBase::GetAttrValueInt	CXMLSOMDocumentBase::GetAttrValueInt(CXStr,int &)	medium	prop-callee	0.73	via 58edc0	
+0058c990	XMLDocument::ParseXmlBooleanProperty	CXMLSOMDocumentBase::GetValue	CXMLSOMDocumentBase::GetValue(CXStr,bool &)	medium	prop-callee	0.63	via 5bb7c0	class differs
+0058ca90	parsePathAndKey	CXMLSOMDocumentBase::FieldParseClassItem	CXMLSOMDocumentBase::FieldParseClassItem(CXStr,CXStr&,CXStr&)	medium	prop-callee	0.69	via 590700	
+0058cba0	XMLManager_lookupSchemaValue	CXMLSOMDocumentBase::FieldParseItemOfClass	CXMLSOMDocumentBase::FieldParseItemOfClass(CXStr,CXStr,int &,int &)	medium	prop-callee	0.62	via 5c5ae0	
+0058e810	XMLDocument_logXmlParsingError	CXMLSOMDocumentBase::SetErrorMsgAtCursor	CXMLSOMDocumentBase::SetErrorMsgAtCursor(CXStr)	medium	prop-callee	0.66	via 590b60	
+0058fd40	XMLDocument::parseAndStoreEnumerationType	CXMLSOMDocumentBase::ValidateSchemaSimpleType	CXMLSOMDocumentBase::ValidateSchemaSimpleType(void)	medium	prop-caller	0.70	via 58e8d0	class differs
+00590b60	XMLDocument::validateXmlElementWithNoAttributes	CXMLSOMDocumentBase::ValidateDataElements	CXMLSOMDocumentBase::ValidateDataElements(CXMLSOMElementType &)	medium	anchor	1.43	'Data error - No attributes expected on 	class differs
+00591270	XMLDocument_populateHashTableFromXmlElement	CXMLSOMSchema::GetElementTypeList	CXMLSOMSchema::GetElementTypeList(CXStr,ArrayClass2<int> &)	medium	prop-callee	0.70	via 590ce0	
+005913e0	isParentPathInHashTable	CXMLSOMSchema::IsDerivedFrom	CXMLSOMSchema::IsDerivedFrom(CXStr,CXStr)	medium	prop-callee	0.64	via 58cba0	
+005924b0	copyStringHashTable	ArrayClass2<CXStr>::operator=	ArrayClass2<CXStr>::operator=(ArrayClass2<CXStr> const&)	medium	prop-callee	0.77	via 5ae160	
+00592530	addElementToHashTable	CXMLSOMElement::operator=	CXMLSOMElement::operator=(CXMLSOMElement const&)	medium	prop-callee	0.64	via 58edc0	
+00592920	resizeElementArray	ArrayClass2<CXMLSOMSimpleType>::Assure	ArrayClass2<CXMLSOMSimpleType>::Assure(int)	medium	prop-callee	0.65	via 58fd40	
+00593780	CTabWnd::CalculateTabRectangle	CTabWnd::GetTabRect	CTabWnd::GetTabRect(int)	medium	prop-callee	0.69	via 593f80	
+00593890	CTabWnd::CalculateTabContentRect	CTabWnd::GetTabInnerRect	CTabWnd::GetTabInnerRect(int)	medium	prop-callee	0.73	via 593f80	
+00593c90	CTabWnd::UpdateTabPages	CTabWnd::SetPageRect	CTabWnd::SetPageRect(CXRect)	medium	prop-callee	0.84	via 593e20	
+00593f10	CTabWnd::GetTabPageFromMousePosition	CTabWnd::HandleLButtonDown	CTabWnd::HandleLButtonDown(CXPoint,uint)	medium	prop-caller	0.70	via 593780	
+00594910	CXStrWnd::Destructor	CButtonWnd::~CButtonWnd	CButtonWnd::~CButtonWnd()	medium	vtable	1.00	slot votes	class differs
+00594b00	RenderEntityNameplate	CButtonWnd::Draw	CButtonWnd::Draw(void)	medium	anchor	1.69	'%s at: %s, %d\n'; 'CTextureAnimation::Draw() failed\n'; 0xff000000; 0xff808080	
+005975a0	CSidlManager::clearSidlManagerResources	CSidlManager::DeleteContents	CSidlManager::DeleteContents(void)	medium	prop-caller	0.77	via 5adec0	
+005981d0	copyUIElementProperties	CParamWindowDrawTemplate::operator=	CParamWindowDrawTemplate::operator=(CParamWindowDrawTemplate const&)	medium	prop-callee	0.67	via 5ae160	
+005992c0	CSidlManager::LoadUIXMLData	CSidlManager::LoadSidl	CSidlManager::LoadSidl(CXStr,CXStr,CXStr)	medium	prop-caller	0.79	via 58da10	
+0059b6b0	CSidlManager::addSkinDefinitionToSidlManager	CSidlManager::AddDrawTemplateInOrder	CSidlManager::AddDrawTemplateInOrder(CXWndDrawTemplate *)	medium	prop-callee	0.84	via 5992c0	
+0059e410	CXWndManager::addWindowToZOrderArray	CXWndManager::AddWnd	CXWndManager::AddWnd(CXWnd *)	medium	prop-callee	0.77	via 5a0b40	
+0059e6d0	ResetMouseState	CXWndManager::CheckInvalidateLastFoundWnd	CXWndManager::CheckInvalidateLastFoundWnd(void)	medium	prop-callee	0.72	via 573600	
+005a1890	CComboWnd::GetComboItemCount	CComboWnd::GetItemCount	CComboWnd::GetItemCount(void)	medium	prop-callee	0.71	via 405e27	
+005a18b0	CComboWnd::GetSelectedItemText	CComboWnd::GetCurChoiceText	CComboWnd::GetCurChoiceText(void)	medium	prop-caller	0.69	via 578ed0	
+005a1dc0	CXWnd::checkHitTestWithBounds	CComboWnd::HitTest	CComboWnd::HitTest(CXPoint,int *)	medium	vtable	1.00	slot votes	class differs
+005a21c0	CEditWnd::~CEditWnd	CEditBaseWnd::~CEditBaseWnd	CEditBaseWnd::~CEditBaseWnd()	medium	vtable	1.00	slot votes	class differs
+005a23e0	CEditWnd::GetTextPositionCoordinates	CEditWnd::PointFromPrintableChar	CEditWnd::PointFromPrintableChar(int)	medium	vtable	1.00	slot votes	
+005a2a00	CEditWnd::ProcessEditWindowTags	CEditWnd::ProcessText	CEditWnd::ProcessText(void)	medium	prop-caller	0.63	via 5762c0	
+005a2c00	CEditWnd::RenderEditWindowText	CEditWnd::DrawMultiline	CEditWnd::DrawMultiline(void)	medium	prop-caller	0.69	via 5a4970	
+005a3890	CEditWnd::GetMaskedText	CEditWnd::GetDisplayString	CEditWnd::GetDisplayString(void)	medium	vtable	1.00	slot votes	
+005a3d00	CEditWnd::SetText	CEditWnd::SetWindowTextA	CEditWnd::SetWindowTextA(CXStr)	medium	prop-caller	0.75	via 5a2a00	
+005a3df0	CEditWnd::GetAndIncrementRefCount	CEditWnd::GetWindowTextA	CEditWnd::GetWindowTextA(void)	medium	vtable	1.00	slot votes	
+005a4300	CEditWnd::CalculateTextOffset	CEditWnd::GetHorzOffset	CEditWnd::GetHorzOffset(void)	medium	vtable	1.00	slot votes	
+005a4a30	CTextureFont::DrawFormattedText	CTextureFont::DrawWrappedText	CTextureFont::DrawWrappedText(CXStr,CXRect,CXRect,ulong,ushort,int)	medium	prop-callee	0.79	via 40887f	name already on 5a4970
+005a4f30	CTAFrameDraw::Draw2	CTAFrameDraw::Draw	CTAFrameDraw::Draw(CXRect,CXRect,int)	medium	prop-callee	0.70	via 594410	name already on 5a4ec0
+005a5bc0	destroyFunctionObject_destructor	CSpellGemWnd::~CSpellGemWnd	CSpellGemWnd::~CSpellGemWnd()	medium	vtable	1.00	slot votes	
+005a5be0	CGaugeWnd::CaugeWnd	CLabel::CLabel	CLabel::CLabel(CXWnd *,uint,CXRect,int)	medium	prop-caller	0.68	via 570e20	name already on 5a80c0,5a82e0,5a8300; class differs
+005a5d50	CGaugeWnd::initializeGaugeAnimation	CSpellGemWnd::Init	CSpellGemWnd::Init(void)	medium	prop-caller	0.70	via 59b290	class differs
+005a5f60	CActionsWnd::SpellRelated	CSpellGemWnd::SetSpellIconIndex	CSpellGemWnd::SetSpellIconIndex(int)	medium	prop-callee	0.74	via 40a8b7	class differs
+005a5fa0	CGaugeWnd::setGaugeColor	CSpellGemWnd::SetSpellGemTint	CSpellGemWnd::SetSpellGemTint(ulong)	medium	prop-callee	0.66	via 40a8b7	class differs
+005a6050	DrawButtonTextures	CSpellGemWnd::Draw	CSpellGemWnd::Draw(void)	medium	prop-caller	0.70	via 596140	
+005a6d20	CSliderWnd::UpdateSliderDimensions	CSliderWnd::UpdateMiddleRange	CSliderWnd::UpdateMiddleRange(void)	medium	prop-callee	0.64	via 5a6cc0	
+005a7550	updatePreviousValue	CXWnd::OnKillFocus	CXWnd::OnKillFocus(CXWnd*)	medium	vtable	1.00	slot votes	
+005a75e0	CInventoryWnd::InitializeInventorySlotWindow	CInvSlotWnd::CInvSlotWnd	CInvSlotWnd::CInvSlotWnd(CXWnd *,uint,CXRect,CTextureAnimation *,int,int,int)	medium	prop-caller	0.77	via 437471	name already on 5a75c0,5a7700; class differs
+005a7bc0	CXWnd::HandleMouseClick	CInvSlotWnd::HandleLButtonDown	CInvSlotWnd::HandleLButtonDown(CXPoint,uint)	medium	vtable	1.00	slot votes	class differs
+005a91e0	CTextureAnimation::DrawTexturedQuadWithAlpha	CUITextureInfo::Tile	CUITextureInfo::Tile(CXRect,ulong *,ulong *)	medium	prop-callee	0.73	via 574420	class differs
+005aa1b0	CXMLDataManager::buildHashTableFromCollection	CXMLDataManager::SetEnumHash	CXMLDataManager::SetEnumHash(void)	medium	prop-callee	0.63	via 5aa2c0	
+005aa2c0	CXMLDataManager::initializeUIDataFromXML	CXMLDataManager::ReadFromXMLSOM	CXMLDataManager::ReadFromXMLSOM(CXMLSOMDocument &)	medium	anchor	1.73	'Rebuild Generated .cpp .h'; 'Schema'; 'item'	
+005abbf0	loadFileIntoMemory	CXFileXML::Load	CXFileXML::Load(char *)	medium	prop-callee	0.76	via 5ad3c0	
+005abd00	XMLParser_parseXmlEntityReference	CParseTokXML::GetEntityRef	CParseTokXML::GetEntityRef(char &)	medium	prop-caller	0.69	via 577430	
+005ac610	CParseTokenXML::parseXmlProcessingInstruction	CXMLSOMParser::ParseProcess	CXMLSOMParser::ParseProcess(void)	medium	anchor	1.48	'Expected processing attributes or ?>'	class differs
+005ac7f0	CParseTokenXML::parseXmlNameWithNamespace	CXMLSOMParser::ParseNameSpaceToken	CXMLSOMParser::ParseNameSpaceToken(CXStr &)	medium	prop-callee	0.78	via 5aca40	class differs
+005ac860	CParseTokenXML::parseXmlStartTag	CXMLSOMParser::ParseStartTag	CXMLSOMParser::ParseStartTag(bool &)	medium	anchor	1.38	'ParseTag() Syntax Error'	class differs
+005aca40	CParseTokenXML::validateXmlEndTag	CXMLSOMParser::ParseEndTag	CXMLSOMParser::ParseEndTag(CXStr)	medium	anchor	1.68	"End tag doesn't equal start tag <%s> </	class differs
+005acb30	CParseTokenXML::parseXmlNodeList	CXMLSOMParser::ParseNodeList	CXMLSOMParser::ParseNodeList(void)	medium	anchor	1.34	'ParseNodeList() SyntaxError'	class differs
+005acec0	parseXmlDocument	CXMLSOMParser::ParseDocument	CXMLSOMParser::ParseDocument(void)	medium	anchor	1.34	'ParseDocument() Syntax Error'	
+005ad3c0	loadFileIntoBuffer	CParseTokensXML::StartFileBased	CParseTokensXML::StartFileBased(CXStr)	medium	anchor	1.85	"Couldn't open or read %s"	
+005ad590	XMLBuffer_loadAndParseXmlFile	CXMLSOMParser::ParseFile	CXMLSOMParser::ParseFile(CXStr)	medium	anchor	1.56	'FINAL %s\n'	
+005ad890	LoadAndParseXmlDocument_LoadAndParseXmlDocument	XMLRead	XMLRead(CXStr,CXMLSOMDocumentBase &)	medium	prop-caller	0.69	via 5ad590	
+005b0160	copyUIElementByType	XMLParamCopy	XMLParamCopy(CParam *,CParam *)	medium	prop-caller	0.65	via 5981d0	
+005b2540	createUIElementByType	CParamClass::CParamClass	CParamClass::CParamClass(void)	medium	prop-callee	0.80	via 5c0e10	
+005b2620	UIElement::processXmlItem	CParamClass::ReadFromXMLSOM	CParamClass::ReadFromXMLSOM(CXMLSOMDocument &)	medium	prop-callee	0.72	via 5b8ae0	class differs
+005b2670	initializeRGBElement	CParamRGB::CParamRGB	CParamRGB::CParamRGB(void)	medium	prop-callee	0.66	via 5ae160	
+005b28d0	initializePointElement	CParamPoint::CParamPoint	CParamPoint::CParamPoint(void)	medium	prop-callee	0.75	via 5ae160	
+005b2a30	initializeSizeElement	CParamSize::CParamSize	CParamSize::CParamSize(void)	medium	prop-callee	0.81	via 5b2b80	
+005b2b80	initializeTextureInfoElement	CParamTextureInfo::CParamTextureInfo	CParamTextureInfo::CParamTextureInfo(void)	medium	prop-callee	0.76	via 5ae160	
+005b31e0	FrameElement::FrameElement	CParamFrame::CParamFrame	CParamFrame::CParamFrame(void)	medium	prop-callee	0.72	via 5ae160	class differs
+005b42c0	initialize2DAnimationElement	ArrayClass2<CParamFrame>::operator=	ArrayClass2<CParamFrame>::operator=(ArrayClass2<CParamFrame> const&)	medium	prop-callee	0.70	via 5ae160	
+005b5850	createUIElementByTypeAndCopyProperties	CParamSpellGemDrawTemplate::CParamSpellGemDrawTemplate	CParamSpellGemDrawTemplate::CParamSpellGemDrawTemplate(void)	medium	prop-callee	0.78	via 5ae160	
+005b5bd0	FrameTemplate::FrameTemplate	CParamFrameTemplate::CParamFrameTemplate	CParamFrameTemplate::CParamFrameTemplate(void)	medium	prop-callee	0.74	via 5ae160	class differs
+005b6fa0	createUIElementByType	CParamWindowDrawTemplate::CParamWindowDrawTemplate	CParamWindowDrawTemplate::CParamWindowDrawTemplate(void)	medium	prop-caller	0.64	via 5b65d0	
+005b7fd0	initializeSliderDrawTemplate	CParamSliderDrawTemplate::CParamSliderDrawTemplate	CParamSliderDrawTemplate::CParamSliderDrawTemplate(void)	medium	prop-callee	0.75	via 5ae160	
+005b8710	initializeScreenPiece	CParamScreenPiece::CParamScreenPiece	CParamScreenPiece::CParamScreenPiece(void)	medium	prop-callee	0.72	via 5bab20	
+005b9870	createUIElementByType	CParamStaticScreenPiece::CParamStaticScreenPiece	CParamStaticScreenPiece::CParamStaticScreenPiece(void)	medium	prop-callee	0.79	via 5ae160	
+005ba180	FrameObject_initializeFrameTemplate	CParamStaticFrame::ReadFromXMLSOM	CParamStaticFrame::ReadFromXMLSOM(CXMLSOMDocument &)	medium	prop-caller	0.80	via 5b9970	
+005bab20	initializeControlUIElement	CParamControl::CParamControl	CParamControl::CParamControl(void)	medium	prop-callee	0.83	via 5ae160	
+005bbd50	ButtonControl::ButtonControl	CParamButton::CParamButton	CParamButton::CParamButton(void)	medium	prop-callee	0.68	via 5ae160	class differs
+005bca90	GaugeControl::GaugeControl	CParamGauge::CParamGauge	CParamGauge::CParamGauge(void)	medium	prop-callee	0.77	via 5ae160	name already on 5ae160; class differs
+005bebf0	LabelControl::LabelControl	CParamLabel::CParamLabel	CParamLabel::CParamLabel(void)	medium	prop-callee	0.82	via 5ae160	class differs
+005bf740	PageControl::PageControl	CParamPage::CParamPage	CParamPage::CParamPage(void)	medium	prop-callee	0.69	via 5ae160	class differs
+005c15c0	ListboxDat_copyListboxItemsData	ArrayClass2<CParamListboxColumn>::operator=	ArrayClass2<CParamListboxColumn>::operator=(ArrayClass2<CParamListboxColumn> const&)	medium	prop-callee	0.77	via 5ae160	
+005c1720	ListBox_resizeListboxItemsArray	ArrayClass2<CParamListboxColumn>::Assure	ArrayClass2<CParamListboxColumn>::Assure(int)	medium	prop-callee	0.71	via 5c15c0	
+005c19b0	initializeUIElement	CParam::CParam	CParam::CParam(void)	medium	prop-callee	0.67	via 5b2540	
+005c2d60	CXWnd::UpdateWindowWithTooltip	CGaugeWnd::OnProcessFrame	CGaugeWnd::OnProcessFrame(void)	medium	prop-caller	0.69	via 5c2d80	class differs
+005c2d80	CXWnd::UpdateTooltipText	CGaugeWnd::SpecialToolTip	CGaugeWnd::SpecialToolTip(void)	medium	prop-caller	0.73	via 576250	class differs
+005c3320	CButtonWnd::HandleRadioButtonClick	CButtonWnd::HandleLButtonUp	CButtonWnd::HandleLButtonUp(CXPoint,uint)	medium	vtable	1.00	slot votes	
+005c3480	CButtonWnd::toggleButtonState	CButtonWnd::HandleLButtonDown	CButtonWnd::HandleLButtonDown(CXPoint,uint)	medium	vtable	1.00	slot votes	
+005c4170	IMECompositionCleanup	CIMEOutput::~CIMEOutput	CIMEOutput::~CIMEOutput()	medium	prop-callee	0.70	via 5a8630	
+005c4b60	writeStringToBuffer	CMemoryStream::PutString	CMemoryStream::PutString(CXStr &)	medium	prop-caller	0.70	via 577ba0	
+005c4ff0	XMLDocument::getXmlPropertyAndApplyToSchema	CXMLSOMDocument::GetValueObjectId	CXMLSOMDocument::GetValueObjectId(CXStr,CXStr,uint &)	medium	prop-caller	0.71	via 5c5ae0	class differs
+005c5150	XMLDocument::ProcessXmlCollectionChoices	CXMLSOMDocument::GetValueObjectId	CXMLSOMDocument::GetValueObjectId(CXStr,CXStr,ArrayClass2<uint> &)	medium	prop-caller	0.62	via 5c5ae0	class differs
+005c5ae0	XMLDocument::getSchemaValueByKeyAndPath	CXMLSOMDocument::FieldParseItemOfClass	CXMLSOMDocument::FieldParseItemOfClass(CXStr,CXStr,uint &)	medium	anchor	1.64	"Couldn't find class:item '%s' reference	class differs
