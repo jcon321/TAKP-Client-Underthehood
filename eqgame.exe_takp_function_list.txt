@@ -19,8 +19,14 @@
 0x00402265 CXStr_initializeStringWithEmpty
 0x00402285 CXStr_initializeEmptyString
 0x004022e4 SendCommandF0
+0x004022fa CXWnd_IsValid(void)
+0x00402301 CXWnd_OnMove(CXRect)
+0x00402306 CXWnd_OnMinimizeBox(void)
 0x00402314 EQTRACE
 0x0040231c incrementAndGetReference
+0x0040234b CXWnd_GetUntileSize(void)
+0x00402365 CXWnd_IsPointTransparent(CXPoint)
+0x0040236a CXWnd_SetDrawTemplate(CXWndDrawTemplate *)
 0x00402377 ProcessFrameAndUpdateText
 0x004023b4 decrementReferenceCount
 0x004023da cleanupObjectResources
@@ -32,7 +38,7 @@
 0x004025c2 CActionsWnd_CActionsWnd
 0x00402ae1 CActionsWnd_Activate
 0x00402b44 CActionsWnd_UpdateButtonText
-0x00402d20 CActionsWnd_GetCurrentTabIndex
+0x00402d20 CActionsWnd_GetCurrentPageEnum(void)
 0x00402d61 CActionsWnd_HideActionsWindow
 0x00402d86 CActionsWnd_ProcessActionsWindowFrame
 0x00402dde CActionsWnd_WndNotification
@@ -41,7 +47,7 @@
 0x00402fda CButtonWnd_getButtonAtIndex
 0x00402fe8 CActionsWnd_SelectSkillForCombatBtn
 0x00403036 CActionsWnd_GetCombatBtn
-0x00403044 CActionsWnd_GetActionButton
+0x00403044 CActionsWnd_GetMenuBtn(int)
 0x004030d0 CSkillsSelectWnd_SetTypesToDisplay
 0x00403118 CActionsWnd_HandleTabPageSelection
 0x00403160 CActionsWnd_OnProcessFrame
@@ -62,6 +68,7 @@
 0x00403bac SendCommandB8
 0x00403bc2 CAlarmWnd_CAlarmWnd
 0x00403d13 CAlarmWnd_Activate
+0x00403d82 CAlarmWnd_Deactivate(void)
 0x00403d93 CAlarmWnd_SaveAlarmWindowVisibilitySetting
 0x00403dc9 CAlarmWnd_WndNotification
 0x00403f34 CAlarmWnd_ProcessAlarmTrigger
@@ -98,6 +105,7 @@
 0x00404749 CBankWnd_ResetBankWindowState
 0x00404758 CBankWnd_Activate
 0x00404877 CBankWnd_Deactivate
+0x00404954 FUN_00404954 (vtable slot, unverified: CBankWnd::Deactivate(void))
 0x0040495c CBankWnd_PostDraw
 0x004049f4 CBankWnd_OnProcessFrame
 0x00404a60 CBankWnd_WndNotification
@@ -114,14 +122,14 @@
 0x004054e9 CBazaarSearchWnd_Init
 0x0040556d CBazaarSearchWnd_UpdatePlayerUpdateButton
 0x0040557d CBazaarSearchWnd_UpdatePlayerCombo
-0x00405686 CBazaarSearchWnd_InitializeBazaarSearchWindow
+0x00405686 CBazaarSearchWnd_Activate(void)
 0x004056e7 CBazaarSearchWnd_Deactivate
 0x0040570e CBazaarSearchWnd_GetPriceString
 0x0040581e CBazaarSearchWnd_SortItemList
 0x00405c30 CBazaarSearchWnd_AddItemtoList
-0x00405e27 CBazaarSearchWnd_UpdateBazaarSearchUIState
+0x00405e27 CBazaarSearchWnd_UpdateComboButtons(void)
 0x004060b5 CBazaarSearchWnd_HandleBazaarMsg
-0x0040614c CBazaarSearchWnd_PerformBazaarSearch
+0x0040614c CBazaarSearchWnd_doQuery(void)
 0x0040642a CBazaarSearchWnd_WndNotification
 0x00406882 CBazaarSearchWnd_initializeEmptyString
 0x004068a2 SendCommandAE
@@ -163,6 +171,7 @@
 0x0040860b CBookWnd_Activate
 0x00408635 CBookWnd_SetBook
 0x00408681 CBookWnd_CheckBook
+0x004086b2 CBookWnd_WndNotification(CXWnd *,uint,void *)
 0x00408719 CBookWnd_DisplayText
 0x0040885a CBookWnd_ClearBookStrings
 0x0040887f CBookWnd_ParseAndFormatBookContent
@@ -198,18 +207,21 @@
 0x00409b02 CBugReportWnd_~CBugReportWnd
 0x00409b1e CBugReportWnd_~CBugReportWnd
 0x00409b68 ResetPositionAndUIState
+0x00409cf3 CBugReportWnd_Deactivate(void)
 0x00409d08 CBugReportWnd_WndNotification
 0x0040a074 CXStr_initializeStringObject
 0x0040a094 SendCommandA0
 0x0040a0aa CCastingWnd_CCastingWnd
+0x0040a10f FUN_0040a10f (vtable slot, unverified: CSidlScreenWnd::OnProcessFrame(void))
 0x0040a15c CXStr_initializeStringResources
 0x0040a17c SendCommand88
 0x0040a192 CCastSpellWnd_CCastSpellWnd
 0x0040a25f CCastSpellWnd_ResetSpellWindowState
 0x0040a267 CCastSpellWnd_Activate
 0x0040a2a4 CCastSpellWnd_DrawSpellButtonTooltips
+0x0040a301 CCastSpellWnd_OnProcessFrame(void)
 0x0040a32a CCastSpellWnd_WndNotification
-0x0040a480 CCastSpellWnd_DisplaySpellInfoForGemSlot
+0x0040a480 CCastSpellWnd_HandleSpellInfoDisplay(CXWnd *)
 0x0040a4f5 CCastSpellWnd_HandleSpellLeftClick
 0x0040a5f5 CCastSpellWnd_HandleSpellRightClick_MemorizeSpellFromGem
 0x0040a662 CCastSpellWnd_ForgetMemorizedSpell
@@ -234,16 +246,16 @@
 0x0040b6ae CCharacterCreation_ActivateScreen
 0x0040b976 CCharacterCreation_RandomizeCharacter
 0x0040ba4e CCharacterCreation_RandomizeFacialFeatures
-0x0040bb75 CCharacterCreation_InitializeCharacterStats
+0x0040bb75 CCharacterCreation_InitStats(bool)
 0x0040bc96 CCharacterCreation_UpdateDeitySelectionButtons
-0x0040bd23 CCharacterCreation_UpdateCitySelectionButtons
+0x0040bd23 CCharacterCreation_InitStartingCities(void)
 0x0040bf14 CCharacterCreation_SetNewPCDeityFromBtnIndex
 0x0040c19f CCharacterSelect_SetLoadZonePlayerLocation
 0x0040c21a CCharacterCreation_UpdateCharacterCreationUI_screenzerobuttons
 0x0040c3f0 CCharacterCreation_GetClassIndexByID
 0x0040c40e CCharacterCreation_GetRaceIndexByID
 0x0040c42c CCharacterCreation_IsLackingExpansion
-0x0040c4e3 CCharacterCreation_StartingCity
+0x0040c4e3 CCharacterCreation_SelectStartingCity(int)
 0x0040c61e CCharacterCreation_SetRaceAndRandomizeCharacter
 0x0040c654 CCharacterCreation_SetClassAndUpdateUI
 0x0040c68b CCharacterCreation_SetPlayerAppearanceFromNewPC
@@ -260,6 +272,7 @@
 0x0040f0d9 CCharacterSelect_Activate
 0x0040f1b6 CCharacterSelect_Deactivate
 0x0040f1f1 CCharacterSelect_SetButtonsEnabledState
+0x0040f23b CCharacterSelect_OnProcessFrame(void)
 0x0040f278 CCharacterSelect_WndNotification
 0x0040f391 CCharacterSelect_EnterWorld
 0x0040f3e0 CCharacterSelect_ActivateBackButton
@@ -290,7 +303,7 @@
 0x0041110c FreeChatWindow
 0x0041114a GetActiveChatWindow
 0x0041115f ProcessChatMessage
-0x004111c6 processHtmlEntities
+0x004111c6 CChatManager_MakeSTMLSafe(CXStr)
 0x004113f1 CChatManager_SetChannelMap
 0x0041140c CChatManager_ClearChannelMap
 0x00411425 CChatManager_GetChatWindowIndexFromChannelID
@@ -314,8 +327,11 @@
 0x00413960 CChatWindow_~CChatWindow
 0x004139a2 CChatWindow_AddOutputText
 0x00413b14 DemoFlycamCollsnCallbackForSkitter
+0x00413b17 CChatWindow_Deactivate(void)
 0x00413b5b CChatWindow_HandleRButtonDown?
 0x00413be9 CChatWindow_WndNotification
+0x004147d3 CChatWindow_OnSetFocus(CXWnd *)
+0x004147f5 CChatWindow_OnProcessFrame(void)
 0x0041487d CChatWindow_ScrollChatHistoryUp
 0x004148fb CChatWindow_HandleKeyboardInput
 0x004149d4 CChatWindow_AddHistory
@@ -329,6 +345,7 @@
 0x00414ce4 CChatWindow_GetChatInputBox
 0x00414ceb CColorPickerWnd_CColorPickerWnd
 0x00414f2a ColorPickerWnd_Activate
+0x00414f6a FUN_00414f6a (vtable slot, unverified: CSidlScreenWnd::Deactivate(void))
 0x00414f87 ColorPickerWnd_SetCurrentcolor
 0x00415032 ColorPickerWnd_UpdateColorPreviewFromRGB
 0x0041506c ColorPickerWnd_UpdateSlidersFromEditBoxes
@@ -352,6 +369,8 @@
 0x00415a80 CConfirmationDialog_Activate
 0x00415b72 CConfirmationDialog_Deactivate
 0x00415b8e CConfirmationDialog_Draw
+0x00415bad FUN_00415bad (vtable slot, unverified: CConfirmationDialog::Draw(void))
+0x00415bcd CConfirmationDialog_WndNotification(CXWnd *,uint,void *)
 0x00415c27 CConfirmationDialog_ProcessYes
 0x0041604b CXWnd_SetFocus
 0x00416070 CConfirmationDialog_ProcessNo
@@ -394,25 +413,29 @@
 0x00417a93 CContextMenu_EnableMenuItem
 0x00417ae8 CContextMenu_CheckMenuItem
 0x00417bf1 CContextMenu_Activate
+0x00417cdc CListWnd_Deactivate(void)
 0x00417ce6 CContextMenuManager_CContextMenuManager
 0x00417d96 CContextMenuManager_~CContextMenuManager
 0x00417db2 CContextMenuManager_~CContextMenuManager
+0x00417e16 CContextMenuManager_Deactivate(void)
 0x00417e1b CContextMenuManager_RemoveMenu
 0x00417ed4 CContextMenuManager_AddMenu
-0x00417f32 CContextMenuManager_HandleContextMenuEvent
+0x00417f32 CContextMenuManager_WndNotification(CXWnd *,uint,void *)
 0x0041822d CContextMenuManager_PopupMenu
 0x00418325 CContextMenuManager_CloseAllContextMenus
 0x0041837e CContextMenuManager_CreateDefaultMenu
 0x00418654 CContextMenuManager_WarnDefaultMenu
-0x004186da HandleContextMenuAction
+0x004186da CContextMenuManager_HandleWindowMenuCommands(CXWnd *,int)
 0x004187e6 GetRectWidth
 0x004187f6 CXStr_initializeStringResources
 0x00418816 SendCommand\"
+0x0041882c CListWnd_HandleLButtonUpAfterHeld(CXPoint,uint)
 0x00418840 CCursorAttachment_CCursorAttachment
 0x004189e5 CCursorAttachment_~CCursorAttachment
 0x00418a01 CCursorAttachment_~CCursorAttachment
 0x00418aac CCursorAttachment_InitializeCursorAttachmentState
 0x00418abb CCursorAttachment_Activate
+0x00419147 CCursorAttachment_Deactivate(void)
 0x00419163 CCursorAttachment_DrawCursorAttachment
 0x00419176 CCursorAttachment_DrawCursorAttachmentBackground
 0x00419261 CCursorAttachment_DrawCursorAttachmentText
@@ -429,7 +452,7 @@
 0x004195aa SendCommandB6
 0x004196a0 loadTextureByName
 0x004198b5 CEQSuiteTextureLoader_UnloadAllTextures
-0x00419941 getTextureRenderContext
+0x00419941 CEQSuiteTextureLoader_GetTexture(CUITextureInfo const&)
 0x00419b51 TextureManager_addTextureEntry
 0x00419b8a clearMemoryAndResetPointers
 0x00419ba7 TextureManager_ResizeTextureArray
@@ -446,6 +469,7 @@
 0x0041a2c6 EQPlayer_ShowFacialFeatureUI
 0x0041a316 CFacePick_Activate
 0x0041a3e6 CFacePick_Deactivate
+0x0041a484 CFacePick_OnProcessFrame(void)
 0x0041a4b0 CFacePick_WndNotification
 0x0041a84c CFacePick_SetFaceSelectionsFromPlayer
 0x0041a8d0 CFacePick_CycleThroughFHEB
@@ -483,6 +507,7 @@
 0x0041c56b CFriendsWnd_UpdateFriendsList
 0x0041c5d6 CFriendsWnd_UpdateIgnoreList
 0x0041c641 CFriendsWnd_Activate
+0x0041c664 CFriendsWnd_Deactivate(void)
 0x0041c6b2 CFriendsWnd_AddFriend
 0x0041c7ba CFriendsWnd_AddIgnore
 0x0041c8c2 CFriendsWnd_WndNotification
@@ -500,6 +525,7 @@
 0x0041d469 CGemsGameWnd_DrawGemSprite
 0x0041d57c CGemsGameWnd_RenderGameGems
 0x0041d753 CGemsGameWnd_ProcessGameState
+0x0041d7ff CGemsGameWnd_WndNotification(CXWnd *,uint,void *)
 0x0041d83b CGemsGameWnd_HandleMouseClickInGameArea
 0x0041d88a CGemsGameWnd_SetGamePauseState
 0x0041d930 CGemsGameWnd_ToggleGamePauseState
@@ -527,6 +553,7 @@
 0x0041ec8e CGiveWnd_Activate
 0x0041ecb1 HideTradeWindow
 0x0041ecd9 CGiveWnd_DrawWindowTooltips
+0x0041ed71 FUN_0041ed71 (vtable slot, unverified: CSidlScreenWnd::WndNotification(CXWnd *,uint,void *))
 0x0041edde CGiveWnd_UpdateGiveWindowDisplay
 0x0041ee89 CXStr_initializeStrings
 0x0041eea9 SendCommandB5
@@ -551,6 +578,7 @@
 0x0041f6ef CHelpWnd_SetFile
 0x0041f731 GameInstance_handleKeyboardInput
 0x0041f7c4 ScreenWindow_handle
+0x0041f85a FUN_0041f85a (vtable slot, unverified: CSidlScreenWnd::OnProcessFrame(void))
 0x0041f8b7 CXStr_initializeStringResources
 0x0041f8d7 SendCommandE3
 0x0041f8ed CHotButtonWnd_CHotButtonWnd
@@ -581,7 +609,7 @@
 0x00421498 CInventoryWnd_UpdateInventoryWindowTimer
 0x004214aa CInventoryWnd_Activate
 0x00421539 CInventoryWnd_HideInventoryWindow
-0x00421570 CInventoryWnd_ProcessInventoryWindowFrame
+0x00421570 CInventoryWnd_OnProcessFrame(void)
 0x00421637 CInventoryWnd_DestroyHeld
 0x004216d7 CInventoryWnd_WndNotification
 0x004217c8 CInventoryWnd_HandleLButtonUp
@@ -619,6 +647,7 @@
 0x00423504 CItemDisplayWnd_~CItemDisplayWnd
 0x0042359a CItemDisplayWnd_UpdateStrings
 0x00423606 CItemDisplayWnd_Activate
+0x0042362b CItemDisplayWnd_Deactivate(void)
 0x00423640 CItemDisplayWnd_SetItem
 0x00425130 CItemDisplayWnd_GetItemSizeDescription
 0x0042516a CItemDisplayWnd_GetRaceCompatibilityString
@@ -628,6 +657,7 @@
 0x004257ce CreateEquipmentStatusString
 0x00425957 CItemDisplayWnd_SetSpell
 0x00425cf6 CItemDisplayWnd_WndNotification
+0x00425d69 CItemDisplayWnd_HandleKeyboardMsg(uint,uint,bool)
 0x00425de7 CXStr_initializeStringWithEmpty
 0x00425e07 SendCommand\X13
 0x00425e1d CLoadskinWnd_CLoadskinWnd
@@ -646,6 +676,7 @@
 0x00426576 CLootWnd_fn_releaseloot
 0x00426625 CLootWnd_DrawLootTooltips
 0x00426708 CLootWnd_CheckLootDistanceAndClose
+0x00426788 CGiveWnd_WndNotification(CXWnd *,uint,void *)
 0x004267b8 CLootWnd_AddEquipmentToLootArray
 0x004268e3 CLootWnd_processLootNotes
 0x00426a15 CLootWnd_ProcessLootContainer
@@ -693,6 +724,7 @@
 0x004294f4 CNoteWnd_Activate
 0x0042953d CNoteWnd_CheckNote
 0x0042956e CNoteWnd_SetNote
+0x00429660 FUN_00429660 (vtable slot, unverified: CSidlScreenWnd::WndNotification(CXWnd *,uint,void *))
 0x00429691 CXWnd_HandleScrollKeyboardInput
 0x00429731 CXStr_initializeEmptyString
 0x00429751 SendCommand]
@@ -751,6 +783,7 @@
 0x0042d5ca CPetitionQWnd_~CPetitionQWnd
 0x0042d60b CPetitionQWnd_UpdatePetitions
 0x0042d7c8 CPetitionQWnd_Activate
+0x0042d81d CPetitionQWnd_Deactivate(void)
 0x0042d853 CPetitionQWnd_WndNotification
 0x0042df16 CPetitionQWnd_SetPriorityDisplay
 0x0042e021 CPetitionQWnd_AddGMText
@@ -800,9 +833,10 @@
 0x0042f8b2 CRaidOptionsWnd_Activate
 0x0042f8d7 CRaidOptionsWnd_AddLooterToList
 0x0042f943 CRaidOptionsWnd_ClearLooterList
+0x0042f95b CRaidOptionsWnd_OnProcessFrame(void)
 0x0042f99d CRaidOptionsWnd_UpdateRaidOptionsUI
 0x0042fa76 CRaidOptionsWnd_WndNotification
-0x0042fba2 CRaidOptionsWnd_InitializeClassColor
+0x0042fba2 CRaidOptionsWnd_InitializeClassColors(void)
 0x0042fc53 CXStr_initializeStringResources
 0x0042fc73 SendCommand\X7F
 0x0042fc89 CRaidWnd_CRaidWnd
@@ -817,12 +851,12 @@
 0x00430a5f CRaidWnd_ChangePosition
 0x00430d30 CRaidWnd_ChangeRaidGroupLeader
 0x0043130a CRaidWnd_UpdateRaidWindowDisplay
-0x004313e2 CRaidWnd_UpdateRaidTargetHighlight
+0x004313e2 CRaidWnd_SetRaidTarget(char *,int,char *,int)
 0x00431482 CRaidWnd_UpdateRaidWindowLevelDisplay
 0x00431502 CRaidWnd_ProcessRaidWindowFrame
 0x00431544 CRaidWnd_UpdateRaidWindowUI
 0x004316ae CRaidWnd_WndNotification
-0x0043182f CRaidWnd_LoadClassColors
+0x0043182f CRaidWnd_InitializeClassColors(void)
 0x004318d0 CRaidWnd_SetPlayerClassColor?
 0x004319cb CRaidWnd_SetPlayerClassColor
 0x00431af5 CRaidWnd_SetClassColor
@@ -834,7 +868,9 @@
 0x00431f21 SendCommand-
 0x00431f37 CSelectorWnd_CSelectorWnd
 0x0043210d CSelectorWnd_Activate
+0x00432129 FUN_00432129 (vtable slot, unverified: CSidlScreenWnd::Deactivate(void))
 0x0043213a CSelectorWndUpdateSelectorWindowButtonStates
+0x00432245 FUN_00432245 (vtable slot, unverified: CSidlScreenWnd::WndNotification(CXWnd *,uint,void *))
 0x004322a2 CSelectorWnd_KeyMapUpdated
 0x004322d9 CXStr_initializeEmptyString
 0x004322f9 SendCommand\X05
@@ -850,11 +886,13 @@
 0x004325c0 CSkillsSelectWnd_SetTypesToDisplay
 0x004326fd CXStr_initializeEmptyString
 0x0043271d SendCommand)
+0x00432733 CSkillsSelectWnd_IsActive(void)
 0x0043273a CSkillsWnd_CSkillsWnd
 0x00432853 CSkillsWnd_~CSkillsWnd
 0x0043286f CSkillsWnd_~CSkillsWnd
 0x0043287a CSkillsWnd_Activate
 0x00432909 CSkillsWnd_SkillImproveOccurred
+0x00432943 FUN_00432943 (vtable slot, unverified: CSidlScreenWnd::WndNotification(CXWnd *,uint,void *))
 0x0043297e CSkillsWnd_UpdateAll
 0x004329d6 CSkillsWnd_UpdateSkill
 0x00432c4a CXStr_initializeEmptyString
@@ -863,6 +901,7 @@
 0x00432e0a CSocialEditWnd_Activate2
 0x00432e1f CSocialEditWnd_Activate
 0x00432e61 CSocialEditWnd_SetFocusOnMatchingControl
+0x00432e9d FUN_00432e9d (vtable slot, unverified: CSidlScreenWnd::WndNotification(CXWnd *,uint,void *))
 0x00432efc CSocialEditWnd_SaveSocialCommandData
 0x00433044 CSocialEditWnd_ClearSocialEditFields
 0x004330a4 CSocialEditWnd_UpdateSelectedSocialHotkey
@@ -880,7 +919,7 @@
 0x004336dc CSoulmarkWnd_CloseSoulmarkWindow
 0x00433719 CSoulmarkWnd_WndNotification
 0x00433a9d CSoulmarkWnd_SendSoulmarkListToServer
-0x00433afb CSoulmarkWnd_UpdateSoulmarkDetails
+0x00433afb CSoulmarkWnd_FillFields(void)
 0x00433cfb CSoulmarkWnd_Clear
 0x00433e1d CSoulmarkWnd_Inquire
 0x00433ea5 CSoulmarkWnd_AddMark
@@ -913,7 +952,7 @@
 0x004352c8 CSpellBookWnd_TurnToPage
 0x004352ff CSpellBookWnd_UpdateSpellBookDisplay
 0x00435531 CSpellBookWnd_StopSpellBookAction
-0x004355c0 CSpellBookWnd_ConfirmSpellMemorization
+0x004355c0 CSpellBookWnd_GetSpellDeletionConfirmation(int)
 0x004356a1 CSpellBookWnd_RequestSpellDeletion
 0x004356d9 CSpellBookWnd_DeleteSpellFromBook
 0x0043576a CXStr_initializeEmptyString
@@ -921,7 +960,7 @@
 0x004357aa CXStr_initializeEmptyString
 0x004357ca SendCommandD6
 0x004357e0 getColorFromIndex
-0x00435804 CXWnd_DrawColoredRect1
+0x00435804 t3dDeferQuadC
 0x004358ac loadTextureIfNeeded
 0x004358da adjustColorAlphaAndRender_or_renderTexturedQuadWithClipping
 0x00435ba8 renderTexturedQuad
@@ -942,7 +981,7 @@
 0x004365e9 getComparisonColor
 0x00436612 updateStatValueWithColorCoding
 0x0043665b CXStr_copyStringAndInitCXStr
-0x00436680 fn_GetLabelFromEQ
+0x00436680 GetLabelFromEQ(int,CXStr *,bool *,ulong *)
 0x00437394 convertColorIndex
 0x00437471 CInvSlotMgr_CreateInventorySlot
 0x00437481 GetUIIniFilename
@@ -983,8 +1022,9 @@
 0x00437d25 CTimeLeftWnd_~CTimeLeftWnd
 0x00437d41 CTimeLeftWnd_~CTimeLeftWnd
 0x00437d8b CTimeLeftWnd_Activate
+0x00437d9c CTimeLeftWnd_Deactivate(void)
 0x00437dad CTimeLeftWnd_Draw
-0x00437e49 CTimeLeftWnd_updateTimerDisplay
+0x00437e49 CTimeLeftWnd_OnProcessFrame(void)
 0x00437f0f CXStr_initializeEmptyString
 0x00437f2f SendCommand;
 0x00437f45 CTrackingWnd_CTrackingWnd
@@ -1010,6 +1050,7 @@
 0x004393a7 CTradeWnd_Deactivate_or_WndNotification
 0x0043948e CTradeWnd_PostDraw
 0x00439526 CTradeWnd_OnProcessFrame
+0x004395a5 CTradeWnd_WndNotification(CXWnd *,uint,void *)
 0x00439600 CTradeWnd_ClickedCancelButton
 0x0043964e CTradeWnd_ClickedTradeButton
 0x004396a4 CTradeWnd_HandleCurrencyTrade
@@ -1098,7 +1139,7 @@
 0x00440b3d EQ_Overlay_InitializeCharacterCreationButtons
 0x00440da3 EQ_CharCreateS_IsEvilRace
 0x00440dc8 IsClassNecromancerOrEnchanter
-0x00440de0 InitializeCharacterCreationRectangles
+0x00440de0 EQ_CharCreateS_DefineImages(void)
 0x00441978 EQ_CharCreateS_processbutton
 0x00441d1d EQ_CharCreateS_ProcessButton
 0x00443be5 EQ_CharCreateS_MouseMove
@@ -1155,6 +1196,7 @@
 0x0044d630 EQ_Guide_EQ_Guide
 0x0044d791 EQ_Guide_~EQ_Guide
 0x0044d7ad EQ_Guide_~EQ_Guide
+0x0044d7b8 EQ_Guide_Activate(void)
 0x0044dcf9 EQ_Guide_Deactivate
 0x0044dd0b EQ_Guide_draw
 0x0044ee1d EQ_Guide_ProcessButton
@@ -1210,6 +1252,7 @@
 0x0046a359 EQ_Overlay_add_overlay_element
 0x0046a401 EQ_Overlay_AddButton
 0x0046a4a6 EQ_Overlay_DelButtons
+0x0046a4ef EQ_Overlay_Activate(void)
 0x0046a4f9 EQ_Overlay_Deactivate
 0x0046a4fe EQ_Overlay_CalculateOverlayElementRect
 0x0046a53e EQ_Overlay_GetConfigIntValueWithDefault
@@ -1302,7 +1345,7 @@
 0x0047f279 EQ_Main_ClearLoot
 0x0047f2bd EQ_Main_ReleaseLoot
 0x0047f42b EQ_Main_DoLoot
-0x0047f6ee EQ_Main_RenderClassAnimationVial
+0x0047f6ee EQ_Main_doCharIconAnim(void)
 0x0048002c ExecuteCmd_sit
 0x004800f5 EQ_Main_RenderSpellbookPage
 0x00480e35 EQ_Main_drawSkillsGm
@@ -1315,16 +1358,17 @@
 0x00485184 EQ_Character_BardCastBard
 0x004851bb EQ_Main_DoTrackSort
 0x00485464 EQ_Main_DoTrackFilter
-0x00485653 EQ_Main_DoDrinkEatPoison_or_Consume
+0x00485653 EQ_Main_DoDrinkEatPoison(EQ_Equipment *,EQ_Item *,short)
 0x00485a97 EQ_Main_drawRectangle
 0x00485b81 EQ_Main_InitializeEQOverlay
-0x00485ba1 EQ_Main_InitializeOverlayElements
+0x00485ba1 EQ_Main_DefineImages(void)
 0x004891d5 EQ_Main_DisplayAutoHelpText
 0x00489397 EQ_Main_DisplayPopupItemName
 0x004893f9 EQ_Main_ShowAltPopupNames
 0x0048977a EQ_Main_AutoHelp
 0x0048a21d EQ_Main_DoHotButton_configureSpellbookHotButtonRects
-0x0048a91a EQ_Main_EQ_Main_draw
+0x0048a91a EQ_Main_Activate(void)
+0x00492f0b EQ_Main_Deactivate(void)
 0x004930b5 EQ_Main_CanTransact
 0x0049313f EQ_Main_loadManual
 0x004932bf EQ_Main_drawHotButton_AA
@@ -1344,6 +1388,8 @@
 0x004967a6 EQ_Requestor_draw
 0x004968ee EQ_Requestor_DrawText
 0x00496acd CConfirmationDialog_ProcessConfirmation
+0x0049717b EQ_Requestor_Activate(void)
+0x0049724b EQ_Requestor_Deactivate(int)
 0x00497293 EQ_Requestor2_EQ_Requestor2
 0x004973e4 EQ_Requestor2_~EQ_Requestor2
 0x00497400 EQ_Requestor2_draw
@@ -1378,7 +1424,7 @@
 0x0049992a EQ_TextIO_InitializeTextOverlay
 0x00499eb0 EQ_TextIO_ResetTextIO
 0x00499ec2 EQ_TextIO_MouseMove
-0x0049a2c6 EQ_TextIO_HandleTextIOCommand
+0x0049a2c6 EQ_TextIO_ProcessButton(short,short)
 0x0049a6db EQ_TextIO_dsp_input
 0x0049a6e7 EQ_TextIO_draw
 0x0049b7c6 EQ_TextIO_up_display
@@ -1430,7 +1476,7 @@
 0x0049d377 CRaid_InitializeRaid
 0x0049d628 CRaid_SetRaidLeader
 0x0049d680 CRaid_AddRaidMember
-0x0049d814 CRaid_DeleteRaidMembe
+0x0049d814 CRaid_DeleteRaidMember(SCRaidMessage *)
 0x0049d93c CRaid_ChangeLeadership
 0x0049d9da CRaid_RenameMember
 0x0049da8d CRaid_HandleS2CRaidMessage2??
@@ -1459,7 +1505,7 @@
 0x0049e731 CRaid_AddRaidMember2
 0x0049e743 CRaid_FindRaidMemberByGroupIndex
 0x0049e76b CRaid_ResetRaid
-0x0049e7ec CRaid_ProcessRaidMembershipChanges
+0x0049e7ec CRaid_DetermineRaidChanges(char *)
 0x0049e9b3 CRaid_RaidInvite
 0x0049ea1c CRaid_UpdateOptionsWindow
 0x0049eac2 CRaid_IsPlayerInRaidLooterList
@@ -1508,9 +1554,9 @@
 0x004a2f89 CDisplay_DoPoly
 0x004a3011 CDisplay_DeleteActorFromDisplay
 0x004a3023 EQSwitch_UpdateDoorStateBasedOnWorldTime
-0x004a3089 EQSwitch_UpdateDoorPosition
-0x004a3237 EQSwitch_UpdateDoorStates
-0x004a3b4b CDisplay_default_camera
+0x004a3089 CDisplay_SlideSwitchLeftRight(EQSwitch *,float,int,float)
+0x004a3237 CDisplay_ProcessSwitches(void)
+0x004a3b4b CDisplay_default_cameras(void)
 0x004a3ca8 CDisplay_is_3dON
 0x004a3caf CDisplay_is_ParticleSystemON
 0x004a3cb6 t3dEnableAutoMipMapping??
@@ -1527,7 +1573,7 @@
 0x004a5eba CDisplay_CopyDisplayProperties
 0x004a5f41 CDisplay_CopyDisplayProperties2
 0x004a5f85 CDisplay_InitCharSelectUI
-0x004a60b5 InitializeGameUserInterface
+0x004a60b5 CDisplay_InitGameUI(void)
 0x004a6e5b CDisplay_CleanCharSelectUI
 0x004a6ebc CDisplay_CleanGameUI
 0x004a73cf CDisplay_CleanUpNewUI
@@ -1555,7 +1601,7 @@
 0x004aa2c1 CDisplay_GetUserDefinedColor
 0x004aa2ee GetDefaultUserDefinedColor
 0x004aa40e CDisplay_SetUserDefinedColor
-0x004aa43d loadUserDefinedColors
+0x004aa43d CDisplay_InitUserDefinedColors(void)
 0x004aa5aa CDisplay_WriteTextHD2
 0x004aa6ac CDisplay_SetActorScaleFactor
 0x004aa6d1 CaptureScreenshot
@@ -1660,7 +1706,7 @@
 0x004b4bc8 compareObjects
 0x004b4bee initializeAndCallFunction
 0x004b4c10 hasMoreObjects
-0x004b4c36 AltAdvEntry_initializeAltAdvancement
+0x004b4c36 EQ_AltAbility_EQ_AltAbility(short)
 0x004b74f9 AltAdvManager_AltAdvManager
 0x004b755b AltAdvManager_IsAbilityReady
 0x004b75d8 AltAdvManager_CalculateHideTimeReduce
@@ -1797,7 +1843,7 @@
 0x004c131d EQ_Character_DoPassageOfTime
 0x004c342a EQ_Character_FindItemBySkillId
 0x004c34e4 EQ_Character_FindItemBySpellId
-0x004c358d EQ_Character_HasEnoughItemsForSpell
+0x004c358d EQ_Character_FindItemQty(short,short)
 0x004c36a1 EQ_Character_IsCharacterMeditating
 0x004c36dc EQ_Character_ExpendItemCharge
 0x004c3988 EQ_Character_AutoEat
@@ -1806,7 +1852,7 @@
 0x004c3def EQ_Character_DoMeditation
 0x004c3fa9 EQ_Character_SetLocalVar
 0x004c3fb0 EQ_Character_GetAbility
-0x004c3fe3 EQ_Character_GetSpellFocusChanceBonus
+0x004c3fe3 EQ_Character_GetFocusConserveRegChance(EQ_Spell const*,EQ_Equipment **)
 0x004c4071 EQ_Character_GetFocusCastingTimeModifier
 0x004c4105 EQ_Character_GetFocusRangeModifier
 0x004c41b5 EQ_Character_GetFocusItem
@@ -1818,7 +1864,7 @@
 0x004c469e EQ_Character_GetBuffSourceID
 0x004c46bb EQ_Character_UpdateBuffSlotIndicator
 0x004c46d7 EQ_Character_IsSpellCausingDeath
-0x004c4753 EQ_Character_IsRoguePoison
+0x004c4753 IsRoguePoison(short)
 0x004c483b EQ_Character_CastSpell
 0x004c584e EQ_Character_GetHighestBardSongModifier
 0x004c589a EQ_Character_CalculateBardSongMod
@@ -1982,7 +2028,7 @@
 0x004d67d3 EqMobileEmitter_SetNpcHeight
 0x004d681f EmitterData_initializeEmitterDefaults
 0x004d6884 parseEmitterDataFromCSV
-0x004d6991 _PackFSData_PackFSData
+0x004d6991 SharedArray<char>_SharedArray(uint)
 0x004d6a5d _PackFSData_~PackFSData
 0x004d6a79 _PackFSData_~PackFSData
 0x004d6abb initializeWithDefaultHandler
@@ -1992,16 +2038,16 @@
 0x004d6b40 EQ_Spell_EQ_Spell
 0x004d71a1 EQ_Spell_~EQ_Spell
 0x004d7201 isAttributeStackable
-0x004d725d EQ_Spell_IsSPAIgnoredByStacking
+0x004d725d LoadAllEffects(void)
 0x004d7397 CreatePartEffects
-0x004d77a6 loadSpellEffectsFromFile
-0x004d796b saveSpellEffectsToFile
+0x004d77a6 GetEffFiles(void)
+0x004d796b WriteSpellEffects(void)
 0x004d79c8 EQ_Spell_SpellAffectIndex
 0x004d79ea IsValidSpellIndex
 0x004d7a00 IsSpellWithShapeChangeEffect
-0x004d7a21 initializeHotkeyLabels
+0x004d7a21 CDisplay_GetAlternateAnimTag(char *,char *,uchar)
 0x004d8065 mapCharacterPrefixToRaceCode
-0x004d8cab initializeHierarchicalSprite
+0x004d8cab CDisplay_InitAnimationTracks(EQHSprite *,T3D_tagACTORINSTANCE *,EQPlayer *)
 0x004d90aa DoParticleEffect
 0x004d9126 toggleAnimationState
 0x004d9192 getFallbackAnimationId
@@ -2011,13 +2057,13 @@
 0x004d92ff isMovementAnimation
 0x004d933a CDisplay_PlayAnimationTrack
 0x004d938f CDisplay_PlayAnimationTrack2
-0x004d9e71 CDisplay_UpdateAttachmentAnimations
+0x004d9e71 CDisplay_PlayAttachmentAnimationTracks(EQPlayer *,int,int,int,int,float,int,uchar)
 0x004da58b UpdateAttachedAnimationParameters
 0x004da6a2 CDisplay_PlayAnimationSound
 0x004dad79 CDisplay_ProcessAnimation
 0x004db2ba isKeyEventValid
 0x004db366 initializeMemoryBlock
-0x004db384 CDisplay_DoCamAi_handle_mouselook
+0x004db384 CDisplay_DoCamAi(EQPlayer *)
 0x004db9a9 EQEffect_EQEffect
 0x004dbc0f EQEffect_~EQEffect
 0x004dbc8c DecompressBuffer
@@ -2054,7 +2100,7 @@
 0x004e0907 msg_successful_hit
 0x004e0a6d CEverQuest_msgStartIcon
 0x004e0d29 CEverQuest_msgStartInotes
-0x004e10bf msg_snd_ieq
+0x004e10bf CEverQuest_msgStartIeq(void *)
 0x004e14cc CEverQuest_HandleCompressedItems
 0x004e15c9 updateAltAdvancementTimers
 0x004e16b2 msg_skillimprove
@@ -2078,17 +2124,17 @@
 0x004e33eb AltAdvManager_UpdateTrainableAbilities
 0x004e347e CXStr_InitializeEmptyStrings
 0x004e349e SendCommandAA
-0x004e34b4 CBazaarWnd_HandleBazaarMsg
+0x004e34b4 msg_handle_bazaar(connection_t *,uint,char *,uint)
 0x004e355d msg_snd_weq_wnotes
 0x004e38da msg_chest_lock
 0x004e3b43 CContainerMgr_ClearWorldContainerItems
 0x004e3bc1 setActorMovementParameters
 0x004e3be1 parseUIRefreshFlags
-0x004e3c33 msg_delete_item
+0x004e3c33 msg_delete_iitem(changeItem const*)
 0x004e3e97 msg_delete_imoney
 0x004e3f98 msg_delete_bitem
 0x004e41ce msg_delete_bmoney
-0x004e42cf handlePetitionRequest
+0x004e42cf msg_pq_checkout(petitionQtype const*,int)
 0x004e43f7 CEverQuest_HandleWorldMessage_PetitionText
 0x004e4458 CEverQuest_HandleWorldMessage_AA_update
 0x004e44a0 CEverQuest_HandleWorldMessage_AA_update2
@@ -2153,7 +2199,7 @@
 0x004ef43b steve_strncpy
 0x004ef45a CtPixelWidth
 0x004ef488 CtPixelWidth12
-0x004ef4be EQ_PC_MakeNPCCorpseName
+0x004ef4be MakeNPCCorpseName(char *,ushort)
 0x004ef555 EQ_PC_checkLang
 0x004ef62b GetRaceNameByID
 0x004ef6c7 CostToTrain
@@ -2171,7 +2217,7 @@
 0x004f0bd4 CanDropItem
 0x004f0c1f GetTextureSlot
 0x004f0c7b UpdateLight
-0x004f0db4 CanItemEquipInSlot
+0x004f0db4 CheckLoc(EQ_PC *,long,short,EQ_Item *)
 0x004f0eeb AutoInventory
 0x004f11a3 CanGoInBag
 0x004f1266 DelLoreItemDup
@@ -2234,19 +2280,19 @@
 0x004f3c73 /removeraidlooter
 0x004f3c95 /rsay
 0x004f3cbb allowslashcommand
-0x004f3ddb /surname
+0x004f3ddb do_surname(EQPlayer *,char *)
 0x004f3e8e /report
 0x004f4086 /lastname
 0x004f418d /kick
 0x004f4277 /hideme
 0x004f43bc /servers
-0x004f43e2 /zone
+0x004f43e2 do_switchzone(EQPlayer *,char *)
 0x004f45af /kill
 0x004f470f /delcorpse
 0x004f47b8 /height
 0x004f491e /who
 0x004f492e /motd
-0x004f4972 /guildmotd
+0x004f4972 do_guildmotd(EQPlayer *,char *)
 0x004f4a7a /charinfo
 0x004f4add /guildwar
 0x004f4b3d /guildpeace
@@ -2269,7 +2315,7 @@
 0x004f6150 /vrdelay
 0x004f62aa /random
 0x004f6364 /consider
-0x004f6439 /chat
+0x004f6439 do_chat(EQPlayer *,char *)
 0x004f64ce /emote
 0x004f6628 /smile
 0x004f665d /frown
@@ -2360,20 +2406,20 @@
 0x004f7935 /kiss
 0x004f796a /flex
 0x004f799f /channel
-0x004f7ddd /hail
+0x004f7ddd do_hail(EQPlayer *,char *)
 0x004f7ea2 orderedStringExpansion
-0x004f8172 /say
+0x004f8172 do_say(EQPlayer *,char *)
 0x004f82a8 /gsay
 0x004f82ea /yell
 0x004f8325 /auction
 0x004f8346 /ooc
 0x004f8367 /tell
-0x004f839a /ttell
+0x004f839a do_ttell(EQPlayer *,char *)
 0x004f847d AddNameToTellList
 0x004f8531 CycleNamesInTellList
-0x004f85c1 /reply
-0x004f8655 /loadskin
-0x004f8754 /pet
+0x004f85c1 do_reply(EQPlayer *,char *)
+0x004f8655 do_loadskin(EQPlayer *,char *)
+0x004f8754 do_pet(EQPlayer *,char *)
 0x004f8c9b /summon
 0x004f8dfc /petition
 0x004f8e67 /viewpetition
@@ -2385,16 +2431,16 @@
 0x004f9092 /find
 0x004f91a1 /searchcorpse
 0x004f9222 /fastdrop
-0x004f92f5 /help
+0x004f92f5 do_help(EQPlayer *,char *)
 0x004f9518 /lfg
 0x004f9673 /approval
 0x004f9764 /trackplayers
-0x004f98b1 /tracksort
-0x004f9b3b /trackfilter
+0x004f98b1 do_tracksort(EQPlayer *,char *)
+0x004f9b3b do_trackfilter(EQPlayer *,char *)
 0x004f9e87 /mousespeed
 0x004f9f4d /showspelleffects
 0x004fa035 /combatmusic
-0x004fa100 /mixahead
+0x004fa100 do_mixahead(EQPlayer *,char *)
 0x004fa1cc /mp3
 0x004fa556 /gems
 0x004fa597 /toggletell
@@ -2403,14 +2449,14 @@
 0x004fa6c1 /warn
 0x004fa6fc /edit
 0x004fa723 /goto
-0x004fa8c5 /quit_or_/exit
+0x004fa8c5 do_quit(EQPlayer *,char *)
 0x004fa97a /location
-0x004faa05 /showgrass
+0x004faa05 do_showgrass(EQPlayer *,char *)
 0x004fabac do_rain
 0x004faf6c do_snow
 0x004fb39e /consent
 0x004fb3cd /autosplit
-0x004fb489 /afk
+0x004fb489 do_afk(EQPlayer *,char *)
 0x004fb5ae /loot
 0x004fb5eb /hidecorpses
 0x004fb87f /inspect
@@ -2418,15 +2464,15 @@
 0x004fb9a2 /reversesound
 0x004fba78 /movelog
 0x004fbad0 /log
-0x004fbb72 /note
-0x004fbc3a /filter
+0x004fbb72 do_note(EQPlayer *,char *)
+0x004fbc3a do_filter(EQPlayer *,char *)
 0x004fc259 /follow
 0x004fc433 /roleplay
 0x004fc5d1 /anonymous
-0x004fc7d6 /ignore
+0x004fc7d6 do_ignore(EQPlayer *,char *)
 0x004fc966 /decline
 0x004fca55 /duel
-0x004fcc2e /becomenpc
+0x004fcc2e do_becomenpc(EQPlayer *,char *)
 0x004fcf3f /sit
 0x004fcf91 /stand
 0x004fcfa6 /book
@@ -2438,35 +2484,35 @@
 0x004fd3c5 /disband
 0x004fd3da /attack
 0x004fd44a /language
-0x004fd688 /shield
+0x004fd688 do_shield(EQPlayer *,char *)
 0x004fd7dc /assist
 0x004fd9a7 /target
 0x004fdb25 /chatfontsize
-0x004fdcfb WriteWindowColor
-0x004fddcd /wincolor
-0x004fe3a2 /usercolor
-0x004fecba /serverfilter
+0x004fdcfb WriteWindowColors(char *,int,int,int,int)
+0x004fddcd do_wincolor(EQPlayer *,char *)
+0x004fe3a2 do_usercolor(EQPlayer *,char *)
+0x004fecba do_serverfilter(EQPlayer *,char *)
 0x004fed79 /alternateadv
-0x004ff0b3 /particledensity
+0x004ff0b3 do_pclouddensity(EQPlayer *,char *)
 0x004ff181 /targetgroupbuff
 0x004ff251 registerHotButton
-0x004ff36a /hotbutton
+0x004ff36a do_hotbutton(EQPlayer *,char *)
 0x004ff4d4 /trader
 0x004ff5a6 /dismount
 0x004ff739 /mcicontrol
-0x004ff84f /shownames
-0x004ff9d9 /shownpcnames
+0x004ff84f do_shownames(EQPlayer *,char *)
+0x004ff9d9 do_shownpcnames(EQPlayer *,char *)
 0x004ffa57 /newui
-0x004ffb00 /viewport
+0x004ffb00 do_viewport(EQPlayer *,char *)
 0x004ffdf5 ReadViewportSettingFromINI
 0x004fff53 setLOD
 0x004fffcb /facepick
 0x004fffdd /dopropertinting
-0x00500106 /join
-0x00500186 /leave
+0x00500106 do_join(EQPlayer *,char *)
+0x00500186 do_leave(EQPlayer *,char *)
 0x005001cb /leaveall
-0x005001dc /list
-0x00500221 /announce
+0x005001dc do_list(EQPlayer *,char *)
+0x00500221 do_announce(EQPlayer *,char *)
 0x00500266 _SendToChannel
 0x005002e7 /1
 0x005002f5 /2
@@ -2478,7 +2524,7 @@
 0x00500349 /8
 0x00500357 /9
 0x00500365 /10
-0x00500373 /hitsmode
+0x00500373 do_hitsmode(EQPlayer *,char *)
 0x00500dba /clearhits
 0x00500dbf do_clearhits
 0x00500e56 HandleHitsMode
@@ -2552,7 +2598,7 @@
 0x005098d8 EQPlayer_SetAnimVariation
 0x00509951 EQPlayer_SetAfk
 0x0050996a EQPlayer_AllowedToAttack
-0x00509e09 EQPlayer_CanIHitTarget
+0x00509e09 EQPlayer_CanIHit(EQPlayer*,float)
 0x0050a039 EQPlayer_ModifyAttackSpeed
 0x0050a0f8 EQPlayer_DoAttack
 0x0050b0fe EQPlayer_HandleAmmo
@@ -2612,7 +2658,7 @@
 0x005209c7 EQPlayer_GenerateUniqueSpawnId
 0x00520a3f EQPlayer_UpdateEntitySpawnId
 0x00520a70 EQPlayer_EQPlayer_memset_EQP_IDArray
-0x00520a85 IsPlayerInvulnerable
+0x00520a85 EQPlayer_Levitating(void)
 0x00520aaf EQPMInfo_EQPMInfo
 0x00520efb EQPMInfo_~EQPMInfo
 0x00520f43 EQSoundEmitter_~EQSoundEmitter
@@ -2623,8 +2669,8 @@
 0x005214f2 EQSwitch_InitializeSwitchColors
 0x0052151d EQSwitch_FindAvailableSwitchID
 0x00521590 EQSwitch_ResetSwitchPosition
-0x005215cd ToggleDoorState
-0x0052160f DoorTable_CalculateDoorMovementParameters
+0x005215cd EQSwitch_RepopSwitch(void)
+0x0052160f EQSwitch_TopSpeed(float *)
 0x0052169e GetSwitchStateChangeTime
 0x005217ba EQSwitch_GetSwitchDamage
 0x00521815 EQSwitch_ChangeState
@@ -2731,7 +2777,7 @@
 0x0053020f CEverQuest_doUnInvite
 0x005302c1 CEverQuest_Invite
 0x005304e5 CEverQuest_doInvite
-0x0053069c CEverQuest_AcceptGroupInvite
+0x0053069c CEverQuest_Follow(void)
 0x00530829 CEverQuest_Disband
 0x00530a45 CEverQuest_GuildWar
 0x00530b05 CEverQuest_GuildPeace
@@ -2768,7 +2814,7 @@
 0x00537f34 CEverQuest_dsp_chat_input
 0x00537f6c CEverQuest_InterpretCmd2
 0x00537f99 print_chat_dsp_chat
-0x005380fd print_chat_dsp_chat_2
+0x005380fd CEverQuest_dsp_chat(char const*)
 0x00538110 DoPercentConvert
 0x00538428 CEverQuest_Emote
 0x005384f1 CEverQuest_send_broadcast
@@ -2795,7 +2841,7 @@
 0x0053c664 CEverQuest_DoLogin
 0x0053c7cd CEverQuest_SetupCharacterSelectCamera
 0x0053c821 CEverQuest_CreateIniFilenames
-0x0053cad1 CEverQuest_initializeNetworkGame
+0x0053cad1 CEverQuest_StartNetworkGame(HWND__ *,HINSTANCE__ *,char *)
 0x0053d026 CEverQuest_GetZoneInfoFromNetwork
 0x0053d2c4 CEverQuest_EnterZone
 0x0053d8de CEverQuest_Surname
@@ -2808,11 +2854,11 @@
 0x0053f337 CEverQuest_ProcessControls
 0x0054042d UI_ChatInputCheck
 0x005404d8 ToggleAutoAttack
-0x0054050c CEverquest_ExecuteCmd
+0x0054050c ExecuteCmd(int,int,int)
 0x0054390e CEverQuest_doInspect
 0x005439c2 CEverQuest_SendLightInfo
 0x00543a14 CEverQuest_SetTimedFog
-0x00543cb9 CEverQuest_ProcessGameLoop
+0x00543cb9 CEverQuest_ProcessGame(HWND__ *,HINSTANCE__ *)
 0x0054494f CEverQuest_DoLoadScreenProgressBar
 0x0054498e CEverQuest_DoLoadScreen
 0x00544a67 backupMilesSoundSystemFiles
@@ -2844,7 +2890,7 @@
 0x005471ae CEverQuest_WhatTimeIsIt
 0x00547286 CEverQuest_FreeSwitches
 0x005472a3 CEverQuest_LoadSwitchesNonAvatar
-0x005473c3 ProcessLimboBuffer_fn_main_loop
+0x005473c3 ProcessLimboBuffer(void)
 0x00547749 CEverQuest_IssuePetCommand
 0x00547808 CEverQuest_LootCorpse
 0x00547966 ProcessChat
@@ -3032,7 +3078,7 @@
 0x00550bde SpellManager_SpellManager
 0x00550d79 SpellManager_~SpellManager
 0x00550dc5 StringTable_load_operator_delete
-0x00550dcf parseStringTableEntry
+0x00550dcf StringItem_load(__sFILE *,int)
 0x00550e4e StringTable_StringTable
 0x00550e69 StringTable_~StringTable
 0x00550ea6 StringTable_StringTable
@@ -3258,12 +3304,12 @@
 0x00558f2c LoadEQMainDLL
 0x00558fb7 initializeEverQuestGraphics
 0x0055904f UnloadEQMainDLL
-0x00559075 LoadConfigurationData
+0x00559075 UpdateKeyTables(void)
 0x00559113 PreInitEverQuest
 0x00559bf4 GetCpuTicks2
 0x00559c27 init_advapi32_dll
 0x00559c87 init_eqw.dll_eqgfx_dx8.dll_eqgame.dll
-0x00559c98 WinMain_EQMainWindowProcedure
+0x00559c98 WinMain
 0x00559f7a ExecuteEverQuest
 0x0055a3d6 ProcessName
 0x0055a4f4 EverQuest_wndproc
@@ -3289,14 +3335,14 @@
 0x0055ba20 rdp_resor
 0x0055bb30 rdp_unlock
 0x0055bb90 process_network_message
-0x0055be40 process_network_packet
+0x0055be40 rdp_handle_data_recv(rdp_t *,char *,int,sockaddr *)
 0x0055c600 process_udp_packet
 0x0055ca10 cleanup_network_connection
 0x0055cb80 process_network_connections
 0x0055d480 initialize_network_connection_state
-0x0055d560 initialize_network_connection
+0x0055d560 rdp_create
 0x0055da50 rdp_destroy
-0x0055db20 formatAddressToString
+0x0055db20 format_sockaddr
 0x0055dbd0 createNetworkConnection
 0x0055dd50 rdp_connect
 0x0055de70 close_connection_and_cleanup
@@ -3310,8 +3356,8 @@
 0x0055e160 initializeNetworkConnectionResources
 0x0055e180 NetworkConnection_CleanupNetworkConnectionResources
 0x0055e1a0 NetworkConnection_getConnectionStatus
-0x0055e330 NetworkConnection_ValidateNetworkPacket
-0x0055e5d0 NetworkConnection_process_network_packet_data
+0x0055e330 connection_parse_and_validate_arrival(connection_t *,ushort *,ushort,_rdp_header_t *)
+0x0055e5d0 connection_record_arrival(connection_t *,_rdp_header_t *,uint *)
 0x0055e7e0 NetworkConnection_pprocess_network_packet_stats
 0x0055ea50 NetworkConnection_process_connection_state
 0x0055eac0 connection_close
@@ -3326,8 +3372,8 @@
 0x0055efc0 resetNetworkConnectionState
 0x0055f020 NetworkConnection_FreeBuffers
 0x0055f0e0 NetworkConnection_phandle_packet_acknowledgment
-0x0055f280 NetworkConnection_ValidatePacketAcknowledgementData
-0x0055f5c0 NetworkConnection_process_acks_and_resends
+0x0055f280 tx_validate_ack_arrival(connection_t *,_rdp_header_t *,uint *)
+0x0055f5c0 tx_record_ack_arrival(connection_t *,_rdp_header_t *)
 0x0055f8f0 tx_enqueue_outgoing
 0x0055fb50 NetworkConnection_send_disconnect_message
 0x0055fc20 NetworkConnection_SendConnectionAcknowledgement
@@ -3392,10 +3438,10 @@
 0x005622d0 NetworkConnection_update_connection_last_activity_time
 0x005622e0 NetworkConnection_process_packet_sequence
 0x005624b0 NetworkConnection_ValidatePacketSequenceNumber
-0x00562580 NetworkConnection_ValidateMessageId
-0x00562680 NetworkConnection_ValidatePacketFragment
-0x00562800 NetworkConnection_ValidateStreamId
-0x00562880 NetworkConnection_process_sequence_number
+0x00562580 rx_validate_msgid_arrival(connection_t *,_rdp_header_t *)
+0x00562680 rx_validate_fragment_arrival(connection_t *,_rdp_header_t *)
+0x00562800 rx_validate_stream_arrival(connection_t *,_rdp_header_t *)
+0x00562880 rx_record_msgid_arrival(connection_t *,ushort)
 0x005629b0 NetworkConnection_pPrepareAcknowledgementHeader
 0x00562ac0 add_message_to_sorted_queue
 0x00562af0 dequeue_message_by_sequence
@@ -3405,7 +3451,7 @@
 0x00562c60 markMessageForPendingProcessing
 0x00562c90 calculate_crc32_checksum
 0x00562dd0 encryptBlock
-0x00562f40 encryptPacketData
+0x00562f40 rdp_encode(void *,int)
 0x00562f90 decryptPacketData
 0x00562fe0 time_get_ms_GetTime
 0x00562ff0 sleep_milliseconds
@@ -3427,7 +3473,7 @@
 0x00563b90 createThreadWithPriority
 0x00563be0 initializeCriticalSectionAndBuffer
 0x00563c50 get_next_connection_timeout
-0x00563cc0 getWinsockErrorString
+0x00563cc0 net_strerror
 0x00564030 set_socket_non_blocking
 0x00564060 SendPacketWithCRC
 0x00564180 uevent_create
@@ -3472,7 +3518,7 @@
 0x00565750 releaseResource
 0x00565790 decrementReferenceCount
 0x005657b0 PackFileSystem_GetPackFileSize
-0x005657c0 PackFileSystem_ReadPackFileData
+0x005657c0 PackFile_read(void *,int)
 0x005658f0 CreatePackFileSystem
 0x00565e30 FlagContainer_initializeFlagContainer
 0x00565f00 HashMap_initializeHashMap
@@ -3522,7 +3568,7 @@
 0x00568640 calculateCRC32
 0x00568680 resetInflateState
 0x00568700 allocateInflateState
-0x005687a0 processInflateBlocks
+0x005687a0 inflate_blocks(inflate_blocks_state *,z_stream_s *,int)
 0x005694b0 freeInflateState
 0x005694f0 updateAdler32Checksum
 0x00569620 allocateMemory
@@ -3534,9 +3580,9 @@
 0x0056a2b0 createInflateHuffmanTable
 0x0056a2f0 processInflateHuffmanCodes
 0x0056aa90 freeInflateHuffmanTable
-0x0056aab0 buildHuffmanTree
+0x0056aab0 inflate_trees_bits(uint *,uint *,inflate_huft_s **,z_stream_s *)
 0x0056ab60 buildHuffmanTree
-0x0056b030 buildHuffmanTrees
+0x0056b030 inflate_trees_dynamic(uint,uint,uint *,uint *,uint *,inflate_huft_s **,inflate_huft_s **,z_stream_s *)
 0x0056b1c0 initializeFixedHuffmanTables
 0x0056b1f0 copyInflateOutputToStream
 0x0056b330 StreamContext_resetStreamContextBuffers
@@ -3582,6 +3628,7 @@
 0x0056cfea DirectInput8Create
 0x0056e070 CXStr_initializeStringResources
 0x0056e090 SendCommandA0
+0x0056e0b0 CXWnd_Deactivate(void)
 0x0056e0c0 CSidlScreenWnd_Destructor
 0x0056e0e0 CSidlScreenWnd_Initialize
 0x0056e1e0 CSidlScreenWnd_CSidlScreenWnd1
@@ -3633,12 +3680,15 @@
 0x00571300 CXWnd_IsType
 0x00571360 CXWnd_HitTestUIElement
 0x005714b0 CXWnd_GetInnerRect
+0x00571540 CXWnd_GetHitTestRect(int)
 0x005720fc CXWnd_GetClippedScreenRect
 0x00572290 CXWnd_SetFocus
 0x005722c0 CXWnd_ClrFocus
 0x005722f0 CXWnd_HasFocus
 0x00572310 CXWnd_Show
+0x00572390 CXWnd_GetClientRect(void)
 0x005723b0 CXWnd_DrawNC
+0x00572660 CXWnd_DrawCursor(CXPoint,CXRect,bool &)
 0x005726b0 CXWnd_DrawMinimizeButton
 0x005727b0 CXWnd_DrawTitleBar
 0x005728b0 CXWnd_DrawCloseButton
@@ -3650,6 +3700,7 @@
 0x00573560 CXWnd_Move
 0x00573600 CXWnd_MoveAndInvalidate
 0x00573710 CXWnd_CopyRect_or_CopyRect_noclass
+0x00573730 CXWnd_GetMinimizedRect(void)
 0x00573780 CXWnd_ProcessTransition
 0x00573a80 CXWnd_BringToTop
 0x00573aa0 CXWnd_ShowAndCenterWindow
@@ -3668,7 +3719,7 @@
 0x00574330 CXWnd_DrawChildren
 0x00574370 noop_return_with_stack_cleanup
 0x00574380 CXWnd_DrawColoredRect
-0x00574420 CXWnd_DrawClientBackground
+0x00574420 CXWnd_DrawBackground(void)
 0x005744d0 adjustScrollPosition
 0x005745c0 adjustScrollPosition
 0x005746b0 setCurrentPositionWithinLimit
@@ -3676,7 +3727,11 @@
 0x00574750 CXWnd_GetTooltipRect
 0x005747b0 CXWnd_HandleTooltipDisplay
 0x00574800 CXWnd_DrawTooltipAtPoint
-0x00574a40 CXWnd_7
+0x005749a0 CXWnd_OnDragDrop(SDragDropInfo *)
+0x005749d0 CXWnd_QueryDropOK(SDragDropInfo *)
+0x005749f0 CXWnd_OnClickStick(CClickStickInfo *,uint,bool)
+0x00574a20 CXWnd_QueryClickStickDropOK(CClickStickInfo *)
+0x00574a40 CXWnd_Bottom(void)
 0x00574a80 CXWnd_Center
 0x00574b50 CXWnd_Left
 0x00574bf0 CXWnd_SetLookLikeParent
@@ -3684,9 +3739,10 @@
 0x00574d30 CXWnd_GetScreenClipRect
 0x00574e40 CXWnd_IsActive
 0x00574e50 CXWnd_IsDescendantOf
+0x00574e80 CXWnd_TranslateKeyboardMsg(uint,uint,bool,bool &)
 0x00574ea0 CXWnd_HandleKeyboardMsg
 0x00574ec0 Widget_handleKeyEvent
-0x00574f60 CXWnd_UpdateWindowPositionAndStyle
+0x00574f60 CXWnd_SetAttributesFromSidl(CParamScreenPiece *)
 0x00575020 CXWnd_GetBorderFrame
 0x00575040 CXWnd_GetTitleBarPointer
 0x00575060 isSpecialEntityActive
@@ -3695,8 +3751,18 @@
 0x005750c0 CXWnd_GetRelativeRect
 0x005751c0 CXWnd_GetScreenRect
 0x005752a0 CXWnd_Resize
+0x005752f0 CXWnd_HandleLButtonDown(CXPoint,uint)
+0x00575320 CXWnd_HandleLButtonUp(CXPoint,uint)
+0x00575350 CXWnd_HandleLButtonHeld(CXPoint,uint)
+0x00575380 CXWnd_HandleLButtonUpAfterHeld(CXPoint,uint)
 0x005753b0 CXWnd_HandleRightButtonDownDelegate
+0x005753e0 CXWnd_HandleRButtonUp(CXPoint,uint)
+0x00575410 CXWnd_HandleRButtonHeld(CXPoint,uint)
+0x00575440 CXWnd_HandleRButtonUpAfterHeld(CXPoint,uint)
 0x00575470 CSidlScreenWnd_ForwardWndNotificationToParent
+0x005754a0 CXWnd_HandleWheelButtonDown(CXPoint,uint)
+0x005754d0 CXWnd_HandleWheelButtonUp(CXPoint,uint)
+0x00575500 CXWnd_HandleMouseMove(CXPoint,uint)
 0x00575530 CXWnd_GetChildItem
 0x00575690 CXWnd_SetZLayer
 0x005756b0 CXWnd_SetFirstChildPointer
@@ -3733,7 +3799,7 @@
 0x00576a70 CXStr_operator==
 0x00576cc0 CXStr_compareStrings
 0x00576e70 compareStrings
-0x005770b0 CXStr_reserveStringCapacity
+0x005770b0 CXStr_BlankPreAllocate(int)
 0x005770d0 CXStr_operator+=
 0x00577310 CXStr_operator_plus_equal_char_const_or_Append
 0x00577430 CXStr_operator+=
@@ -3745,7 +3811,7 @@
 0x00577ba0 CXStr_Substring
 0x00577c70 CXStr_TrimTrailingCharacters
 0x00577d00 CXStr_TrimLeadingCharacters
-0x00577d90 CXStr_removeCharacterFromString
+0x00577d90 CXStr_StripAll(char)
 0x00577e20 CXStr_TrimWhitespace
 0x00577e40 CXStr_GetStringEncodingType
 0x00577e50 CXStr_Assure
@@ -3822,14 +3888,23 @@
 0x0057bb40 CListWnd_GetItemRect
 0x0057bd00 CListWnd_GetItemAtPoint
 0x0057bd70 CListWnd_GetItemAtPoint
+0x0057be40 CListWnd_OnHeaderClick(CXPoint)
+0x0057bef0 CListWnd_HandleMouseMove(CXPoint,uint)
 0x0057bff0 CListWnd_HandleListItemClick
+0x0057c440 CListWnd_HandleLButtonUp(CXPoint,uint)
 0x0057c530 CListWnd_CloseAndUpdateEditWindow
+0x0057c650 CListWnd_HandleRButtonDown(CXPoint,uint)
+0x0057c780 CListWnd_OnVScroll(EScrollCode,int)
 0x0057c7b0 CListWnd_SetColors
 0x0057c7d0 CListWnd_GetSeparatorRect
+0x0057c8a0 CListWnd_OnMove(CXRect)
+0x0057c9d0 CListWnd_OnResize(int,int)
 0x0057cb00 CListWnd_Sort
 0x0057ce90 CXStr_FreeStringResources
 0x0057cf00 CListWnd_GetHeaderRect
 0x0057cf50 CListWnd_DrawListWindowBackground
+0x0057d070 CListWnd_GetCursorToDisplay(void)
+0x0057d0d0 CListWnd_SetVScrollPos(int)
 0x0057d0f0 ClistWnd_ResizeItemArray
 0x0057d260 ArrayClass<SListWndLine>_AssureExact
 0x0057d430 CListWnd_clearListArray
@@ -3916,14 +3991,14 @@
 0x00581440 CXStr_initializeEmptyString
 0x005814e0 CXStr_incrementReferenceCount
 0x00581520 CStmlWnd_MakeWndNotificationTag
-0x00581650 CStmlWnd_ParseColorValue
+0x00581650 CStmlWnd_ParseTagColor(CXStr,ulong *)
 0x005819e0 CStmlWnd_FindFontByNameAndSetResult
 0x00581a70 CStmlWnd_ParseAlignmentValue
 0x00581b20 CStmlWnd_InitializeHtmlEntityMappings
 0x00581d40 CStmlWnd_CreateHtmlEntityMapping
 0x00581db0 SendCommandC0
 0x00581de0 CStmlWnd_ParseHtmlEntity
-0x00581ea0 CStmlWnd_ParseTargetAttribute
+0x00581ea0 CStmlWnd_ParseLinkTarget(CXStr,ESTMLTargetValue *)
 0x00581f30 skipWhitespaceAndGetNextChar
 0x00581fd0 skipWhitespace
 0x00582090 CStmlWnd_ParseTagContent
@@ -3941,10 +4016,10 @@
 0x005841e0 StmlElement_destroyStmlElementString
 0x00584200 CStmlWnd_destroyStyledTextElement
 0x00584220 CStmlWnd_ParseHtmlTitle
-0x00584540 CStmlWnd_ParseHtmlTable
+0x00584540 CStmlWnd_ParseSTMLTable(CXStr,int *,CXStr,SParseVariables *)
 0x00585b20 CStmlWnd_ClearStmlResources
 0x00585c30 StmlElement_cleanupStmlElement
-0x00585cf0 CStmlWnd_ParseHtmlTableAttributes
+0x00585cf0 CStmlWnd_ParseSTMLTableAttributes(CXStr,STable *)
 0x00586090 CStmlWnd_ExtractTextFromStyledElements
 0x005862d0 CStmlWnd_DrawInRect
 0x005869b0 CStmlWnd_CompleteParse
@@ -3955,8 +4030,13 @@
 0x00586c00 CStmlWnd_CompleteParse
 0x00586d70 CStmlWnd_StripFirstSTMLLines
 0x00587090 CStmlWnd_AppendSTML
+0x005873c0 CEditBaseWnd_OnMove(CXRect)
+0x00587470 CEditBaseWnd_OnVScroll(EScrollCode,int)
+0x00587490 CEditBaseWnd_OnHScroll(EScrollCode,int)
 0x00587540 CStmlWnd_HandleMouseClickOnText
+0x005879d0 FUN_005879d0 (vtable slot, unverified: CEditBaseWnd::HandleLButtonUp(CXPoint,uint))
 0x00587a80 CStmlWnd_HandleMouseClickInStyledText
+0x00587f20 FUN_00587f20 (vtable slot, unverified: CEditBaseWnd::HandleMouseMove(CXPoint,uint))
 0x00587f90 CStmlWnd_HandleTextElementClick
 0x00588390 CStmlWnd_ProcessSelectedItem
 0x00588410 CStmlWnd_HandleStmlAction
@@ -3975,6 +4055,7 @@
 0x00589010 CStmlWnd_SetSTMLTextWithoutHistory
 0x00589080 CStmlWnd_NavigateBackInBrowserHistory
 0x00589100 CStmlWnd_CanNavigateBackInHistory
+0x00589110 CEditBaseWnd_OnResize(int,int)
 0x00589130 CStmlWnd_parseStmlCommand
 0x00589360 CXStr_getStringLength
 0x00589370 freeLinkedList
@@ -4053,9 +4134,9 @@
 0x0058e360 initializeXmlSchemaArrays
 0x0058e3d0 clearXmlSchemaArrays
 0x0058e4b0 releaseResourceIfActive
-0x0058e4c0 mergeXmlSchemas
+0x0058e4c0 CXMLSOMDocumentBase_XMLMerge(CXMLSOMDocumentBase&)
 0x0058e760 getNodeFromContext
-0x0058e770 printStringAndFreeResources
+0x0058e770 CXMLSOMDocumentBase_SetErrorMsgAtLine(CXStr,int,CXStr)
 0x0058e810 XMLDocument_logXmlParsingError
 0x0058e8d0 XMLDocument_parseXmlEnumerationType
 0x0058edc0 XMLDocument_parseXmlComplexType
@@ -4134,6 +4215,9 @@
 0x00593b20 CTabWnd_InsertPage
 0x00593c90 CTabWnd_UpdateTabPages
 0x00593d60 CTabWnd_Draw
+0x00593dc0 CTabWnd_HandleLButtonDown(CXPoint,uint)
+0x00593e00 CTabWnd_OnResize(int,int)
+0x00593e10 CTabWnd_OnShow(void)
 0x00593e20 CTabWnd_UpdatePage
 0x00593e90 CButtonWnd_IsValidTabIndex
 0x00593ec0 CTabWnd_GetPageAtIndex
@@ -4143,14 +4227,24 @@
 0x00594410 CTabWnd_DrawCurrentPage
 0x005948c0 CXStr_initializeEmptyString
 0x005948e0 SendCommandF0
+0x00594900 FUN_00594900 (vtable slot, unverified: CButtonWnd::SetRadioGroup(CRadioGroup *))
 0x00594910 CXStrWnd_Destructor
-0x00594930 InitializeCustomWindow
+0x00594930 CButtonWnd_CButtonWnd(CXWnd *,uint,CXRect,CXPoint,CXSize,CTextureAnimation *,CTextureAnimation *,CTextureAnimation *,CTextureAnimation *,CTextureAnimation *,CTextureAnimation *,CTextureAnimation *,CTextureAnimation *,CTextureAnimation *,CTextureAnimation *)
 0x00594a90 CXStrWnd_Destructor
 0x00594b00 RenderEntityNameplate
 0x00595130 getEntityFlag
 0x00595140 ProcessWindowFrame
+0x00595170 FUN_00595170 (vtable slot, unverified: CButtonWnd::HandleMouseMove(CXPoint,uint))
+0x005951e0 CButtonWnd_HandleLButtonUp(CXPoint,uint)
+0x00595330 CButtonWnd_HandleLButtonDown(CXPoint,uint)
 0x005953e0 HandleMouseClick
+0x00595450 CButtonWnd_HandleLButtonUpAfterHeld(CXPoint,uint)
+0x00595500 CButtonWnd_HandleRButtonDown(CXPoint,uint)
+0x005955c0 CButtonWnd_HandleRButtonUp(CXPoint,uint)
+0x00595670 CButtonWnd_HandleRButtonHeld(CXPoint,uint)
+0x005956e0 CButtonWnd_HandleRButtonUpAfterHeld(CXPoint,uint)
 0x00595790 CButtonWnd_SetCheck
+0x005957b0 CButtonWnd_SetAttributesFromSidl(CParamScreenPiece *)
 0x005958e0 CXStr_initializeEmptyString
 0x00595900 SendCommand\X10
 0x00595920 CTextureAnimation_CTextureAnimation
@@ -4321,7 +4415,7 @@
 0x0059e990 CXWndManager_IsWindowInteractable
 0x0059e9e0 CXWndManager_HandleMouseMove
 0x0059f1c0 CXWndManager_HandleWheelMove
-0x0059f270 CXWndManager_HandleLeftMouseDown
+0x0059f270 CXWndManager_HandleLButtonDown(CXPoint)
 0x0059fb10 CXWndManager_IsWindowPieceDown
 0x0059fc50 CXWndManager_HideWindow
 0x0059fce0 CXWndManager_MinimizeWindow
@@ -4354,9 +4448,9 @@
 0x005a10f0 CXWndManager_GetGlobalFadeDuration
 0x005a1110 CXWndManager_SetGlobalFadeDelay
 0x005a11b0 CXWndManager_GetGlobalFadeDelay
-0x005a11d0 CXWndManager_SetGlobalAlphaForAllWindows
+0x005a11d0 CXWndManager_SetGlobalAlpha(uchar)
 0x005a1270 CXWndManager_GetGlobalAlpha
-0x005a1290 CXWndManager_SetGlobalFadeAlpha
+0x005a1290 CXWndManager_SetGlobalFadeToAlpha(uchar)
 0x005a1370 CXWndManager_GetGlobalFadeToAlpha
 0x005a1390 CXWndManager_IsAllValid
 0x005a13e0 CXStr_initializeStringReources
@@ -4375,8 +4469,13 @@
 0x005a18e0 CComboWnd_DeleteAll
 0x005a1910 CComboWnd_GetButtonRect
 0x005a1970 CComboWnd_GetTextRect
-0x005a1a10 CComboWnd_HandleComboWindowClick
+0x005a19e0 CComboWnd_GetMinSize(void)
+0x005a1a10 CComboWnd_HandleLButtonDown(CXPoint,uint)
 0x005a1ad0 CComboWnd_Draw
+0x005a1cb0 CComboWnd_WndNotification(CXWnd *,uint,void *)
+0x005a1d20 CComboWnd_OnMove(CXRect)
+0x005a1d60 CComboWnd_OnResize(int,int)
+0x005a1da0 CComboWnd_SetDrawTemplate(CXWndDrawTemplate *)
 0x005a1dc0 CXWnd_checkHitTestWithBounds
 0x005a1e40 CXStr_initializeEmptyString
 0x005a1e60 SendCommandp
@@ -4384,6 +4483,8 @@
 0x005a1ea0 SendCommandB0
 0x005a1ed0 CEditWnd_CEditWnd
 0x005a21c0 CEditWnd_~CEditWnd
+0x005a21e0 CEditWnd_OnMove(CXRect)
+0x005a21f0 CEditWnd_ResetWnd(void)
 0x005a2200 CEditWnd_~CEditWnd
 0x005a2220 CEditWnd_~CEditWnd
 0x005a22e0 CEditWnd_GetLineIndexFromPosition
@@ -4394,10 +4495,15 @@
 0x005a2920 CEditWnd_AddItemTag
 0x005a2a00 CEditWnd_ProcessEditWindowTags
 0x005a2c00 CEditWnd_RenderEditWindowText
+0x005a2f30 CEditWnd_Draw(void)
 0x005a3010 CEditWnd_HandleKeyboardMsg
 0x005a3660 CEditWnd_HandleLButtonDown
+0x005a3770 CEditWnd_HandleMouseMove(CXPoint,uint)
+0x005a3830 CEditWnd_OnSetFocus(CXWnd *)
+0x005a3860 CEditWnd_OnKillFocus(CXWnd *)
 0x005a3890 CEditWnd_GetMaskedText
 0x005a3a00 CEditWnd_GetCaretPt
+0x005a3c90 FUN_005a3c90 (vtable slot, unverified: CEditWnd::GetCaretPt(void))
 0x005a3cc0 CEditWnd_GetCaretPosition
 0x005a3ce0 CEditWnd_GetCaretPosition
 0x005a3d00 CEditWnd_SetText
@@ -4409,7 +4515,7 @@
 0x005a4300 CEditWnd_CalculateTextOffset
 0x005a44a0 CEditWnd_EnsureCaretVisible
 0x005a4560 CEditWnd_SetEditable
-0x005a4590 CEditWnd_GetEscapedText
+0x005a4590 CEditWnd_GetSTMLSafeText(void)
 0x005a4780 CEditWnd_ConvertIndexPrintableToTagged
 0x005a47d0 CEditWnd_ConvertTaggedToPrintableIndex
 0x005a4820 CXStr_initializeEmptyString
@@ -4461,10 +4567,19 @@
 0x005a6020 CGaugeWnd_setGaugeState
 0x005a6050 DrawButtonTextures
 0x005a6390 CXWnd_ProcessFrameAnimation
+0x005a63f0 CSpellGemWnd_SetAttributesFromSidl(CParamScreenPiece *)
+0x005a6480 CSpellGemWnd_HandleLButtonUp(CXPoint,uint)
+0x005a6530 CSpellGemWnd_HandleLButtonDown(CXPoint,uint)
+0x005a65e0 CSpellGemWnd_HandleLButtonHeld(CXPoint,uint)
+0x005a6660 CSpellGemWnd_HandleLButtonUpAfterHeld(CXPoint,uint)
+0x005a6700 CSpellGemWnd_HandleRButtonDown(CXPoint,uint)
+0x005a6850 CSpellGemWnd_HandleRButtonHeld(CXPoint,uint)
+0x005a68c0 CSpellGemWnd_HandleRButtonUpAfterHeld(CXPoint,uint)
 0x005a6960 setFlag
 0x005a6990 CXStr_initializeStringResources
 0x005a69b0 SendCommandC0
 0x005a69d0 CSliderWnd_CSliderWnd
+0x005a6bc0 CEditBaseWnd_HandleLButtonUpAfterHeld(CXPoint,uint)
 0x005a6be0 CSliderWnd_~CSliderWnd
 0x005a6c00 CSliderWnd_~CSliderWnd
 0x005a6c70 CSliderWnd_SetValue
@@ -4482,6 +4597,9 @@
 0x005a7050 CSliderWnd_DrawSliderTexture
 0x005a70d0 CSliderWnd_DrawSliderThumb
 0x005a7150 CSliderWnd_DrawSliderBackground
+0x005a7210 CXWnd_RequestDockInfo(EDockAction,CXWnd*,CXRect *)
+0x005a7310 FUN_005a7310 (vtable slot, unverified: CEditBaseWnd::HandleLButtonUp(CXPoint,uint))
+0x005a7380 FUN_005a7380 (vtable slot, unverified: CEditBaseWnd::HandleMouseMove(CXPoint,uint))
 0x005a7400 return_false_or_zero
 0x005a7420 CXStr_initializeStringResources
 0x005a7440 SendCommandP
@@ -4494,9 +4612,17 @@
 0x005a75e0 CInventoryWnd_InitializeInventorySlotWindow
 0x005a7700 CInvSlotWnd_~CInvSlotWnd
 0x005a7780 CInvSlotWnd_SetInvSlot
+0x005a7790 CInvSlotWnd_Draw(void)
+0x005a7aa0 CInvSlotWnd_WndNotification(CXWnd *,uint,void *)
+0x005a7ad0 CInvSlotWnd_SetAttributesFromSidl(CParamScreenPiece *)
 0x005a7b10 CInvSlotWnd_HandleLButtonUp
 0x005a7bc0 CXWnd_HandleMouseClick
 0x005a7c80 CInvSlotWnd_HandleLButtonHeld
+0x005a7d10 CInvSlotWnd_HandleLButtonUpAfterHeld(CXPoint,uint)
+0x005a7dc0 CInvSlotWnd_HandleRButtonDown(CXPoint,uint)
+0x005a7e80 CInvSlotWnd_HandleRButtonUp(CXPoint,uint)
+0x005a7f30 CInvSlotWnd_HandleRButtonHeld(CXPoint,uint)
+0x005a7fc0 CInvSlotWnd_HandleRButtonUpAfterHeld(CXPoint,uint)
 0x005a8080 CXStr_initializeStringResources
 0x005a80a0 SendCommandB0
 0x005a80c0 CLabel_Clabel
@@ -4592,7 +4718,7 @@
 0x005abac0 processSTMLPageReference
 0x005abbf0 loadFileIntoMemory
 0x005abd00 XMLParser_parseXmlEntityReference
-0x005abe50 parseXmlToken
+0x005abe50 CParseTokXML_NextToken(void)
 0x005ac450 CParseTokensXML_SetError
 0x005ac550 OSAtomicAdd32?
 0x005ac590 CParseTokenXML_expectXmlToken
@@ -4602,7 +4728,7 @@
 0x005ac860 CParseTokenXML_parseXmlStartTag
 0x005aca40 CParseTokenXML_validateXmlEndTag
 0x005acb30 CParseTokenXML_parseXmlNodeList
-0x005acd40 XMLParser_parseXmlElement
+0x005acd40 CXMLSOMParser_ParseNode(void)
 0x005acec0 parseXmlDocument
 0x005ad3c0 loadFileIntoBuffer
 0x005ad570 closeFileAndFreeBuffer
@@ -4617,10 +4743,10 @@
 0x005adcf0 calculateStringHash
 0x005add60 HashTable_FindItemByKeyInHashTable
 0x005adde0 HashTable_addHashTableEntry
-0x005adec0 clearHashTableResources
+0x005adec0 CHashCXStrInt32_Reset(void)
 0x005adf60 clearArrayContainer
 0x005adfd0 HashTable_resizeHashTableBuckets
-0x005ae160 CParamGauge_CParamGauge
+0x005ae160 XMLParamAlloc(int,CParam const*)
 0x005afce0 UIElement_copyUIElementProperties
 0x005afd30 GaugeProperties_copyGaugeProperties
 0x005afda0 SpellGemProperties_copySpellGemProperties
@@ -4669,19 +4795,19 @@
 0x005b3350 calculateTotalSerializedSize
 0x005b3420 ItemContainer_deserializeItemContainer
 0x005b3530 serializeObjectWithNameAndString
-0x005b3640 TextureElement_processTextureXmlData
+0x005b3640 CParamFrame_ReadFromXMLSOM(CXMLSOMDocument &)
 0x005b3d10 UITextureElement_UITextureElement
 0x005b42c0 initialize2DAnimationElement
 0x005b4390 ItemContainer_calculateTotalObjectSize
 0x005b43f0 ItemContainer_loadItemContainerProperties
 0x005b44e0 ItemContainer_serializeItemContainer
-0x005b45b0 UILayout_processUILayoutFromXML
+0x005b45b0 CParamUi2DAnimation_ReadFromXMLSOM(CXMLSOMDocument &)
 0x005b4940 UICollectionGrid_UICollectionGrid
 0x005b4c10 ButtonDrawTemplate_ButtonDrawTemplate
 0x005b4c90 getObjectSizeWithProperties
 0x005b4ca0 loadObjectProperties
 0x005b4d50 serializeObjectProperties
-0x005b4e00 processUIAnimationStatesFromXML
+0x005b4e00 CParamButtonDrawTemplate_ReadFromXMLSOM(CXMLSOMDocument &)
 0x005b5080 UIComponent_initUIAnimationStates
 0x005b5300 CreateUIElementByType_CreateUIElementByType
 0x005b5370 CreateUIElementByType_~CreateUIElementByType
@@ -4705,13 +4831,13 @@
 0x005b5d80 ObjectData_serializeObjectData
 0x005b5e90 UIElement_processUIAnimationXmlProperties
 0x005b6230 UIComponent_initUIAnimationProperties
-0x005b65d0 initScrollbarDrawTemplate
+0x005b65d0 CParamScrollbarDrawTemplate_CParamScrollbarDrawTemplate(void)
 0x005b66c0 calculateTotalObjectSize
-0x005b67e0 Scrollbarelement_processScrollbarXmlElements
+0x005b67e0 CParamScrollbarDrawTemplate_ReadFromXMLSOM(CXMLSOMDocument &)
 0x005b6c50 Scrollbar_Scrollbar
 0x005b6fa0 createUIElementByType
 0x005b70c0 calculateComponentsSum
-0x005b7280 WindowClass_initializeWindowComponents
+0x005b7280 CParamWindowDrawTemplate_ReadFromXMLSOM(CXMLSOMDocument &)
 0x005b7a40 initializeWindowComponents
 0x005b7fd0 initializeSliderDrawTemplate
 0x005b8080 calculateTotalObjectSize
@@ -4729,18 +4855,18 @@
 0x005b98d0 calculateTotalObjectSize
 0x005b98e0 ObjectProperties_loadObjectPropertyWithFlag
 0x005b9930 SerializeObjectData
-0x005b9970 FrameObject_processFrameAutoDrawProperty
+0x005b9970 CParamStaticScreenPiece_ReadFromXMLSOM(CXMLSOMDocument &)
 0x005b99b0 UIElement_initializeUIElementWithAutoDraw
-0x005b99f0 initializeStaticAnimationElement
+0x005b99f0 CParamStaticAnimation_CParamStaticAnimation(void)
 0x005b9a50 calculateTotalObjectSizeWithHeader
-0x005b9a90 FrameObject_processFrameAnimationProperty
+0x005b9a90 CParamStaticAnimation_ReadFromXMLSOM(CXMLSOMDocument &)
 0x005b9b10 UI2DAnimation_UI2DAnimation
 0x005b9b90 StaticTextElement_StaticTextElement
 0x005b9c00 StaticTextElement_~StaticTextElement
 0x005b9c20 StaticTextElement_~StaticTextElement
 0x005b9d80 calculateTotalObjectSizeWithFlags
 0x005b9d90 loadObjectPropertiesWithFlags
-0x005b9e10 ObjectData_serializeObjectWithFlags
+0x005b9e10 CParamStaticText_ReadFromXMLSOM(CXMLSOMDocument &)
 0x005b9f70 StaticFrame_StaticFrame
 0x005b9fd0 StaticFrame_~StaticFrame
 0x005b9ff0 StaticFrame_~StaticFrame
@@ -4750,7 +4876,7 @@
 0x005ba350 StaticHeaderElement_~StaticHeaderElement
 0x005ba370 StaticHeaderElement_~StaticHeaderElement
 0x005ba530 calculateTotalSize
-0x005ba610 FrameObject_processFrameTemplate
+0x005ba610 CParamStaticHeader_ReadFromXMLSOM(CXMLSOMDocument &)
 0x005ba8a0 FrameTemplate_FrameTemplate
 0x005bab20 initializeControlUIElement
 0x005baba0 calculateObjectDataSize
@@ -4762,14 +4888,14 @@
 0x005bafe0 GameObject_calculateGameObjectSize
 0x005bb010 GameObject_loadObjectProperties
 0x005bb080 serializeObjectWithNameAndData
-0x005bb0f0 processColumnHeaderXml
+0x005bb0f0 CParamListboxColumn_ReadFromXMLSOM(CXMLSOMDocument &)
 0x005bb1e0 TableColumn_TableColumn
-0x005bb320 ListboxControl_ListBoxControl
+0x005bb320 CParamListbox_CParamListbox(void)
 0x005bb420 ListboxControl_~ListBoxControl
 0x005bb440 ListboxControl_~ListBoxControl
 0x005bb610 calculateTotalObjectSize
 0x005bb730 serializeObjectWithChildren
-0x005bb7c0 ListBox_processListBoxStyles
+0x005bb7c0 CParamListbox_ReadFromXMLSOM(CXMLSOMDocument &)
 0x005bbae0 UIElementWithStyles_UIElementWithStyles
 0x005bbd50 ButtonControl_ButtonControl
 0x005bbe50 calculateTotalDataSize
@@ -4795,12 +4921,12 @@
 0x005be2f0 calculateTotalObjectSize
 0x005be300 LoadExtendedObjectProperties
 0x005be370 ObjectData_SerializeObjectExtendedData
-0x005be3e0 UIItem_ProcessUIItemStyles
+0x005be3e0 CParamInvSlot_ReadFromXMLSOM(CXMLSOMDocument &)
 0x005be4c0 UIElement_initializeUIAnimation
 0x005be5a0 EditboxControl_EditboxControl
 0x005be600 EditboxControl_~EditboxControl
 0x005be620 EditboxControl_~EditboxControl
-0x005be780 getObjectDataSizeWithPadding
+0x005be780 CParamEditbox_ReadFromXMLSOM(CXMLSOMDocument &)
 0x005be8a0 SliderControl_SliderControl
 0x005be900 SliderControl_~SliderControl
 0x005be920 SliderControl_~SliderControl
@@ -4812,7 +4938,7 @@
 0x005bec80 LabelControl_~LabelControl
 0x005bede0 calculateTotalObjectSize
 0x005bedf0 LoadObjectProperties
-0x005bee80 GameObject_serializeGameObject
+0x005bee80 CParamLabel_ReadFromXMLSOM(CXMLSOMDocument &)
 0x005bf030 STMLboxControl_STMLboxControl
 0x005bf090 STMLboxControl_~STMLboxControl
 0x005bf0b0 STMLboxControl_~STMLboxControl
@@ -4822,7 +4948,7 @@
 0x005bf4f0 calculateTotalDataSize
 0x005bf520 LoadObjectProperties
 0x005bf570 GameObject_serializeObjectData
-0x005bf5c0 ProcessDropdownStyles
+0x005bf5c0 CParamCombobox_ReadFromXMLSOM(CXMLSOMDocument &)
 0x005bf680 DropdownButton_DropdownButton
 0x005bf740 PageControl_PageControl
 0x005bf8a0 PageControl_~PageControl
@@ -4838,9 +4964,9 @@
 0x005c06f0 calculateTotalObjectSize
 0x005c0720 LoadObjectProperties
 0x005c0770 serializeObjectData
-0x005c07c0 Tabbox_ProcessTabboxStyles
+0x005c07c0 CParamTabBox_ReadFromXMLSOM(CXMLSOMDocument &)
 0x005c08c0 TabPageUI_initializeTabPageUIElements
-0x005c09c0 initializeScreenUIElement
+0x005c09c0 CParamScreen_CParamScreen(void)
 0x005c0ac0 calculateTotalObjectSize
 0x005c0af0 ParseConfigurationFlags
 0x005c0b80 SerializeObjectFlags
@@ -4878,6 +5004,8 @@
 0x005c1f70 CGaugeWnd_calculateGaugeBarWidth
 0x005c1ff0 CGaugeWnd_calculateGaugeBarWidth
 0x005c2080 CGaugeWnd_Draw
+0x005c2c10 CGaugeWnd_SetAttributesFromSidl(CParamScreenPiece *)
+0x005c2cd0 CGaugeWnd_HandleLButtonUp(CXPoint,uint)
 0x005c2d60 CXWnd_UpdateWindowWithTooltip
 0x005c2d80 CXWnd_UpdateTooltipText
 0x005c2f20 CXStr_initializeStringResources
@@ -4886,10 +5014,12 @@
 0x005c2f80 SendCommand90
 0x005c2fc0 prepare_string_array_initialization
 0x005c2fd0 SendCommandE0
+0x005c3000 FUN_005c3000 (vtable slot, unverified: CButtonWnd::SetRadioGroup(CRadioGroup *))
 0x005c3020 DestroyFunctionObject
 0x005c3040 RadioButton_InitializeRadioButtonWindow
 0x005c3220 SetVTableAndDestroy
 0x005c3230 resetObjectProperties
+0x005c32b0 FUN_005c32b0 (vtable slot, unverified: CButtonWnd::HandleMouseMove(CXPoint,uint))
 0x005c3320 CButtonWnd_HandleRadioButtonClick
 0x005c3480 CButtonWnd_toggleButtonState
 0x005c34f0 CXStr_initializeStringResources

@@ -3,7 +3,20 @@
 The Intel Mac EverQuest client was shipped with its C++ symbols. An IDA database of it is in
 [kevrgithub/eqmac](https://github.com/kevrgithub/eqmac) (`ida/EverQuest.idb`), cloned at
 `../../kevr-eqmac`. `tools/` matches its functions to eqgame.exe and proposes the real names.
-These are **proposals to review**. Nothing here has been applied to `eqgame.exe_takp_function_list.txt`.
+These are **proposals to review**.
+
+## Applied (2026-12-03)
+
+The following are in `eqgame.exe_takp_function_list.txt`. Each line carries the Mac signature in parentheses, which the
+import script turns into the Ghidra plate comment.
+- **160 renames**: the `high` tier with no notes. One exception: `004fdb25` stays `/chatfontsize` because the
+  game's command table (`kevr-eqmac/cheatengine/Command List`) says that handler is `/chatfontsize`, while the Mac
+  symbol is `do_invwinlabels`.
+- **130 new functions** from `new_functions.tsv`. 110 use the Mac name. The other 20 would have clashed with an
+  existing or duplicate name: their vtable was paired with a base class such as `CSidlScreenWnd`. Those 20 are
+  created as `FUN_<addr>` with the guess in the comment, `(vtable slot, unverified: ...)`.
+
+`medium` renames, flagged rows and `disagreements.tsv` have not been applied.
 
 ## Files
 

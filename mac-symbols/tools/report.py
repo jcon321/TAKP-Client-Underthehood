@@ -44,8 +44,14 @@ for l in open(W + 'matches.tsv'):
 
 missing = []
 for l in open(W + 'missing_named.tsv'):
-    r, y, v, m = l.rstrip('\n').split('\t')
+    r, y, v, m, vcls = l.rstrip('\n').split('\t')
     nm, sig = pretty(m)
+    vcls = vcls.split(',')
+    # A Mac slot holding a base-class method, filled on the PC by a function used by a single class's vtable,
+    # is that class's own override in the PC build: name it after the vtable's class.
+    if '::' in nm and len(vcls) == 1 and nm.split('::')[0] != vcls[0] and vcls[0].isidentifier():
+        meth = nm.split('::', 1)[1]
+        nm = vcls[0] + '::' + meth; sig = vcls[0] + '::' + sig.split('::', 1)[1]
     missing.append((int(r, 16), nm, sig, 'medium' if int(v) == 1 else 'high', int(v)))
 
 os.makedirs(OUT, exist_ok=True)

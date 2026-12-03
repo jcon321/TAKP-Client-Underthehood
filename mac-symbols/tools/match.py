@@ -241,8 +241,9 @@ def _dedup_dtor(lst):
 MAC_VT = {k: _dedup_dtor(v) for k, v in MAC_VT.items()}
 
 MISSING_VOTES = collections.defaultdict(collections.Counter)
+MISSING_CLS = collections.defaultdict(set)
 def vtable_phase():
-    MISSING_VOTES.clear()
+    MISSING_VOTES.clear(); MISSING_CLS.clear()
     votes = collections.defaultdict(collections.Counter)
     # pair vtables: share many matched slots at the same index
     pairs = {}
@@ -271,7 +272,7 @@ def vtable_phase():
             g1, g2 = pl[prev[0] + 1:k], ml[prev[1] + 1:l]
             if len(g1) == len(g2):
                 for r, y in zip(raw[prev[0] + 1:k], g2):
-                    if y is not None and r in PC_VT_MISSING: MISSING_VOTES[r][y] += 1
+                    if y is not None and r in PC_VT_MISSING: MISSING_VOTES[r][y] += 1; MISSING_CLS[r].add(mn)
                 for x, y in zip(g1, g2):
                     if y is not None and x is not None: votes[x][y] += 1
                     elif x is None and y is not None: pass
@@ -298,4 +299,6 @@ with open(W + OUT, 'w') as o:
 with open(W + 'missing_named.tsv', 'w') as o:
     for r, c in sorted(MISSING_VOTES.items()):
         (y, v), *rest = c.most_common()
-        if not rest: o.write('%08x\t%08x\t%d\t%s\n' % (r, y, v, _mac[y]))
+        if not rest:
+            cls = sorted(set(re.sub(r'^__ZTV\d+', '', c) for c in MISSING_CLS[r]))
+            o.write('%08x\t%08x\t%d\t%s\t%s\n' % (r, y, v, _mac[y], ','.join(cls)))

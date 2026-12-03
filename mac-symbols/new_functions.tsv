@@ -9,16 +9,16 @@ address	proposed_name	mac_signature	confidence	vtable_votes
 00404954	CBankWnd::Deactivate	CBankWnd::Deactivate(void)	medium	1
 004086b2	CBookWnd::WndNotification	CBookWnd::WndNotification(CXWnd *,uint,void *)	medium	1
 00409cf3	CBugReportWnd::Deactivate	CBugReportWnd::Deactivate(void)	medium	1
-0040a10f	CXWnd::OnProcessFrame	CXWnd::OnProcessFrame(void)	medium	1
+0040a10f	CSidlScreenWnd::OnProcessFrame	CSidlScreenWnd::OnProcessFrame(void)	medium	1
 0040a301	CCastSpellWnd::OnProcessFrame	CCastSpellWnd::OnProcessFrame(void)	medium	1
 0040f23b	CCharacterSelect::OnProcessFrame	CCharacterSelect::OnProcessFrame(void)	medium	1
 00413b17	CChatWindow::Deactivate	CChatWindow::Deactivate(void)	medium	1
 004147d3	CChatWindow::OnSetFocus	CChatWindow::OnSetFocus(CXWnd *)	medium	1
 004147f5	CChatWindow::OnProcessFrame	CChatWindow::OnProcessFrame(void)	medium	1
-00414f6a	CXWnd::Deactivate	CXWnd::Deactivate(void)	medium	1
+00414f6a	CSidlScreenWnd::Deactivate	CSidlScreenWnd::Deactivate(void)	medium	1
 00415bad	CConfirmationDialog::Draw	CConfirmationDialog::Draw(void)	medium	1
 00415bcd	CConfirmationDialog::WndNotification	CConfirmationDialog::WndNotification(CXWnd *,uint,void *)	medium	1
-00417cdc	CXWnd::Deactivate	CXWnd::Deactivate(void)	medium	1
+00417cdc	CListWnd::Deactivate	CListWnd::Deactivate(void)	medium	1
 00417e16	CContextMenuManager::Deactivate	CContextMenuManager::Deactivate(void)	medium	1
 0041882c	CListWnd::HandleLButtonUpAfterHeld	CListWnd::HandleLButtonUpAfterHeld(CXPoint,uint)	high	2
 00419147	CCursorAttachment::Deactivate	CCursorAttachment::Deactivate(void)	medium	1
@@ -26,14 +26,14 @@ address	proposed_name	mac_signature	confidence	vtable_votes
 0041c664	CFriendsWnd::Deactivate	CFriendsWnd::Deactivate(void)	medium	1
 0041d7ff	CGemsGameWnd::WndNotification	CGemsGameWnd::WndNotification(CXWnd *,uint,void *)	medium	1
 0041ed71	CSidlScreenWnd::WndNotification	CSidlScreenWnd::WndNotification(CXWnd *,uint,void *)	medium	1
-0041f85a	CXWnd::OnProcessFrame	CXWnd::OnProcessFrame(void)	medium	1
+0041f85a	CSidlScreenWnd::OnProcessFrame	CSidlScreenWnd::OnProcessFrame(void)	medium	1
 0042362b	CItemDisplayWnd::Deactivate	CItemDisplayWnd::Deactivate(void)	medium	1
 00425d69	CItemDisplayWnd::HandleKeyboardMsg	CItemDisplayWnd::HandleKeyboardMsg(uint,uint,bool)	medium	1
 00426788	CGiveWnd::WndNotification	CGiveWnd::WndNotification(CXWnd *,uint,void *)	medium	1
 00429660	CSidlScreenWnd::WndNotification	CSidlScreenWnd::WndNotification(CXWnd *,uint,void *)	medium	1
 0042d81d	CPetitionQWnd::Deactivate	CPetitionQWnd::Deactivate(void)	medium	1
 0042f95b	CRaidOptionsWnd::OnProcessFrame	CRaidOptionsWnd::OnProcessFrame(void)	medium	1
-00432129	CXWnd::Deactivate	CXWnd::Deactivate(void)	medium	1
+00432129	CSidlScreenWnd::Deactivate	CSidlScreenWnd::Deactivate(void)	medium	1
 00432245	CSidlScreenWnd::WndNotification	CSidlScreenWnd::WndNotification(CXWnd *,uint,void *)	medium	1
 00432733	CSkillsSelectWnd::IsActive	CSkillsSelectWnd::IsActive(void)	medium	1
 00432943	CSidlScreenWnd::WndNotification	CSidlScreenWnd::WndNotification(CXWnd *,uint,void *)	medium	1
@@ -74,12 +74,12 @@ address	proposed_name	mac_signature	confidence	vtable_votes
 0057c9d0	CListWnd::OnResize	CListWnd::OnResize(int,int)	high	2
 0057d070	CListWnd::GetCursorToDisplay	CListWnd::GetCursorToDisplay(void)	high	2
 0057d0d0	CListWnd::SetVScrollPos	CListWnd::SetVScrollPos(int)	high	2
-005873c0	CXWnd::OnMove	CXWnd::OnMove(CXRect)	medium	1
-00587470	CXWnd::OnVScroll	CXWnd::OnVScroll(EScrollCode,int)	medium	1
-00587490	CXWnd::OnHScroll	CXWnd::OnHScroll(EScrollCode,int)	medium	1
-005879d0	CXWnd::HandleLButtonUp	CXWnd::HandleLButtonUp(CXPoint,uint)	medium	1
-00587f20	CXWnd::HandleMouseMove	CXWnd::HandleMouseMove(CXPoint,uint)	medium	1
-00589110	CXWnd::OnResize	CXWnd::OnResize(int,int)	medium	1
+005873c0	CEditBaseWnd::OnMove	CEditBaseWnd::OnMove(CXRect)	medium	1
+00587470	CEditBaseWnd::OnVScroll	CEditBaseWnd::OnVScroll(EScrollCode,int)	medium	1
+00587490	CEditBaseWnd::OnHScroll	CEditBaseWnd::OnHScroll(EScrollCode,int)	medium	1
+005879d0	CEditBaseWnd::HandleLButtonUp	CEditBaseWnd::HandleLButtonUp(CXPoint,uint)	medium	1
+00587f20	CEditBaseWnd::HandleMouseMove	CEditBaseWnd::HandleMouseMove(CXPoint,uint)	medium	1
+00589110	CEditBaseWnd::OnResize	CEditBaseWnd::OnResize(int,int)	medium	1
 00593dc0	CTabWnd::HandleLButtonDown	CTabWnd::HandleLButtonDown(CXPoint,uint)	medium	1
 00593e00	CTabWnd::OnResize	CTabWnd::OnResize(int,int)	medium	1
 00593e10	CTabWnd::OnShow	CTabWnd::OnShow(void)	medium	1
@@ -113,10 +113,10 @@ address	proposed_name	mac_signature	confidence	vtable_votes
 005a6700	CSpellGemWnd::HandleRButtonDown	CSpellGemWnd::HandleRButtonDown(CXPoint,uint)	medium	1
 005a6850	CSpellGemWnd::HandleRButtonHeld	CSpellGemWnd::HandleRButtonHeld(CXPoint,uint)	medium	1
 005a68c0	CSpellGemWnd::HandleRButtonUpAfterHeld	CSpellGemWnd::HandleRButtonUpAfterHeld(CXPoint,uint)	medium	1
-005a6bc0	CXWnd::HandleLButtonUpAfterHeld	CXWnd::HandleLButtonUpAfterHeld(CXPoint,uint)	medium	1
+005a6bc0	CEditBaseWnd::HandleLButtonUpAfterHeld	CEditBaseWnd::HandleLButtonUpAfterHeld(CXPoint,uint)	medium	1
 005a7210	CXWnd::RequestDockInfo	CXWnd::RequestDockInfo(EDockAction,CXWnd*,CXRect *)	high	77
-005a7310	CXWnd::HandleLButtonUp	CXWnd::HandleLButtonUp(CXPoint,uint)	medium	1
-005a7380	CXWnd::HandleMouseMove	CXWnd::HandleMouseMove(CXPoint,uint)	medium	1
+005a7310	CEditBaseWnd::HandleLButtonUp	CEditBaseWnd::HandleLButtonUp(CXPoint,uint)	medium	1
+005a7380	CEditBaseWnd::HandleMouseMove	CEditBaseWnd::HandleMouseMove(CXPoint,uint)	medium	1
 005a7790	CInvSlotWnd::Draw	CInvSlotWnd::Draw(void)	medium	1
 005a7aa0	CInvSlotWnd::WndNotification	CInvSlotWnd::WndNotification(CXWnd *,uint,void *)	medium	1
 005a7ad0	CInvSlotWnd::SetAttributesFromSidl	CInvSlotWnd::SetAttributesFromSidl(CParamScreenPiece *)	medium	1
