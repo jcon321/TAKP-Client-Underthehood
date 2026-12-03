@@ -38,6 +38,7 @@ Copy `eqgame.exe` into the repo root before running `analyze.sh`.
 | `scripts/ExportDecompiled.java` | Decompiles every function to `decomp/<bin>/funcs/<addr>_<name>.c` + `index.tsv` (with TAKP signature, callers, callees) |
 | `analyze.sh` | Import -> TAKP names + MSVC fixups (pre-analysis) -> auto analysis -> ApplyTakpTypes -> export (~30 min for eqgame.exe) |
 | `refine.sh` | Re-extract headers + ApplyEqStructs + export on the existing project (~10 min); use after header edits |
+| `rename.sh` | Apply function-list edits (renames, new entries) + ApplyTakpTypes + ApplyEqStructs + export on the existing project, no re-analysis; use after editing a `*_takp_function_list.txt` |
 | `sources.sh` | Paths to the sibling Zeal / MyAKMQ2 reference headers |
 | `rea-mcp.sh` | MCP entry point: sources env.sh then `rea mcp` (node isn't on the system PATH) |
 | `env.sh` | `source` to put java/ghidra/node/rea on PATH |
@@ -74,6 +75,7 @@ left as they are in the project and dumps:
 source tools/env.sh
 tools/analyze.sh eqgame.exe                      # uses eqgame.exe_takp_function_list.txt
 tools/analyze.sh eqmain.dll                      # needs the binary copied in first
+tools/rename.sh eqgame.exe                       # after editing the function list (no re-analysis)
 ghidraRun                                        # GUI; open ghidra-projects/takp.gpr
 ```
 
@@ -85,7 +87,7 @@ verified (83 classes, e.g. `EQ_Character` <- Zeal `GAMECHARINFO`, `EQPlayer` <-
 auto-filled `field193_0x13c` names (offsets real, names placeholders).
 
 Re-running `analyze.sh` overwrites that binary in the project (`-overwrite`),
-so GUI edits to it are lost; rename/retype in the GUI and re-export with
+so GUI edits to it are lost (`rename.sh` keeps them, apart from the functions it renames); rename/retype in the GUI and re-export with
 `ExportDecompiled.java` from the Script Manager instead (add `tools/scripts`
 to the script directories).
 
