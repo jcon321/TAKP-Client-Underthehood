@@ -20,6 +20,7 @@ analyzeHeadless "$REPO/ghidra-projects" takp \
 	-process "$NAME" -noanalysis \
 	-scriptPath "$HERE/scripts" \
 	-postScript ImportTakpFunctionList.java "$LIST" \
+	-postScript FixMsvcHelpers.java \
 	-postScript ApplyTakpTypes.java "$MQ2_H" "$ZEAL_H" \
 	-postScript ApplyEqStructs.java "$HERE/eqstructs.json" "$MQ2_GLOBALS" \
 	-postScript ExportDecompiled.java "$OUT" \

@@ -63,7 +63,7 @@ public class ExportDecompiled extends GhidraScript {
 					Long.toString(f.getBody().getNumAddresses()), df != null ? "ok" : "fail", "funcs/" + file };
 			}
 		};
-		callback.setTimeout(120);
+		callback.setTimeout(300);  // the largest EQ_Main functions need >120 s on a busy 4-core box
 		List<String[]> rows;
 		try {
 			rows = ParallelDecompiler.decompileFunctions(callback, funcs, monitor);

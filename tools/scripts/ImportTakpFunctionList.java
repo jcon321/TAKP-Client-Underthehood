@@ -79,6 +79,12 @@ public class ImportTakpFunctionList extends GhidraScript {
 					else if (flatName(func).equals(name)) {
 						same++;
 					}
+					else if (func.getCallFixup() != null) {
+						// MSVC helper named by FixMsvcHelpers (the list mislabels these); keep it.
+						log.println("Kept MSVC helper " + func.getName() + " at " + addr + " (list: " + name + ")");
+						same++;
+						continue;
+					}
 					else {
 						String old = flatName(func);
 						log.println("Renamed " + old + " -> " + name + " at " + addr);
